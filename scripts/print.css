@@ -258,6 +258,7 @@ a { color: var(--echidna-orange-dark); text-decoration: underline; }
    ilustración de página completa como la del manual. */
 #cover {
   page: cover;
+  position: relative;
   box-sizing: border-box;
   width: 210mm;
   height: 297mm;
@@ -268,11 +269,6 @@ a { color: var(--echidna-orange-dark); text-decoration: underline; }
   text-align: center;
   background: var(--echidna-peach);
   border-top: 14mm solid var(--echidna-orange);
-}
-
-#cover .cover-logo {
-  width: 55mm;
-  margin: 0 auto 22mm;
 }
 
 /* El <h1> de la portada fija además el string-set de doc-title para la
@@ -291,16 +287,32 @@ a { color: var(--echidna-orange-dark); text-decoration: underline; }
   max-width: 130mm;
 }
 
-/* pegataechidnaml.png es cuadrada: con más ancho no cabe en la página. */
+/* Echidna_explorador.svg es apaisada (470 x 270). */
 #cover .cover-image {
-  width: 115mm;
+  width: 150mm;
   max-height: none;
-  margin: 14mm auto 0;
+  margin: 30mm auto 0;
+}
+
+/* La pegata de EchidnaML, pequeña, va al pie junto a la autoría. Se fija
+   con position: absolute porque WeasyPrint no lleva al fondo de la portada
+   un margin-top: auto en el flex. */
+#cover .cover-pie {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18mm;
+}
+
+#cover .cover-ml {
+  display: block;
+  width: 45mm;
+  max-height: none;
+  margin: 0 auto;
 }
 
 #cover .cover-author {
-  margin-top: auto;
-  padding-top: 10mm;
+  margin: 4mm 0 0;
   font-family: "Exo", "Open Sans", sans-serif;
   font-size: 12pt;
   color: var(--echidna-orange-dark);

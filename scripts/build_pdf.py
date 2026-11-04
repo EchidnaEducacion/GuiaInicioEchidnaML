@@ -121,21 +121,25 @@ def render_page(depth, md_path, url_to_id):
 
 
 def render_cover(site_title, site_author):
-    logo = (SITE_DIR / "assets/images/Logo_Echidna_I.png").resolve().as_uri()
-    portada = (SITE_DIR / "assets/images/pegataechidnaml.png").resolve().as_uri()
+    explorador = (SITE_DIR / "assets/images/Echidna_explorador.svg").resolve().as_uri()
+    logo_ml = (SITE_DIR / "assets/images/pegataechidnaml.png").resolve().as_uri()
     # A diferencia del manual, este recurso no tiene una ilustración de portada
-    # propia: la portada se maqueta con HTML + print.css (logo, título,
-    # imagen de EchidnaML tomada del manual y autoría). El <h1> fija además el
-    # string-set de doc-title que aparece en la cabecera del resto de páginas.
+    # propia: la portada se maqueta con HTML + print.css (título, el Echidna
+    # con gafas de aviador, la pegata de EchidnaML pequeña y la autoría). El
+    # Echidna explorador sale del logo vectorial de Rgraficos
+    # (logos/echidna/logo-echidna.svg). El <h1> fija además el string-set de
+    # doc-title que aparece en la cabecera del resto de páginas.
     return f"""
 <section id="cover">
-  <img class="cover-logo" src="{logo}" alt="Echidna Educación">
   <div class="cover-title">
     <h1>{site_title}</h1>
     <p class="cover-subtitle">Primeros pasos con la placa EchidnaBlack2</p>
   </div>
-  <img class="cover-image" src="{portada}" alt="EchidnaML">
-  <p class="cover-author">{site_author}</p>
+  <img class="cover-image" src="{explorador}" alt="Echidna con gafas de aviador">
+  <div class="cover-pie">
+    <img class="cover-ml" src="{logo_ml}" alt="EchidnaML">
+    <p class="cover-author">{site_author}</p>
+  </div>
 </section>
 """
 
