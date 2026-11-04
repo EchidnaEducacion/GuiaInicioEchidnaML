@@ -123,6 +123,14 @@
   max-width: min(100%, 18rem);
 }
 
+/* Pegata de EchidnaML de la portada: pequeña, bajo el Echidna explorador,
+   como en la portada del PDF. */
+.md-typeset img.img-pegata {
+  max-width: 7rem;
+  margin-top: .5rem;
+  border-radius: 0;
+}
+
 @media (max-width: 600px) {
   .md-typeset .img-row,
   .md-typeset .img-text-row {
