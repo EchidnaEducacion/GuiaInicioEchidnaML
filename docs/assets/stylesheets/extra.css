@@ -123,11 +123,30 @@
   max-width: min(100%, 18rem);
 }
 
-/* Pegata de EchidnaML de la portada: pequeña, bajo el Echidna explorador,
-   como en la portada del PDF. */
+/* Portada: la pegata de EchidnaML y el Echidna explorador en una sola
+   línea, centrados (la pegata a la izquierda, hacia donde mira el
+   Echidna); en pantallas estrechas se encogen sin partirse. */
+.md-typeset .portada-logos p {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.md-typeset .portada-logos img {
+  margin: 0;
+  min-width: 0;
+}
+
+.md-typeset .portada-logos img.img-cabecera {
+  flex: 0 1 18rem;
+}
+
 .md-typeset img.img-pegata {
-  max-width: 7rem;
-  margin-top: .5rem;
+  flex: 0 1 6rem;
+  max-width: 6rem;
   border-radius: 0;
 }
 

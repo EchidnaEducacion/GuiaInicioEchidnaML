@@ -1,7 +1,11 @@
 # Proyectos de inicio con EchidnaML
 
-![Echidna con gafas de aviador](assets/images/Echidna_explorador.svg "Echidna explorador"){ .img-cabecera }
+<div class="portada-logos" markdown="1">
+
 ![EchidnaML](assets/images/pegataechidnaml.png "EchidnaML"){ .img-pegata }
+![Echidna con gafas de aviador](assets/images/Echidna_explorador.svg "Echidna explorador"){ .img-cabecera }
+
+</div>
 
 Proyectos sencillos para iniciarse con **EchidnaML** y la placa **EchidnaBlack2**, pensada para docentes y alumnado que dan sus primeros pasos con la placa.
 
