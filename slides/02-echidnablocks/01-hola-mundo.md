@@ -296,6 +296,21 @@ alumnado marca los que cree haber conseguido.
 
 ---
 
+## Comprueba lo que sabes: respuestas
+
+1. El LED se enciende y se apaga una sola vez.
+2. El LED se apaga y se vuelve a encender al instante: parece que está siempre encendido.
+3. Elegir «verde» en los dos bloques `encender LED` / `apagar LED`.
+4. Un programa con tareas que se repiten para siempre, dentro de un bucle infinito como `por siempre`.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado compruebe las tres primeras en EchidnaML
+haciendo el cambio y mirando el LED.
+-->
+
+---
+
 <!-- _class: seccion -->
 
 ## ¡Enhorabuena!
