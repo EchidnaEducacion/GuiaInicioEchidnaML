@@ -207,8 +207,9 @@ details.respuestas { display: none; }
 .admonition.comprueba > p:last-child { margin-bottom: 0; }
 
 /* Listas de logros de la Evaluación (<div class="logros">): casillas
-   dibujadas para marcar a mano en la copia impresa. */
-.logros ul { list-style: none; padding-left: 0; }
+   dibujadas para marcar a mano en la copia impresa. La lista no se parte
+   entre páginas: si no cabe, pasa entera con su título a la siguiente. */
+.logros ul { list-style: none; padding-left: 0; break-inside: avoid-page; }
 .logros li { position: relative; padding-left: 7mm; margin: .3rem 0; }
 .logros li::before {
   content: "";
