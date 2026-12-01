@@ -281,15 +281,17 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A crear mi **primer programa** en EchidnaML.
-- A usar un **bucle infinito** para hacer una **programación cíclica**: tareas que se repiten para siempre.
-- A controlar el estado de un componente de la placa: encendido o apagado.
+- Sé crear un programa en EchidnaML y ejecutarlo con la bandera verde.
+- Sé explicar qué pasa si quito el bloque `por siempre`.
+- Sé cambiar el programa para que parpadee otro LED o cambie el ritmo.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
 -->
 
 ---

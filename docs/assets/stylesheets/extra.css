@@ -187,3 +187,51 @@
   background-color: var(--md-echidna-orange--dark);
   border-color: var(--md-echidna-orange--dark);
 }
+
+/* «Compruébalo» (!!! comprueba) y respuestas (??? respuestas) de «Comprueba
+   lo que sabes»: recuadros con los colores de marca en lugar del azul de
+   «note»; el de las respuestas, plegable. */
+.md-typeset .admonition.comprueba,
+.md-typeset .admonition.respuestas,
+.md-typeset details.respuestas {
+  border-color: var(--md-echidna-orange);
+  background-color: #e66a001a; /* naranja translúcido: vale en claro y oscuro */
+}
+
+.md-typeset .comprueba > .admonition-title::before,
+.md-typeset .respuestas > .admonition-title::before,
+.md-typeset .respuestas > summary::before {
+  background-color: var(--md-echidna-orange);
+  -webkit-mask-image: var(--md-admonition-icon--question);
+  mask-image: var(--md-admonition-icon--question);
+}
+
+.md-typeset .respuestas > summary::after {
+  color: var(--md-echidna-orange);
+}
+
+/* Listas de logros de la Evaluación (<div class="logros">): casillas para
+   marcar, como en las diapositivas. */
+.md-typeset .logros ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.md-typeset .logros li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-left: 0;
+}
+
+.md-typeset .logros li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .2em;
+  width: 1em;
+  height: 1em;
+  box-sizing: border-box;
+  border: 2px solid var(--md-echidna-orange);
+  border-radius: 3px;
+}

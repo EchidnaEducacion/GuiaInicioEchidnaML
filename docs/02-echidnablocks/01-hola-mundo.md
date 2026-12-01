@@ -64,3 +64,44 @@ Una vez que consigas hacer parpadear el LED, prueba a realizar estas modificacio
 1. **Ritmo rápido:** Cambia el tiempo de espera a `0.2` segundos. ¿Qué le ocurre al parpadeo? ¿Qué ocurre si sigues bajando el tiempo de espera?
 2. **Sombra de señal:** Intenta que el LED esté encendido mucho tiempo (`2` segundos) y apagado muy poco tiempo (`0.1` segundos).
 3. **LED virtual en pantalla:** Crea un objeto en EchidnaML que cambie de disfraz para simular en la pantalla el mismo parpadeo que ocurre en la placa real. **Pista:** para sincronizar el objeto LED, lo podemos hacer mediante mensajes.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué ocurre si quitamos el bloque `por siempre`?
+2. ¿Y si quitamos el último bloque `esperar`?
+3. ¿Qué cambiarías para que parpadee el LED **verde**?
+4. ¿Qué es una **programación cíclica**?
+
+!!! comprueba "Compruébalo"
+
+    Haz cada cambio en EchidnaML y mira qué hace el LED. La respuesta a la 4 la tienes en «1.1 Qué vamos a aprender».
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Hacer parpadear el LED rojo.
+* Cambiar la velocidad del parpadeo (Mejóralo 1).
+* Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
+* Simular el LED en la pantalla con mensajes (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé crear un programa en EchidnaML y ejecutarlo con la bandera verde.
+* Sé explicar qué pasa si quito el bloque `por siempre`.
+* Sé cambiar el programa para que parpadee otro LED o cambie el ritmo.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. El LED se enciende y se apaga una sola vez.
+    2. El LED se apaga y se vuelve a encender al instante: parece que está siempre encendido.
+    3. Elegir «verde» en los dos bloques `encender LED` / `apagar LED`.
+    4. Un programa con tareas que se repiten para siempre, dentro de un bucle infinito como `por siempre`.

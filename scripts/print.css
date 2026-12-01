@@ -187,6 +187,40 @@ img.solo-web { display: none; }
 .tabbed-labels,
 .tabbed-control { display: none; }
 
+/* Respuestas de «Comprueba lo que sabes» (??? respuestas): solo en la web.
+   WeasyPrint no pliega <details> y el PDF se imprime para el alumnado. */
+details.respuestas { display: none; }
+
+/* «Compruébalo» (!!! comprueba): sí sale en el PDF, en un recuadro naranja. */
+.admonition.comprueba {
+  border-left: 3pt solid var(--echidna-orange);
+  background: var(--echidna-peach);
+  padding: .4rem .8rem;
+  margin: .6rem 0;
+  break-inside: avoid;
+}
+.admonition.comprueba > .admonition-title {
+  font-weight: 700;
+  color: var(--echidna-orange-dark);
+  margin: 0 0 .2rem;
+}
+.admonition.comprueba > p:last-child { margin-bottom: 0; }
+
+/* Listas de logros de la Evaluación (<div class="logros">): casillas
+   dibujadas para marcar a mano en la copia impresa. */
+.logros ul { list-style: none; padding-left: 0; }
+.logros li { position: relative; padding-left: 7mm; margin: .3rem 0; }
+.logros li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .15em;
+  width: 3.6mm;
+  height: 3.6mm;
+  border: 1.2pt solid var(--echidna-orange);
+  border-radius: 1mm;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
