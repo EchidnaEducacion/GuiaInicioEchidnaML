@@ -65,6 +65,8 @@ Si el modelo se equivoca, volvemos a **2.1 Entrenar**: añadimos más ejemplos o
 
 ## 3. Programamos
 
+### 3.1 Replica el ejemplo
+
 Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el programa, que tiene dos scripts.
 
 El primero lee continuamente el **acelerómetro** y guarda los ejes X e Y en las variables `acelX` y `acelY`. También guarda en `Confianza` y `Sentido` la confianza y la clase que da el modelo, para verlas en el escenario mientras inclinamos la placa:
@@ -89,7 +91,7 @@ SI está pulsado SL:
     --> Espera 0.5 segundos.
 ```
 
-## 4. Mejóralo
+### 3.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 

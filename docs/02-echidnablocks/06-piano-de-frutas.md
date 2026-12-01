@@ -37,6 +37,8 @@ En el bloque puedes elegir la entrada: **A0**, **A1**, **A2**, **A3**, **A6**, *
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 Primero elegimos el instrumento con el bloque **`fijar instrumento a (1) Piano`**. Después revisamos continuamente la entrada MkMk A0: **cuando detecta contacto**, se reproduce la **nota 60** (que corresponde a la nota *Do central* del piano) durante **`0.25` tiempos** (con el tempo por defecto, 60 pulsos por minuto, equivale a un cuarto de segundo).
 
 ![Bloques programación MkMk](../assets/images/Ejemplo_MkMk_piano.png "Bloques programación MkMk")
@@ -52,7 +54,7 @@ SI la entrada MkMk A0 detecta contacto:
 
 Si no hay contacto, no ocurre nada y el programa vuelve a comprobar la entrada.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 

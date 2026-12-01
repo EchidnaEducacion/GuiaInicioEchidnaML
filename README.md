@@ -41,8 +41,9 @@ Se publican como sitio web estático con
 [Licencia](docs/04-licencia.md).
 
 Todos los proyectos siguen la misma estructura: `1. Qué vamos a hacer` (con
-`1.1 Qué vamos a aprender` y `1.2 Qué vamos a usar`),
-`2. Programamos` y `3. Mejóralo`.
+`1.1 Qué vamos a aprender` y `1.2 Qué vamos a usar`)
+y `2. Programamos` (con `2.1 Replica el ejemplo` y `2.2 Mejóralo`); los
+proyectos con IA añaden `2. Entrenamos el modelo` y programan en el 3.
 
 ### Diapositivas para el docente (en preparación)
 
@@ -108,8 +109,9 @@ cada publicación, por lo que queda disponible en
 Cada proyecto tendrá una presentación para el docente en Markdown
 (`slides/<sección>/NN-nombre.md`), con el tema `slides/tema-echidna.css`.
 Sigue las fases del proyecto: portada, `1. Qué vamos a hacer`,
-`2. Programamos`, `3. Mejóralo` (un reto por diapositiva, con su Pista y
-otra diapositiva de Ayuda), `4. Evaluación`, `5. Licencia` y cierre.
+`2. Programamos` (con las pantallas `2.1 Replica el ejemplo` y
+`2.2 Mejóralo`: un reto por diapositiva, con su Pista y otra diapositiva de
+Ayuda), `3. Evaluación`, cierre y licencia.
 Las imágenes se toman de `docs/assets` a través del enlace simbólico
 `slides/assets`, así que se referencian igual que en los proyectos. Las notas
 del docente van en comentarios `<!-- ... -->` y se ven en el modo

@@ -32,6 +32,8 @@ En el bloque puedes elegir si quieres **encender** o **apagar** el LED y **qué 
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 Este programa utiliza un bucle continuo para ejecutar la siguiente secuencia lógica, creando un parpadeo constante en el LED rojo.
 
 Construye el siguiente código arrastrando los bloques a tu área de trabajo:
@@ -55,7 +57,7 @@ El bloque **`por siempre`** crea un ciclo infinito que ejecuta los pasos en orde
 3. **`apagar LED rojo`**: Envía la señal para apagar el LED.
 4. **`esperar 1 segundos`**: Mantiene el LED apagado durante un segundo antes de volver al paso 1.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Una vez que consigas hacer parpadear el LED, prueba a realizar estas modificaciones por tu cuenta:
 

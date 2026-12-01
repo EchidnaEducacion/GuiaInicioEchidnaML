@@ -36,6 +36,8 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 **Añade la extensión Lápiz:** pulsa el botón de extensiones, en la esquina inferior izquierda de EchidnaML, y elige **Lápiz**. Así tendrás los bloques para dibujar en el escenario.
 
 **Configuración inicial:** al hacer clic en la bandera verde preparamos el lápiz para que:
@@ -72,7 +74,7 @@ SI el eje y es menor de 100 (palanca hacia abajo):
 ```
 Los valores 900 y 100 actúan como umbrales: mientras la palanca está en reposo (alrededor de 512) no se cumple ninguna condición y el lápiz no se mueve. El bloque `esperar 0.3 segundos` evita que el lápiz se mueva demasiado rápido.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 

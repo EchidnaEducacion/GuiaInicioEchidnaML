@@ -72,6 +72,8 @@ Si el modelo se equivoca, volvemos a **2.1 Entrenar**: añadimos más imágenes 
 
 ## 3. Programamos
 
+### 3.1 Replica el ejemplo
+
 Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el programa:
 
 ![Bloques programación Clasificador de residuos](../assets/images/Ejemplo_modelo_imagenes.png "Bloques programación Clasificador de residuos")
@@ -96,7 +98,7 @@ SI la clase es "amarillo":
 
 Después, el echidna vuelve a decir "Presiona espacio y te digo a qué cubo va.".
 
-## 4. Mejóralo
+### 3.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 

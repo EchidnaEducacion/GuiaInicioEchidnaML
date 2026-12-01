@@ -66,12 +66,12 @@ h3 { font-size: 34px; color: var(--echidna-orange-dark); }
 /* Diapositivas de contenido: el título queda fijo arriba y el contenido se
    centra en vertical en el espacio que queda, para que las diapositivas con
    poco texto no dejen todo el hueco abajo. */
-section:not(.portada):not(.seccion) {
+section:not(.portada):not(.seccion):not(.subseccion) {
   padding-top: 156px;
   justify-content: center;
 }
 
-section:not(.portada):not(.seccion) > h2 {
+section:not(.portada):not(.seccion):not(.subseccion) > h2 {
   position: absolute;
   top: 56px;
   left: 72px;
@@ -215,6 +215,39 @@ section.seccion h2 strong {
 section.seccion p { font-size: 34px; }
 section.seccion strong { color: #fff; }
 section.seccion footer, section.seccion::after { color: #fff; }
+
+/* Separador de subapartado dentro de una fase (`## **2.1** Replica el
+   ejemplo`): la versión inversa del separador de fase. Fondo blanco y banda
+   naranja de lado a lado, con el número en negrita grande y el título en
+   blanco; debajo, el texto en el color normal. */
+section.subseccion {
+  justify-content: center;
+}
+
+section.subseccion h2 {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  box-sizing: border-box;
+  min-height: 120px;
+  margin: 0 -72px 30px;
+  padding: 0 72px;
+  background: var(--echidna-orange);
+  color: #fff;
+  border: 0;
+  font-size: 60px;
+  line-height: 1.1;
+}
+
+section.subseccion h2:has(strong) { padding-left: 22px; }
+
+section.subseccion h2 strong {
+  color: #fff;
+  font-size: 110px;
+  line-height: 1;
+}
+
+section.subseccion p { font-size: 34px; color: var(--suave); }
 
 /* Texto a la izquierda e imagen a la derecha (o al revés). */
 .dos-columnas {

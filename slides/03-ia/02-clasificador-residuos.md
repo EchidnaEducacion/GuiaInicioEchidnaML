@@ -173,6 +173,14 @@ Si se equivoca, volvemos a **Entrenar**: más imágenes o revisamos las que hay.
 
 ## **3** Programamos
 
+Replica el ejemplo y mejóralo
+
+---
+
+<!-- _class: subseccion -->
+
+## **3.1** Replica el ejemplo
+
 Construimos el programa y vemos cómo funciona
 
 ---
@@ -214,9 +222,9 @@ Errores típicos:
 
 ---
 
-<!-- _class: seccion -->
+<!-- _class: subseccion -->
 
-## **4** Mejóralo
+## **3.2** Mejóralo
 
 Tres retos, de menos a más difícil
 
@@ -274,7 +282,7 @@ Añade la clase **verde** (vidrio) con imágenes de botellas y tarros, un tercer
 
 <!-- _class: seccion -->
 
-## **5** Evaluación
+## **4** Evaluación
 
 Comprueba lo que has conseguido
 

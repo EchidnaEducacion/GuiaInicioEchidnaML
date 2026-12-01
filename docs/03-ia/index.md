@@ -46,5 +46,6 @@ Todos los proyectos con IA siguen la misma estructura:
 
 1. **Qué vamos a hacer**: descripción del proyecto, qué vamos a aprender y qué vamos a usar.
 2. **Entrenamos el modelo**: creamos las clases y los ejemplos, el modelo aprende y lo probamos.
-3. **Programamos**: el programa de bloques que usa el modelo y cómo funciona.
-4. **Mejóralo**: propuestas para ampliar el proyecto por tu cuenta.
+3. **Programamos**:
+    1. **Replica el ejemplo**: el programa de bloques que usa el modelo y cómo funciona.
+    2. **Mejóralo**: propuestas para ampliar el proyecto por tu cuenta.

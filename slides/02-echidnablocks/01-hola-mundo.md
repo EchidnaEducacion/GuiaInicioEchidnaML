@@ -101,6 +101,14 @@ En el bloque elegimos:
 
 ## **2** Programamos
 
+Replica el ejemplo y mejóralo
+
+---
+
+<!-- _class: subseccion -->
+
+## **2.1** Replica el ejemplo
+
 Construimos el programa y vemos cómo funciona
 
 ---
@@ -150,9 +158,9 @@ Errores típicos:
 
 ---
 
-<!-- _class: seccion -->
+<!-- _class: subseccion -->
 
-## **3** Mejóralo
+## **2.2** Mejóralo
 
 Tres retos, de menos a más difícil
 
@@ -222,7 +230,7 @@ Crea un **objeto** en EchidnaML que cambie de **disfraz** para simular en la pan
 
 <!-- _class: seccion -->
 
-## **4** Evaluación
+## **3** Evaluación
 
 Comprueba lo que has conseguido
 

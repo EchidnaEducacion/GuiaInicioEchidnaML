@@ -21,10 +21,11 @@ alumnado que empiezan con la placa.
 - **Estructura fija de cada proyecto**: `# N.M Título`, imagen de cabecera,
   `## 1. Qué vamos a hacer`, `### 1.1 Qué vamos a aprender`,
   `### 1.2 Qué vamos a usar` (con `#### Componentes` y
-  `#### Programación`), `## 2. Programamos` (con
-  **Cómo funciona** cuando aplica) y `## 3. Mejóralo` (tres
-  propuestas numeradas, de menos a más difícil). Mantén este patrón al
-  añadir un proyecto.
+  `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
+  Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
+  cuando aplica) y `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
+  a más difícil). Más adelante se añadirán `### 2.3 Crea` y
+  `## 3. Evaluación`. Mantén este patrón al añadir un proyecto.
 - **Qué vamos a usar (1.2)**: dos subapartados. `#### Componentes`: lista
   de componentes (o frase con lo que se usa en los proyectos con IA),
   imagen de la lupa y avisos de montaje (por ejemplo, el selector MkMk o
@@ -39,8 +40,10 @@ alumnado que empiezan con la placa.
   `## 1. Qué vamos a hacer` (con 1.1 y 1.2), `## 2. Entrenamos el modelo`
   (`### 2.1 Entrenar: clases y ejemplos`, `### 2.2 Aprender`,
   `### 2.3 Probar`, que incluye volver a entrenar si no clasifica bien),
-  `## 3. Programamos` (con **Cómo funciona**, incluida la
-  comprobación de confianza) y `## 4. Mejóralo`. En el 1.2, el bloque que se
+  y `## 3. Programamos`, con `### 3.1 Replica el ejemplo` (con
+  **Cómo funciona**, incluida la comprobación de confianza) y
+  `### 3.2 Mejóralo` (más adelante, `### 3.3 Crea` y `## 4. Evaluación`).
+  En el 1.2, el bloque que se
   presenta es el de LearningML que introduce el proyecto. Cómo abrir
   LearningML y su entorno se explica una sola vez en `docs/03-ia/index.md`.
 - **Bloque del componente**: en `#### Programación`, al final del 1.2, se
@@ -119,11 +122,15 @@ alumnado que empiezan con la placa.
       autoría.
     - **Pantallas naranjas** (`_class: seccion`) para cada fase, con el
       número en negrita y sin punto (`## **1** Qué vamos a hacer`): el tema
-      lo pone grande en naranja dentro de una banda blanca. Fases: `1 Qué vamos a hacer`, `2 Programamos`,
-      `3 Mejóralo` y `4 Evaluación`.
+      lo pone grande en naranja dentro de una banda blanca. Fases: `1 Qué vamos a hacer`, `2 Programamos`
+      (subtítulo «Replica el ejemplo y mejóralo») y `3 Evaluación`.
+    - **Pantallas blancas** (`_class: subseccion`) para los subapartados
+      de Programamos, como en la guía: `## **2.1** Replica el ejemplo` y
+      `## **2.2** Mejóralo`. El tema pone el número y el título en blanco
+      en una banda naranja sobre fondo blanco.
     - **1**: El reto, Qué vamos a aprender, Componentes y Programación (el
-      único bloque del 1.2, con `.img-bloque`). **2**: El programa y Cómo
-      funciona. **3**: dos diapositivas por reto, la propuesta (solo el
+      único bloque del 1.2, con `.img-bloque`). **2.1**: El programa y Cómo
+      funciona. **2.2**: dos diapositivas por reto, la propuesta (solo el
       enunciado) y otra con la ayuda. En los retos 1 y 2 es «Mejóralo N:
       Pista», solo con el recuadro `.pista` («**Pista:** …»). En el 3 es
       «Mejóralo 3: Ayuda», con el recuadro `.pista` encabezado
@@ -132,14 +139,15 @@ alumnado que empiezan con la placa.
       Cuando llega la imagen, sustituye al marcador centrada y sin el
       recuadro de puntos, que es solo para lo pendiente.
       Las Pistas pueden ampliar las de la guía sin llevarlas a ella.
-      **4**: Comprueba lo que sabes, He conseguido… y Qué he aprendido
+      **3**: Comprueba lo que sabes, He conseguido… y Qué he aprendido
       (objetivos del 1.1), las dos últimas con casillas (`.logros`).
     - **Proyectos con IA** (`slides/03-ia/`, plantilla
-      `slides/03-ia/01-asistente-virtual.md`): cinco fases, con una nueva
+      `slides/03-ia/01-asistente-virtual.md`): cuatro fases, con una nueva
       tras la 1 que sigue el apartado 2 de la guía: `1 Qué vamos a hacer`,
       `2 Entrenamos el modelo` (una diapositiva por fase de LearningML:
       Entrenar: clases y ejemplos, Aprender y Probar, que incluye volver a
-      entrenar), `3 Programamos`, `4 Mejóralo` y `5 Evaluación`. En
+      entrenar), `3 Programamos` (con las pantallas blancas `3.1 Replica el
+      ejemplo` y `3.2 Mejóralo`) y `4 Evaluación`. En
       Programación va el bloque de LearningML del 1.2 y en Cómo funciona,
       la comprobación de confianza.
     - **Introducciones** (`00-introduccion.md`, la primera de cada
@@ -155,7 +163,8 @@ alumnado que empiezan con la placa.
       naranja (`.licencia` con la autoría y el resumen de la CC BY-SA).
     - **Notas** (`<!-- -->`): respuestas, rúbrica y avisos para el docente.
       No salen en el PDF; serán la fuente del documento para el docente.
-    - **Clases del tema**: `dos-columnas` (y `arriba`), `centro`,
+    - **Clases del tema**: `portada`, `seccion` y `subseccion` (pantallas),
+      `dos-columnas` (y `arriba`), `centro`,
       `img-bloque`, `pista`, `logros`, `licencia` y `pendiente` para los
       marcadores `IMAGEN ...` (las mismas reglas que en la guía).
     - **Bloques en el texto**: un bloque escrito entre comillas

@@ -34,6 +34,8 @@ En el bloque puedes elegir si quieres **encender** o **apagar** el LED y **qué 
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 La programación se basa en una secuencia cíclica donde cada LED permanece encendido durante un tiempo específico y luego pasa al siguiente estado de forma automática.
 
 ![Bloques programación semáforo](../assets/images/Semaforo.png "Bloques programación semáforo")
@@ -46,7 +48,7 @@ La programación se basa en una secuencia cíclica donde cada LED permanece ence
 
 Luego, el ciclo vuelve a comenzar con la luz verde y se repite de forma indefinida.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a perfeccionar tu semáforo con algunas de estas tres mejoras que te proponemos:
 

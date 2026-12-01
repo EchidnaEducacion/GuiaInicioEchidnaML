@@ -32,6 +32,8 @@ Si marcas la casilla que hay junto al bloque, verás en el escenario el valor qu
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 Revisamos continuamente el valor del micrófono y, según el nivel de ruido, encendemos o apagamos cada uno de los tres LED.
 
 ![Bloques programación Vúmetro](../assets/images/Ejemplo_vumetro.png "Bloques programación Vúmetro")
@@ -54,7 +56,7 @@ SI NO:
 
 Es probable que veas que los LED **parpadean** aunque el ruido sea constante. Esto ocurre porque la señal del sonido cambia muy deprisa: el micrófono capta las vibraciones de la onda sonora y cada lectura da un valor distinto. En la primera propuesta de Mejóralo aprenderás a solucionarlo.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 

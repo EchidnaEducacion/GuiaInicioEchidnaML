@@ -90,6 +90,14 @@ Para leer el sensor de luz usamos el bloque `leer sensor luz`:
 
 ## **2** Programamos
 
+Replica el ejemplo y mejóralo
+
+---
+
+<!-- _class: subseccion -->
+
+## **2.1** Replica el ejemplo
+
 Construimos el programa y vemos cómo funciona
 
 ---
@@ -138,9 +146,9 @@ Errores típicos:
 
 ---
 
-<!-- _class: seccion -->
+<!-- _class: subseccion -->
 
-## **3** Mejóralo
+## **2.2** Mejóralo
 
 Tres retos, de menos a más difícil
 
@@ -216,7 +224,7 @@ de colores. Mezclando rojo, verde y azul a tope sale el blanco.
 
 <!-- _class: seccion -->
 
-## **4** Evaluación
+## **3** Evaluación
 
 Comprueba lo que has conseguido
 

@@ -32,6 +32,8 @@ Nos da valores entre **0** (no hay luz) y **1023** (mucha luz). Si marcas la cas
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 Revisamos continuamente el valor del sensor de luz: si es menor que un cierto umbral, encendemos el LED; en caso contrario, lo apagamos.
 
 ![Bloques programación interruptor crepuscular](../assets/images/Ejemplo_sensor_luz.png "Bloques programación interruptor crepuscular")
@@ -50,7 +52,7 @@ SI NO (si registra valores mayores o iguales a 200):
 
 El valor 200 actúa como el umbral que define cuándo debe encenderse o apagarse la luz.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 

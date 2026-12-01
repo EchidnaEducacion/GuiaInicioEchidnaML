@@ -30,6 +30,8 @@ Para controlar el LED RGB usamos el bloque `LED R G B`, en el que damos a cada c
 
 ## 2. Programamos
 
+### 2.1 Replica el ejemplo
+
 Revisamos continuamente la temperatura y encendemos el LED RGB de un color según la zona en la que esté: para el azul solo damos valor al canal B, para el verde solo al G y para el rojo solo al R.
 
 ![Bloques programación Termómetro de colores](../assets/images/Ejemplo_temperatura_RGB.png "Bloques programación Termómetro de colores")
@@ -52,7 +54,7 @@ SI NO:
 
 El segundo `si ... si no` solo se comprueba cuando la temperatura no es menor de 20 °C. Así, con dos condicionales, distinguimos tres zonas.
 
-## 3. Mejóralo
+### 2.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
