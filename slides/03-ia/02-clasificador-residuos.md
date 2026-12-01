@@ -291,7 +291,7 @@ Comprueba lo que has conseguido
 ## Comprueba lo que sabes
 
 1. ¿Por qué conviene añadir **muchas imágenes distintas** a cada clase?
-2. ¿Qué hace el bloque `imagen de vídeo`?
+2. Enseñas tu **mano** a la cámara y pulsas espacio. ¿Qué ocurre?
 3. ¿Por qué probamos el modelo con residuos que **no** usamos al entrenar?
 4. ¿Qué ángulo cierra las tapas? ¿Y cuál las abre?
 
@@ -299,8 +299,9 @@ Comprueba lo que has conseguido
 Respuestas:
 1. Para que el modelo aprenda cómo es la clase y no solo esas fotos
    concretas: así reconoce residuos nuevos.
-2. Da la imagen que está viendo la cámara en ese momento, para pasarla al
-   bloque `clasificar imagen`.
+2. Se abre uno de los dos contenedores: el modelo solo conoce las clases
+   azul y amarillo y coloca la mano en una de ellas, y el programa no
+   comprueba la confianza (eso es lo que arregla Mejóralo 2).
 3. Para comprobar que ha aprendido y no solo ha memorizado las imágenes.
 4. 90° las cierra y 180° las abre.
 -->
@@ -352,7 +353,7 @@ alumnado marca los que cree haber conseguido.
 ## Comprueba lo que sabes: respuestas
 
 1. Para que el modelo aprenda cómo es la clase y no solo esas fotos concretas: así reconoce residuos nuevos.
-2. Da la imagen que está viendo la cámara en ese momento, para pasarla al bloque `clasificar imagen`.
+2. Se abre uno de los dos contenedores: el modelo solo conoce las clases azul y amarillo y coloca la mano en una de ellas, y el programa no comprueba la confianza (eso es lo que arregla Mejóralo 2).
 3. Para comprobar que ha aprendido y no solo ha memorizado las imágenes.
 4. 90° las cierra y 180° las abre.
 

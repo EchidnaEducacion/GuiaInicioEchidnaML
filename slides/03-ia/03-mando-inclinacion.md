@@ -293,15 +293,15 @@ Comprueba lo que has conseguido
 
 1. ¿Por qué el modelo tiene **2 columnas**?
 2. ¿Qué valores da el eje X al inclinar la placa a la **izquierda**? ¿Y a la **derecha**?
-3. ¿Para qué sirve el bloque `unir` en este programa?
+3. Inclinas la placa a la **derecha** y mantienes pulsado **SL** durante **2&nbsp;segundos**. ¿Cuántos pasos se mueve el echidna?
 4. ¿Qué diferencia hay con **2.11 Movemos el echidna**, que también usa el acelerómetro?
 
 <!--
 Respuestas:
 1. Porque cada ejemplo tiene dos números: el eje X y el eje Y.
 2. Negativos (hasta -1) a la izquierda y positivos (hasta 1) a la derecha.
-3. Para juntar acelX y acelY con una coma, que es el formato que espera
-   el modelo.
+3. Unos 80 pasos a la derecha: mientras SL sigue pulsado, el programa
+   clasifica y suma 20 a x cada 0,5 segundos, unas 4 veces en 2 segundos.
 4. En 2.11 la dirección se decide con umbrales que pone quien programa
    (0,5 y -0,5); aquí la aprende el modelo a partir de ejemplos.
 -->
@@ -354,7 +354,7 @@ alumnado marca los que cree haber conseguido.
 
 1. Porque cada ejemplo tiene dos números: el eje X y el eje Y.
 2. Negativos (hasta -1) a la izquierda y positivos (hasta 1) a la derecha.
-3. Para juntar acelX y acelY con una coma, que es el formato que espera el modelo.
+3. Unos 80 pasos a la derecha: mientras SL sigue pulsado, el programa clasifica y suma 20 a x cada 0,5 segundos, unas 4 veces en 2 segundos.
 4. En 2.11 la dirección se decide con umbrales que pone quien programa (0,5 y -0,5); aquí la aprende el modelo a partir de ejemplos.
 
 <!--

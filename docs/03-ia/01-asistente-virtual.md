@@ -108,11 +108,11 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. ¿Qué es una **clase**? ¿Y un **ejemplo**?
 2. ¿Por qué probamos el modelo con frases que **no** están en los ejemplos?
 3. ¿Qué hacemos si el modelo se equivoca o la confianza es baja?
-4. ¿Para qué sirve comprobar la **confianza** en el programa?
+4. Escribes «Ya es de día» y el modelo la clasifica como **Apaga** con un **55 %** de confianza. ¿Qué hace el programa?
 
 !!! comprueba "Compruébalo"
 
-    Las respuestas están en el propio proyecto: la 1 en «2.1 Entrenar: clases y ejemplos», la 2 y la 3 en «2.3 Probar» y la 4 en «Cómo funciona». Pruébalo también en LearningML: escribe frases que no estén en los ejemplos y mira en qué clase las coloca y con qué confianza.
+    Las respuestas de la 1 a la 3 están en el propio proyecto: la 1 en «2.1 Entrenar: clases y ejemplos» y la 2 y la 3 en «2.3 Probar». Para la 4, escribe en LearningML frases que no estén en los ejemplos hasta encontrar una con menos de 60 % de confianza; después escríbela en el programa y mira qué hace el echidna.
 
 ### 4.2 He conseguido
 
@@ -143,4 +143,4 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
     1. Una clase es cada categoría en la que el modelo puede clasificar un dato (Enciende, Apaga); un ejemplo es cada dato que añadimos a una clase.
     2. Para comprobar que ha aprendido y no solo ha memorizado los ejemplos.
     3. Volver a Entrenar: revisar los ejemplos, añadir otros nuevos y aprender de nuevo.
-    4. Para no actuar cuando el modelo no está seguro de su respuesta.
+    4. No apaga el LED: la confianza (55) no pasa de 60, así que el echidna dice «No te he entendido» y el LED se queda como estaba.
