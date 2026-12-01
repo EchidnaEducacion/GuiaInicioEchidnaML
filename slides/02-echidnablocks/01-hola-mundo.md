@@ -101,7 +101,7 @@ En el bloque elegimos:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -228,6 +228,58 @@ Crea un **objeto** en EchidnaML que cambie de **disfraz** para simular en la pan
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que el LED se encienda y se apague siguiendo **un ritmo que tú decidas**, con `encender LED`, `esperar` y `por siempre`.
+
+Algunas ideas, por si te sirven:
+
+- **Faro:** un destello corto y una pausa larga.
+- **SOS:** tres destellos cortos, tres largos y tres cortos, en Morse.
+- **Latido:** dos destellos rápidos seguidos y una pausa.
+
+<!--
+Reto abierto: sin Pista ni Ayuda. Las ideas son un punto de partida, no
+una obligación; vale cualquier proyecto que use el LED con los bloques de
+este proyecto.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -263,6 +315,7 @@ Respuestas:
 - Cambiar la velocidad del parpadeo (Mejóralo 1).
 - Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
 - Simular el LED en la pantalla con mensajes (Mejóralo 3).
+- Crear un proyecto propio con un LED que parpadea a su ritmo (Crea).
 
 </div>
 
@@ -272,7 +325,7 @@ Rúbrica orientativa:
   el LED parpadee.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
 - Avanzado: además, resuelve el reto 3 sincronizando el objeto con
-  mensajes.
+  mensajes y crea un proyecto propio.
 -->
 
 ---

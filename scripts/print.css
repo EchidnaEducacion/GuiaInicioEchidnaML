@@ -191,20 +191,34 @@ img.solo-web { display: none; }
    WeasyPrint no pliega <details> y el PDF se imprime para el alumnado. */
 details.respuestas { display: none; }
 
-/* «Compruébalo» (!!! comprueba): sí sale en el PDF, en un recuadro naranja. */
-.admonition.comprueba {
+/* «Compruébalo» (!!! comprueba) y «Tu plan» (!!! plan): sí salen en el PDF,
+   en un recuadro naranja. */
+.admonition.comprueba,
+.admonition.plan {
   border-left: 3pt solid var(--echidna-orange);
   background: var(--echidna-peach);
   padding: .4rem .8rem;
   margin: .6rem 0;
   break-inside: avoid;
 }
-.admonition.comprueba > .admonition-title {
+.admonition.comprueba > .admonition-title,
+.admonition.plan > .admonition-title {
   font-weight: 700;
   color: var(--echidna-orange-dark);
   margin: 0 0 .2rem;
 }
-.admonition.comprueba > p:last-child { margin-bottom: 0; }
+.admonition.comprueba > p:last-child,
+.admonition.plan > p:last-child { margin-bottom: 0; }
+
+/* «Tu plan»: dos líneas para escribirlo a mano en la copia impresa. */
+.admonition.plan::after {
+  content: "";
+  display: block;
+  height: 8mm;
+  margin-top: 8mm;
+  border-top: .6pt solid #999;
+  border-bottom: .6pt solid #999;
+}
 
 /* Listas de logros de la Evaluación (<div class="logros">): casillas
    dibujadas para marcar a mano en la copia impresa. La lista no se parte

@@ -192,6 +192,7 @@
    lo que sabes»: recuadros con los colores de marca en lugar del azul de
    «note»; el de las respuestas, plegable. */
 .md-typeset .admonition.comprueba,
+.md-typeset .admonition.plan,
 .md-typeset .admonition.respuestas,
 .md-typeset details.respuestas {
   border-color: var(--md-echidna-orange);
@@ -204,6 +205,13 @@
   background-color: var(--md-echidna-orange);
   -webkit-mask-image: var(--md-admonition-icon--question);
   mask-image: var(--md-admonition-icon--question);
+}
+
+/* «Tu plan» (!!! plan) de «Crea»: mismo recuadro, con icono de lápiz. */
+.md-typeset .plan > .admonition-title::before {
+  background-color: var(--md-echidna-orange);
+  -webkit-mask-image: var(--md-admonition-icon--note);
+  mask-image: var(--md-admonition-icon--note);
 }
 
 .md-typeset .respuestas > summary::after {

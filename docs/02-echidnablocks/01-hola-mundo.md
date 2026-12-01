@@ -65,6 +65,22 @@ Una vez que consigas hacer parpadear el LED, prueba a realizar estas modificacio
 2. **Sombra de señal:** Intenta que el LED esté encendido mucho tiempo (`2` segundos) y apagado muy poco tiempo (`0.1` segundos).
 3. **LED virtual en pantalla:** Crea un objeto en EchidnaML que cambie de disfraz para simular en la pantalla el mismo parpadeo que ocurre en la placa real. **Pista:** para sincronizar el objeto LED, lo podemos hacer mediante mensajes.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se apague siguiendo un ritmo que tú decidas. Usa los bloques de este proyecto: `encender LED`, `esperar` y `por siempre`.
+
+Algunas ideas, por si te sirven:
+
+* **Faro:** un destello corto y una pausa larga, como la luz de un faro.
+* **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
+* **Latido:** dos destellos rápidos seguidos y una pausa, como un corazón.
+
+!!! plan "Tu plan"
+
+    Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará: «Mi proyecto hará … y usará …».
+
+**Muéstralo:** cuando funcione, enséñaselo a un compañero o a la clase y explica cómo funciona y qué decisiones has tomado.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
@@ -86,6 +102,7 @@ Una vez que consigas hacer parpadear el LED, prueba a realizar estas modificacio
 * Cambiar la velocidad del parpadeo (Mejóralo 1).
 * Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
 * Simular el LED en la pantalla con mensajes (Mejóralo 3).
+* Crear un proyecto propio con un LED que parpadea a su ritmo (Crea).
 
 </div>
 
