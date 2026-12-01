@@ -191,6 +191,33 @@ img.solo-web { display: none; }
    WeasyPrint no pliega <details> y el PDF se imprime para el alumnado. */
 details.respuestas { display: none; }
 
+/* Pista y Ayuda de «Mejóralo» (??? pista / ??? ayuda): en la web van
+   plegadas; en el PDF se ven, en un recuadro titulado «Pista» o «Ayuda»
+   (en papel no se pueden desplegar). */
+details.pista,
+details.ayuda {
+  border-left: 3pt solid var(--echidna-orange);
+  background: var(--echidna-peach);
+  padding: .4rem .8rem;
+  margin: .4rem 0 .6rem;
+  break-inside: avoid;
+}
+details.pista > summary,
+details.ayuda > summary {
+  font-size: 0;
+  margin: 0 0 .2rem;
+}
+details.pista > summary::before,
+details.ayuda > summary::before {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--echidna-orange-dark);
+}
+details.pista > summary::before { content: "Pista"; }
+details.ayuda > summary::before { content: "Ayuda"; }
+details.pista > p:last-child,
+details.ayuda > p:last-child { margin-bottom: 0; }
+
 /* «Compruébalo» (!!! comprueba) y «Tu plan» (!!! plan): sí salen en el PDF,
    en un recuadro naranja. */
 .admonition.comprueba,
