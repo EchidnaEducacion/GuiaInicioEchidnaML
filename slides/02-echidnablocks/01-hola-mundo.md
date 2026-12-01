@@ -247,9 +247,11 @@ Algunas ideas, por si te sirven:
 - **Latido:** dos destellos rápidos seguidos y una pausa.
 
 <!--
-Reto abierto: sin Pista ni Ayuda. Las ideas son un punto de partida, no
-una obligación; vale cualquier proyecto que use el LED con los bloques de
-este proyecto.
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto que use el
+LED con los bloques de este proyecto.
 -->
 
 ---

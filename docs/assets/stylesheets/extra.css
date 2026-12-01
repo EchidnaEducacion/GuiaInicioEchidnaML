@@ -192,11 +192,11 @@
    lo que sabes»: recuadros con los colores de marca en lugar del azul de
    «note»; el de las respuestas, plegable. */
 .md-typeset .admonition.comprueba,
-.md-typeset .admonition.plan,
 .md-typeset .admonition.respuestas,
 .md-typeset details.respuestas,
 .md-typeset details.pista,
-.md-typeset details.ayuda {
+.md-typeset details.ayuda,
+.md-typeset details.ideas {
   border-color: var(--md-echidna-orange);
   background-color: #e66a001a; /* naranja translúcido: vale en claro y oscuro */
 }
@@ -209,17 +209,12 @@
   mask-image: var(--md-admonition-icon--question);
 }
 
-/* «Tu plan» (!!! plan) de «Crea»: mismo recuadro, con icono de lápiz. */
-.md-typeset .plan > .admonition-title::before {
-  background-color: var(--md-echidna-orange);
-  -webkit-mask-image: var(--md-admonition-icon--note);
-  mask-image: var(--md-admonition-icon--note);
-}
-
 /* Pista y Ayuda de «Mejóralo» (??? pista "Ver pista", ??? ayuda "Ver
-   ayuda"): plegadas como las respuestas, con icono de bombilla. */
+   ayuda") e ideas de «Crea» (??? ideas "Ver ideas"): plegadas como las
+   respuestas, con icono de bombilla. */
 .md-typeset .pista > summary::before,
-.md-typeset .ayuda > summary::before {
+.md-typeset .ayuda > summary::before,
+.md-typeset .ideas > summary::before {
   background-color: var(--md-echidna-orange);
   -webkit-mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>');
   mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>');
@@ -227,6 +222,7 @@
 
 .md-typeset .pista > summary::after,
 .md-typeset .ayuda > summary::after,
+.md-typeset .ideas > summary::after,
 .md-typeset .respuestas > summary::after {
   color: var(--md-echidna-orange);
 }

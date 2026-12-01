@@ -191,11 +191,12 @@ img.solo-web { display: none; }
    WeasyPrint no pliega <details> y el PDF se imprime para el alumnado. */
 details.respuestas { display: none; }
 
-/* Pista y Ayuda de «Mejóralo» (??? pista / ??? ayuda): en la web van
-   plegadas; en el PDF se ven, en un recuadro titulado «Pista» o «Ayuda»
-   (en papel no se pueden desplegar). */
+/* Pista y Ayuda de «Mejóralo» (??? pista / ??? ayuda) e ideas de «Crea»
+   (??? ideas): en la web van plegadas; en el PDF se ven, en un recuadro
+   titulado «Pista», «Ayuda» o «Ideas» (en papel no se pueden desplegar). */
 details.pista,
-details.ayuda {
+details.ayuda,
+details.ideas {
   border-left: 3pt solid var(--echidna-orange);
   background: var(--echidna-peach);
   padding: .4rem .8rem;
@@ -203,49 +204,39 @@ details.ayuda {
   break-inside: avoid;
 }
 details.pista > summary,
-details.ayuda > summary {
+details.ayuda > summary,
+details.ideas > summary {
   font-size: 0;
   margin: 0 0 .2rem;
 }
 details.pista > summary::before,
-details.ayuda > summary::before {
+details.ayuda > summary::before,
+details.ideas > summary::before {
   font-size: 10pt;
   font-weight: 700;
   color: var(--echidna-orange-dark);
 }
 details.pista > summary::before { content: "Pista"; }
 details.ayuda > summary::before { content: "Ayuda"; }
+details.ideas > summary::before { content: "Ideas"; }
 details.pista > p:last-child,
 details.ayuda > p:last-child { margin-bottom: 0; }
+details.ideas > ul { margin-bottom: 0; }
 
-/* «Compruébalo» (!!! comprueba) y «Tu plan» (!!! plan): sí salen en el PDF,
-   en un recuadro naranja. */
-.admonition.comprueba,
-.admonition.plan {
+/* «Compruébalo» (!!! comprueba): sí sale en el PDF, en un recuadro naranja. */
+.admonition.comprueba {
   border-left: 3pt solid var(--echidna-orange);
   background: var(--echidna-peach);
   padding: .4rem .8rem;
   margin: .6rem 0;
   break-inside: avoid;
 }
-.admonition.comprueba > .admonition-title,
-.admonition.plan > .admonition-title {
+.admonition.comprueba > .admonition-title {
   font-weight: 700;
   color: var(--echidna-orange-dark);
   margin: 0 0 .2rem;
 }
-.admonition.comprueba > p:last-child,
-.admonition.plan > p:last-child { margin-bottom: 0; }
-
-/* «Tu plan»: dos líneas para escribirlo a mano en la copia impresa. */
-.admonition.plan::after {
-  content: "";
-  display: block;
-  height: 8mm;
-  margin-top: 8mm;
-  border-top: .6pt solid #999;
-  border-bottom: .6pt solid #999;
-}
+.admonition.comprueba > p:last-child { margin-bottom: 0; }
 
 /* Listas de logros de la Evaluación (<div class="logros">): casillas
    dibujadas para marcar a mano en la copia impresa. La lista no se parte

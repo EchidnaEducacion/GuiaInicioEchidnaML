@@ -71,19 +71,13 @@ Una vez que consigas hacer parpadear el LED, prueba a realizar estas modificacio
 
 ### 2.3 Crea
 
-Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se apague siguiendo un ritmo que tú decidas. Usa los bloques de este proyecto: `encender LED`, `esperar` y `por siempre`.
+Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se apague siguiendo un ritmo que tú decidas, con `encender LED`, `esperar` y `por siempre`.
 
-Algunas ideas, por si te sirven:
+??? ideas "Ver ideas"
 
-* **Faro:** un destello corto y una pausa larga, como la luz de un faro.
-* **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
-* **Latido:** dos destellos rápidos seguidos y una pausa, como un corazón.
-
-!!! plan "Tu plan"
-
-    Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará: «Mi proyecto hará … y usará …».
-
-**Muéstralo:** cuando funcione, enséñaselo a un compañero o a la clase y explica cómo funciona y qué decisiones has tomado.
+    * **Faro:** un destello corto y una pausa larga, como la luz de un faro.
+    * **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
+    * **Latido:** dos destellos rápidos seguidos y una pausa, como un corazón.
 
 ## 3. Evaluación
 
@@ -106,7 +100,6 @@ Algunas ideas, por si te sirven:
 * Cambiar la velocidad del parpadeo (Mejóralo 1).
 * Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
 * Simular el LED en la pantalla con mensajes (Mejóralo 3).
-* Crear un proyecto propio con un LED que parpadea a su ritmo (Crea).
 
 </div>
 
