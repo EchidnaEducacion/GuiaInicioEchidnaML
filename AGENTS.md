@@ -31,10 +31,13 @@ alumnado que empiezan con la placa.
   imagen de la lupa y avisos de montaje (por ejemplo, el selector MkMk o
   la alimentación de los servos). `#### Programación`: el bloque del
   componente (ver «Bloque del componente»).
-- **Pista y Ayuda en «Mejóralo»**: **Pista:** da información sobre cómo
-  hacerlo (un bloque, un valor, una idea) y **Ayuda:** da la solución
-  (captura del programa o ejemplo de EchidnaML). Van en negrita al final de
-  la propuesta, o en párrafo aparte tras la lista si incluyen imagen.
+- **Pista y Ayuda en «Mejóralo»**: la Pista da información sobre cómo
+  hacerlo (un bloque, un valor, una idea) y la Ayuda da la solución
+  (captura del programa o ejemplo de EchidnaML). Van plegadas dentro de su
+  reto, sangradas 4 espacios bajo el punto de la lista y con el texto 8
+  espacios: `??? pista "Ver pista"` y, si la hay, `??? ayuda "Ver ayuda"`
+  debajo, para que se intente el reto antes de leerlas. En el PDF se ven,
+  en un recuadro «Pista» o «Ayuda».
 - **Estructura fija de cada proyecto con IA** (sección 3, LearningML): la
   misma, con un apartado nuevo tras el 1, que sigue las fases del manual:
   `## 1. Qué vamos a hacer` (con 1.1 y 1.2), `## 2. Entrenamos el modelo`
