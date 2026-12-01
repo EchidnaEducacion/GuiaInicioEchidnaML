@@ -334,17 +334,34 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A crear un **modelo de machine learning** que clasifica **textos**.
-- A organizar los datos en **clases** y a añadir **ejemplos** a cada una.
-- A **entrenar**, **probar** y **mejorar** un modelo.
-- A usar la **confianza** del modelo para decidir si me fío de su respuesta.
-- A usar el modelo en EchidnaBlocks para controlar la placa.
+- Sé entrenar en LearningML un modelo que clasifica frases en **Enciende** y **Apaga**.
+- Sé explicar qué es una **clase** y qué es un **ejemplo** con este proyecto.
+- Sé mejorar el modelo cuando se equivoca: añado ejemplos y vuelvo a aprender.
+- Sé explicar qué hace el programa cuando la **confianza** no pasa de 60.
+- Sé usar el bloque `clasificar texto` para encender y apagar el LED RGB.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Una clase es cada categoría en la que el modelo puede clasificar un dato (Enciende, Apaga); un ejemplo es cada dato que añadimos a una clase.
+2. Para comprobar que ha aprendido y no solo ha memorizado los ejemplos.
+3. Volver a Entrenar: revisar los ejemplos, añadir otros nuevos y aprender de nuevo.
+4. Para no actuar cuando el modelo no está seguro de su respuesta.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 4.1»). Antes de
+mostrarlas, que el alumnado las busque en el proyecto (2.1, 2.3 y Cómo
+funciona) y pruebe frases nuevas en LearningML.
 -->
 
 ---

@@ -100,3 +100,47 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Más exigente:** Cambia el 60 de confianza por 80. ¿Qué ocurre con las frases que antes entendía con dudas?
 2. **Entrénalo mejor:** Busca frases que el asistente no entienda o clasifique mal, añádelas como ejemplos a su clase y vuelve a entrenar el modelo. ¿Sube la confianza?
 3. **Elige el color:** Añade las clases **Rojo**, **Verde** y **Azul** para que, además de encender y apagar, el asistente cambie el color del LED RGB según lo que le pidas.
+
+## 4. Evaluación
+
+### 4.1 Comprueba lo que sabes
+
+1. ¿Qué es una **clase**? ¿Y un **ejemplo**?
+2. ¿Por qué probamos el modelo con frases que **no** están en los ejemplos?
+3. ¿Qué hacemos si el modelo se equivoca o la confianza es baja?
+4. ¿Para qué sirve comprobar la **confianza** en el programa?
+
+!!! comprueba "Compruébalo"
+
+    Las respuestas están en el propio proyecto: la 1 en «2.1 Entrenar: clases y ejemplos», la 2 y la 3 en «2.3 Probar» y la 4 en «Cómo funciona». Pruébalo también en LearningML: escribe frases que no estén en los ejemplos y mira en qué clase las coloca y con qué confianza.
+
+### 4.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Entrenar un modelo que distingue Enciende y Apaga.
+* Encender y apagar el LED RGB escribiendo órdenes.
+* Hacer el asistente más exigente con la confianza (Mejóralo 1).
+* Mejorar el modelo con nuevos ejemplos (Mejóralo 2).
+* Cambiar el color del LED RGB con clases nuevas (Mejóralo 3).
+
+</div>
+
+### 4.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé entrenar en LearningML un modelo que clasifica frases en **Enciende** y **Apaga**.
+* Sé explicar qué es una **clase** y qué es un **ejemplo** con este proyecto.
+* Sé mejorar el modelo cuando se equivoca: añado ejemplos y vuelvo a aprender.
+* Sé explicar qué hace el programa cuando la **confianza** no pasa de 60.
+* Sé usar el bloque `clasificar texto` para encender y apagar el LED RGB.
+
+</div>
+
+??? respuestas "Ver respuestas de 4.1"
+
+    1. Una clase es cada categoría en la que el modelo puede clasificar un dato (Enciende, Apaga); un ejemplo es cada dato que añadimos a una clase.
+    2. Para comprobar que ha aprendido y no solo ha memorizado los ejemplos.
+    3. Volver a Entrenar: revisar los ejemplos, añadir otros nuevos y aprender de nuevo.
+    4. Para no actuar cuando el modelo no está seguro de su respuesta.
