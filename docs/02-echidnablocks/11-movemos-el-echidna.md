@@ -79,3 +79,46 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Sin salirse de la pantalla:** Haz que el personaje vuelva al centro del escenario al hacer clic en la bandera verde y que no pueda salirse por los bordes. **Pista:** usa el bloque `rebotar si toca un borde`.
 2. **Salto con efectos:** Haz que, cada vez que el personaje salte, suene el **zumbador** y se encienda el **LED RGB**.
 3. **Recoge la comida:** Añade un nuevo objeto (por ejemplo, una hormiga) en una posición al azar. Cuando el echidna lo toque, suma un punto a una **variable** y mueve la comida a otra posición al azar.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué valor da el eje **z** con la placa en reposo?
+2. ¿Qué pasa si inclinas la placa **muy poco**?
+3. ¿Qué es un **hilo** y por qué usamos dos?
+4. ¿Cuántos pasos sube el echidna al saltar?
+
+!!! comprueba "Compruébalo"
+
+    Inclina y agita la placa mirando los valores del acelerómetro en EchidnaML. Para la 4, sigue el bloque `repetir` del salto.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Mover el echidna inclinando la placa y hacerlo saltar.
+* Que no se salga de la pantalla (Mejóralo 1).
+* Que suene el zumbador y se encienda el LED RGB al saltar (Mejóralo 2).
+* Recoger comida y contar los puntos (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé explicar qué pasa si inclino poco la placa y por qué.
+* Sé decir qué valor da el eje z con la placa en reposo.
+* Sé calcular cuántos pasos sube el echidna al saltar.
+* Sé animar el echidna cambiando de disfraz.
+* Sé explicar qué es un hilo y por qué usamos dos.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Alrededor de 1.
+    2. Nada: no se llega al umbral de 0,5 y el echidna se queda quieto.
+    3. Un grupo de bloques que funciona a la vez que otros. Usamos dos para que el echidna pueda moverse y saltar al mismo tiempo.
+    4. 50 pasos: repite 10 veces sumar 5.

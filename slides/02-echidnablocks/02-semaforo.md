@@ -293,15 +293,32 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A diseñar **secuencias temporizadas**: eventos que ocurren en un orden y un tiempo exactos.
-- A controlar varios componentes (los LED) de forma coordinada.
-- A estructurar un ciclo de estados infinito (**programación cíclica**).
+- Sé calcular cuánto dura un ciclo del semáforo y cambiar el tiempo de una fase.
+- Sé explicar qué pasa si falta un bloque `apagar LED` en la secuencia.
+- Sé explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. 12 segundos: 5 (verde) + 2 (naranja) + 5 (rojo).
+2. El LED verde no se apaga nunca: se queda encendido junto al naranja y al rojo.
+3. Cambiar el último `esperar` de 5 a 10 segundos.
+4. Una serie de acciones que ocurren en un orden fijo y durante un tiempo exacto, como las fases del semáforo.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

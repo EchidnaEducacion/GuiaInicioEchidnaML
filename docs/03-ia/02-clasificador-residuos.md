@@ -105,3 +105,46 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Dímelo en pantalla:** Haz que el echidna diga a qué contenedor va el residuo ("¡Al amarillo!" o "¡Al azul!").
 2. **Solo si está seguro:** Usa el bloque `confianza para la imagen` para que solo abra un contenedor si la confianza es mayor de 70; si no, el echidna dirá "No estoy seguro, prueba otra vez".
 3. **Contenedor verde:** Añade la clase **verde** (vidrio) con imágenes de botellas y tarros, un tercer servomotor en el pin **D4** y el LED RGB en verde.
+
+## 4. Evaluación
+
+### 4.1 Comprueba lo que sabes
+
+1. ¿Por qué conviene añadir **muchas imágenes distintas** a cada clase?
+2. ¿Qué hace el bloque `imagen de vídeo`?
+3. ¿Por qué probamos el modelo con residuos que **no** usamos al entrenar?
+4. ¿Qué ángulo cierra las tapas? ¿Y cuál las abre?
+
+!!! comprueba "Compruébalo"
+
+    Las respuestas están en el propio proyecto, en «2. Entrenamos el modelo» y «Cómo funciona». Pruébalo también: enseña a la cámara residuos que no usaste al entrenar y mira la clase y la confianza.
+
+### 4.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Entrenar un modelo que distingue envases y cartón.
+* Abrir el contenedor correcto con el servo y encender el LED de su color.
+* Que el echidna diga a qué contenedor va (Mejóralo 1).
+* Abrir solo si el modelo está seguro (Mejóralo 2).
+* Añadir el contenedor verde (Mejóralo 3).
+
+</div>
+
+### 4.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé entrenar un modelo que clasifica imágenes de residuos en sus clases.
+* Sé explicar por qué cada clase necesita muchas imágenes distintas.
+* Sé usar `imagen de vídeo` y `clasificar imagen` para clasificar lo que ve la cámara.
+* Sé mover el servo al ángulo que abre las tapas y al que las cierra.
+
+</div>
+
+??? respuestas "Ver respuestas de 4.1"
+
+    1. Para que el modelo aprenda cómo es la clase y no solo esas fotos concretas: así reconoce residuos nuevos.
+    2. Da la imagen que está viendo la cámara en ese momento, para pasarla al bloque `clasificar imagen`.
+    3. Para comprobar que ha aprendido y no solo ha memorizado las imágenes.
+    4. 90° las cierra y 180° las abre.

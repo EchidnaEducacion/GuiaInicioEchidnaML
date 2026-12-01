@@ -333,16 +333,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A crear un **modelo de machine learning** que clasifica **imágenes**.
-- A preparar buenas **imágenes de entrenamiento** para cada **clase**.
-- A usar la **cámara** (webcam) en EchidnaBlocks para clasificar lo que ve.
-- A mover un **servomotor de posición** a un ángulo concreto.
+- Sé entrenar un modelo que clasifica imágenes de residuos en sus clases.
+- Sé explicar por qué cada clase necesita muchas imágenes distintas.
+- Sé usar `imagen de vídeo` y `clasificar imagen` para clasificar lo que ve la cámara.
+- Sé mover el servo al ángulo que abre las tapas y al que las cierra.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Para que el modelo aprenda cómo es la clase y no solo esas fotos concretas: así reconoce residuos nuevos.
+2. Da la imagen que está viendo la cámara en ese momento, para pasarla al bloque `clasificar imagen`.
+3. Para comprobar que ha aprendido y no solo ha memorizado las imágenes.
+4. 90° las cierra y 180° las abre.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 4.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

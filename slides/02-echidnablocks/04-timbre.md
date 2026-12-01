@@ -288,15 +288,32 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A controlar un actuador de sonido (el **zumbador**) con un botón de entrada.
-- A evaluar estados en tiempo real: pulsado o soltado.
-- A usar el condicional **`si ... si no`** para que el zumbador suene solo mientras el pulsador está pulsado.
+- Sé hacer que el zumbador suene con un pulsador y cambiar qué pulsador lo activa.
+- Sé explicar en qué se diferencia el timbre del interruptor de luz al soltar el botón.
+- Sé explicar qué pasa si quito `apagar zumbador` del `si no`.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. El zumbador empieza a sonar al pulsar SL y ya no deja de sonar.
+2. Girando el potenciómetro Volume de la placa.
+3. Elegir SR en el bloque `¿botón pulsado?`.
+4. En el interruptor, el LED se queda como está al soltar el botón; en el timbre, el sonido dura solo mientras el botón está pulsado.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

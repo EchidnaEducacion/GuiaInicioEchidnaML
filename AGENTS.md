@@ -24,8 +24,8 @@ alumnado que empiezan con la placa.
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica) y `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil). Más adelante se añadirán `### 2.3 Crea` y
-  `## 3. Evaluación`. Mantén este patrón al añadir un proyecto.
+  a más difícil), y `## 3. Evaluación` (ver «Evaluación»). Más adelante
+  se añadirá `### 2.3 Crea`. Mantén este patrón al añadir un proyecto.
 - **Qué vamos a usar (1.2)**: dos subapartados. `#### Componentes`: lista
   de componentes (o frase con lo que se usa en los proyectos con IA),
   imagen de la lupa y avisos de montaje (por ejemplo, el selector MkMk o
@@ -42,10 +42,24 @@ alumnado que empiezan con la placa.
   `### 2.3 Probar`, que incluye volver a entrenar si no clasifica bien),
   y `## 3. Programamos`, con `### 3.1 Replica el ejemplo` (con
   **Cómo funciona**, incluida la comprobación de confianza) y
-  `### 3.2 Mejóralo` (más adelante, `### 3.3 Crea` y `## 4. Evaluación`).
+  `### 3.2 Mejóralo` (más adelante, `### 3.3 Crea`), y `## 4. Evaluación`.
   En el 1.2, el bloque que se
   presenta es el de LearningML que introduce el proyecto. Cómo abrir
   LearningML y su entorno se explica una sola vez en `docs/03-ia/index.md`.
+- **Evaluación** (`## 3.` o `## 4.` en IA; aquí, `N`): sale de la fase
+  Evaluación de las diapositivas. `### N.1 Comprueba lo que sabes`: las
+  cuatro preguntas y un recuadro `!!! comprueba "Compruébalo"` que dice
+  cómo comprobar las respuestas sin mirarlas (haciendo el cambio en
+  EchidnaML o buscándolas en el proyecto). `### N.2 He conseguido` y
+  `### N.3 Qué he aprendido`, dentro de `<div class="logros" markdown="1">`
+  (casillas). «Qué he aprendido» son los objetivos del 1.1, uno por
+  objetivo y en el mismo orden, redactados como algo **demostrable**
+  («Sé explicar qué pasa si quito el bloque `por siempre`»), no como
+  sensación; va después de las preguntas para que la autoevaluación se
+  apoye en ellas. Al final, las respuestas plegadas,
+  `??? respuestas "Ver respuestas de N.1"`, con el mismo texto que las
+  notas del docente; en el PDF se ocultan. La rúbrica y los errores
+  típicos no pasan a la guía.
 - **Bloque del componente**: en `#### Programación`, al final del 1.2, se
   presenta **un único bloque**, el del componente que introduce el proyecto
   (en Timbre, el zumbador y no los pulsadores): una frase con el nombre
@@ -139,8 +153,10 @@ alumnado que empiezan con la placa.
       Cuando llega la imagen, sustituye al marcador centrada y sin el
       recuadro de puntos, que es solo para lo pendiente.
       Las Pistas pueden ampliar las de la guía sin llevarlas a ella.
-      **3**: Comprueba lo que sabes, He conseguido… y Qué he aprendido
-      (objetivos del 1.1), las dos últimas con casillas (`.logros`).
+      **3**: Comprueba lo que sabes (respuestas en las notas), He
+      conseguido…, Qué he aprendido (con la misma redacción demostrable que
+      la guía) y Comprueba lo que sabes: respuestas, para corregir en
+      clase; He conseguido y Qué he aprendido con casillas (`.logros`).
     - **Proyectos con IA** (`slides/03-ia/`, plantilla
       `slides/03-ia/01-asistente-virtual.md`): cuatro fases, con una nueva
       tras la 1 que sigue el apartado 2 de la guía: `1 Qué vamos a hacer`,

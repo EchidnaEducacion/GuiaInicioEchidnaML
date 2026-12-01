@@ -61,3 +61,45 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **El echidna avisa:** Haz que el echidna del escenario diga "¡Qué frío!", "¡Qué bien se está!" o "¡Qué calor!" según el color que se encienda.
 2. **Tu paleta de colores:** Prueba a mezclar colores en el bloque `LED R G B` y descubre qué valores necesitas para conseguir **amarillo**, **morado**, **blanco** o tu color favorito. Después úsalos para añadir una zona **muy fría** (menos de 10 °C) y otra **muy caliente** (más de 35 °C).
 3. **Arcoíris:** Crea una variable y usa un bucle `repetir` para que el LED RGB pase poco a poco del azul al rojo, sumando 1 al rojo y restando 1 al azul en cada vuelta.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué valores pondrías en `LED R G B` para encender el LED en **rojo**?
+2. ¿De qué color se enciende con **22 °C**? ¿Y con **30 °C**?
+3. ¿Por qué hay un `si ... si no` dentro de otro?
+4. ¿Qué pasa si pones los tres colores a `255`? ¿Y a `0`?
+
+!!! comprueba "Compruébalo"
+
+    Prueba los valores en el bloque `LED R G B` y mira el color. Para la 2, sigue el programa paso a paso con cada temperatura.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Encender el LED RGB de un color según la temperatura.
+* Que el echidna diga si hace frío o calor (Mejóralo 1).
+* Crear colores nuevos y añadir más zonas (Mejóralo 2).
+* Pasar poco a poco del azul al rojo (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé poner los valores de `LED R G B` para conseguir rojo, blanco o apagado.
+* Sé ajustar la intensidad de un color con valores entre 0 y 255.
+* Sé decir de qué color se enciende el LED con una temperatura dada.
+* Sé explicar por qué hace falta un `si ... si no` dentro de otro para tres zonas.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. R = 255, G = 0, B = 0.
+    2. Con 22 °C, verde. Con 30 °C, rojo: 30 no es menor de 30.
+    3. Porque hay tres zonas y un `si ... si no` solo distingue dos.
+    4. Con los tres a 255, blanco; con los tres a 0, apagado.

@@ -59,3 +59,45 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Calibra tu aula:** Averigua qué valor lee el sensor de luz en tu mesa y ajusta el umbral exacto para que la luz se encienda solo cuando tapes el sensor con la mano. Para ver en pantalla el valor del sensor de luz, marca la casilla que hay junto al bloque `leer sensor luz`.
 2. **Fondo de día y noche:** Añade dos fondos al escenario de EchidnaML (uno soleado y otro nocturno). Haz que el fondo cambie en la pantalla al mismo tiempo que se enciende o apaga el LED en la placa.
 3. **Luz blanca:** Sustituye el LED verde por el **LED RGB** para que ilumine más: cuando haya oscuridad, se encenderá en color **blanco**, y cuando haya mucha luz, se apagará. **Pista:** con el bloque `LED R G B`, el blanco se consigue poniendo los tres colores a `255`, y para apagarlo los ponemos a `0`.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué valor da el sensor con **mucha luz**? ¿Y a **oscuras**?
+2. ¿Qué pasa si subimos el umbral a `800`?
+3. ¿Qué ocurre si cambiamos `<` por `>`?
+4. ¿Qué es un **umbral**?
+
+!!! comprueba "Compruébalo"
+
+    Tapa y destapa el sensor de luz mirando su valor en EchidnaML, y haz cada cambio en el programa para ver qué hace el LED. Para la 4, busca en tu programa el número que separa el día de la noche.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Encender el LED automáticamente cuando hay poca luz.
+* Ajustar el umbral a la luz de mi aula (Mejóralo 1).
+* Cambiar el fondo del escenario entre día y noche (Mejóralo 2).
+* Encender el LED RGB en blanco (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé explicar por qué el LED se enciende solo, sin tocar la placa.
+* Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
+* Sé explicar qué pasa si cambio `<` por `>` en la condición.
+* Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Con mucha luz, valores cercanos a 1023; a oscuras, cercanos a 0.
+    2. El LED se enciende con muy poca oscuridad: en un aula normal puede estar casi siempre encendido.
+    3. Funciona al revés: el LED se enciende de día y se apaga de noche.
+    4. El valor que marca el cambio de un estado a otro; aquí, entre día y noche.

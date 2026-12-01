@@ -41,9 +41,10 @@ Se publican como sitio web estático con
 [Licencia](docs/04-licencia.md).
 
 Todos los proyectos siguen la misma estructura: `1. Qué vamos a hacer` (con
-`1.1 Qué vamos a aprender` y `1.2 Qué vamos a usar`)
-y `2. Programamos` (con `2.1 Replica el ejemplo` y `2.2 Mejóralo`); los
-proyectos con IA añaden `2. Entrenamos el modelo` y programan en el 3.
+`1.1 Qué vamos a aprender` y `1.2 Qué vamos a usar`),
+`2. Programamos` (con `2.1 Replica el ejemplo` y `2.2 Mejóralo`) y
+`3. Evaluación`; los proyectos con IA añaden `2. Entrenamos el modelo`, así
+que programan en el 3 y evalúan en el 4.
 
 ### Diapositivas para el docente (en preparación)
 
@@ -111,7 +112,8 @@ Cada proyecto tendrá una presentación para el docente en Markdown
 Sigue las fases del proyecto: portada, `1. Qué vamos a hacer`,
 `2. Programamos` (con las pantallas `2.1 Replica el ejemplo` y
 `2.2 Mejóralo`: un reto por diapositiva, con su Pista y otra diapositiva de
-Ayuda), `3. Evaluación`, cierre y licencia.
+Ayuda), `3. Evaluación` (con una diapositiva final de respuestas), cierre y
+licencia.
 Las imágenes se toman de `docs/assets` a través del enlace simbólico
 `slides/assets`, así que se referencian igual que en los proyectos. Las notas
 del docente van en comentarios `<!-- ... -->` y se ven en el modo

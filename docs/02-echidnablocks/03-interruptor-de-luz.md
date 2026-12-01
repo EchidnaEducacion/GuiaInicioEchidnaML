@@ -73,3 +73,46 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 ![Bloques programación pulsador con memoria](../assets/images/Ejemplo_pulsador_memoria.png "Bloques programación pulsador con memoria")
 
 La clave es la variable **`estadoLED`**, que recuerda si el LED está apagado (`0`) o encendido (`1`). Cada vez que pulsamos **SL**, el programa cambia el LED al estado contrario y actualiza la variable. El bloque **`esperar hasta que no ¿botón SL pulsado?`** hace que el programa espere a que soltemos el pulsador; sin él, mientras lo mantenemos pulsado el LED se encendería y apagaría muchas veces seguidas.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. En este proyecto, ¿cuál es la **entrada** y cuál la **salida**?
+2. ¿Qué devuelve `¿botón SR pulsado?` si no pulsamos el botón?
+3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
+4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
+
+!!! comprueba "Compruébalo"
+
+    Prueba cada caso en la placa: pulsa SR, SL, los dos a la vez y suéltalos, y mira el LED. Para la 2, haz clic en el bloque `¿botón SR pulsado?` sin pulsar el botón. La respuesta a la 1 la tienes en «1.1 Qué vamos a aprender».
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Encender y apagar el LED con los pulsadores.
+* Hacer que el LED verde funcione al revés que el rojo (Mejóralo 1).
+* Simular el LED en la pantalla con mensajes (Mejóralo 2).
+* Encender y apagar el LED con un solo pulsador (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
+* Sé señalar cuál es la entrada y cuál la salida en este proyecto.
+* Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
+* Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
+* Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Entradas: los pulsadores SR y SL. Salida: el LED rojo.
+    2. Falso (0).
+    3. Se enciende el LED: el programa comprueba primero SR, y SL solo se mira si SR no está pulsado.
+    4. Nada: se queda como estaba, porque el programa solo cambia el LED cuando hay una pulsación.

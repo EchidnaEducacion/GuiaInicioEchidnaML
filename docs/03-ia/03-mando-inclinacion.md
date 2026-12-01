@@ -98,3 +98,46 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Pasos de gigante:** Cambia los 20 pasos y el tiempo de espera para que el echidna se mueva más rápido o más despacio.
 2. **Placa quieta:** Añade la clase **Quieta** con ejemplos de la placa en horizontal, para que el echidna no se mueva cuando no la inclinas.
 3. **Cuatro direcciones:** Añade las clases **Adelante** y **Atrás** (inclinando la placa en el eje Y) para que el echidna también se mueva hacia arriba y hacia abajo.
+
+## 4. Evaluación
+
+### 4.1 Comprueba lo que sabes
+
+1. ¿Por qué el modelo tiene **2 columnas**?
+2. ¿Qué valores da el eje X al inclinar la placa a la **izquierda**? ¿Y a la **derecha**?
+3. ¿Para qué sirve el bloque `unir` en este programa?
+4. ¿Qué diferencia hay con **2.11 Movemos el echidna**, que también usa el acelerómetro?
+
+!!! comprueba "Compruébalo"
+
+    Las respuestas están en el propio proyecto, en «2. Entrenamos el modelo» y «Cómo funciona». Pruébalo también: inclina la placa mirando los valores de los ejes en EchidnaML.
+
+### 4.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Entrenar un modelo con datos del acelerómetro.
+* Mover el echidna inclinando la placa y pulsando SL.
+* Cambiar la velocidad del echidna (Mejóralo 1).
+* Que el echidna no se mueva con la placa quieta (Mejóralo 2).
+* Mover el echidna en cuatro direcciones (Mejóralo 3).
+
+</div>
+
+### 4.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé entrenar un modelo que reconoce hacia dónde inclino la placa.
+* Sé recoger ejemplos del acelerómetro para cada clase.
+* Sé explicar por qué cada ejemplo tiene dos columnas y cómo las junta el bloque `unir`.
+* Sé explicar en qué se diferencia este mando del programa de 2.11, que usa umbrales.
+
+</div>
+
+??? respuestas "Ver respuestas de 4.1"
+
+    1. Porque cada ejemplo tiene dos números: el eje X y el eje Y.
+    2. Negativos (hasta -1) a la izquierda y positivos (hasta 1) a la derecha.
+    3. Para juntar acelX y acelY con una coma, que es el formato que espera el modelo.
+    4. En 2.11 la dirección se decide con umbrales que pone quien programa (0,5 y -0,5); aquí la aprende el modelo a partir de ejemplos.

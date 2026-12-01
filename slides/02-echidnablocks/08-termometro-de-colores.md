@@ -307,16 +307,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul) para conseguir otros.
-- A ajustar la **intensidad** de cada color con valores de 0 a 255.
-- A usar el **sensor de temperatura** como entrada para controlar un actuador.
-- A usar un condicional `si ... si no` **dentro de otro** para distinguir tres zonas de temperatura.
+- Sé poner los valores de `LED R G B` para conseguir rojo, blanco o apagado.
+- Sé ajustar la intensidad de un color con valores entre 0 y 255.
+- Sé decir de qué color se enciende el LED con una temperatura dada.
+- Sé explicar por qué hace falta un `si ... si no` dentro de otro para tres zonas.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. R = 255, G = 0, B = 0.
+2. Con 22 °C, verde. Con 30 °C, rojo: 30 no es menor de 30.
+3. Porque hay tres zonas y un `si ... si no` solo distingue dos.
+4. Con los tres a 255, blanco; con los tres a 0, apagado.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

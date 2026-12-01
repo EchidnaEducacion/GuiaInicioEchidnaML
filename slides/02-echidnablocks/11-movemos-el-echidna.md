@@ -295,17 +295,34 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A utilizar el **acelerómetro** para detectar la **inclinación** y los **movimientos bruscos** de la placa.
-- A leer los valores de los tres ejes: **X**, **Y** y **Z**.
-- A mover un personaje por el escenario usando sus **coordenadas** (`sumar a x` y `sumar a y`).
-- A animar un personaje cambiando de **disfraz**.
-- A ejecutar dos programas a la vez usando **dos hilos** de ejecución.
+- Sé explicar qué pasa si inclino poco la placa y por qué.
+- Sé decir qué valor da el eje z con la placa en reposo.
+- Sé calcular cuántos pasos sube el echidna al saltar.
+- Sé animar el echidna cambiando de disfraz.
+- Sé explicar qué es un hilo y por qué usamos dos.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Alrededor de 1.
+2. Nada: no se llega al umbral de 0,5 y el echidna se queda quieto.
+3. Un grupo de bloques que funciona a la vez que otros. Usamos dos para que el echidna pueda moverse y saltar al mismo tiempo.
+4. 50 pasos: repite 10 veces sumar 5.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

@@ -274,16 +274,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A programar un **sistema automático** que reacciona al entorno.
-- A usar el **sensor de luz (LDR)** para medir la iluminación.
-- A usar un **operador de comparación** (`<`) para que el condicional `si ... si no` decida a partir de la lectura de un sensor.
-- A trabajar con **umbrales numéricos** para definir estados (día y noche).
+- Sé explicar por qué el LED se enciende solo, sin tocar la placa.
+- Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
+- Sé explicar qué pasa si cambio `<` por `>` en la condición.
+- Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Con mucha luz, valores cercanos a 1023; a oscuras, cercanos a 0.
+2. El LED se enciende con muy poca oscuridad: en un aula normal puede estar casi siempre encendido.
+3. Funciona al revés: el LED se enciende de día y se apaga de noche.
+4. El valor que marca el cambio de un estado a otro; aquí, entre día y noche.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

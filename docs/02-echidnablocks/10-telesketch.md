@@ -81,3 +81,46 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Borra la pizarra:** Como en un Telesketch de verdad, haz que al presionar el joystick (pulsador **SR**) se borre el dibujo y el lápiz vuelva al centro del escenario.
 2. **Cambia de color:** Usa el pulsador **SL** para cambiar el color del lápiz cada vez que lo pulses, y enciende el **LED RGB** del mismo color para saber con cuál estás pintando.
 3. **Controla la velocidad:** Haz que el lápiz avance más o menos pasos según cuánto muevas la palanca del joystick. **Pista:** usa los bloques `cambiar x en` y `cambiar y en` con el valor de cada eje menos 512 (para que en reposo valga 0) y divídelo, por ejemplo, entre 50.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué valores da el joystick en **reposo**?
+2. ¿Qué valor da el eje **x** con la palanca a la **izquierda**?
+3. ¿Por qué usamos los umbrales **900** y **100**, y no 512?
+4. ¿Qué pasa si quitamos el bloque `bajar lápiz`?
+
+!!! comprueba "Compruébalo"
+
+    Mueve la palanca mirando los valores de x e y en EchidnaML, y quita `bajar lápiz` para ver qué pasa.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Dibujar en el escenario moviendo el joystick.
+* Borrar el dibujo presionando el joystick (Mejóralo 1).
+* Cambiar el color del lápiz y del LED RGB con SL (Mejóralo 2).
+* Controlar la velocidad con la palanca (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé decir qué eje cambia al mover la palanca a izquierda y derecha, y cuál arriba y abajo.
+* Sé decir qué valores da el joystick en reposo y en los extremos.
+* Sé explicar qué hace el bloque `bajar lápiz` y qué pasa si lo quito.
+* Sé explicar por qué usamos los umbrales 900 y 100, y no 512.
+* Sé mover el objeto en las cuatro direcciones con la palanca.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Alrededor de 512 en los dos ejes.
+    2. Un valor cercano a 0.
+    3. Porque en reposo el valor no es exactamente 512 y varía un poco: con margen, el lápiz solo se mueve cuando desplazamos la palanca.
+    4. El objeto se mueve, pero no dibuja.

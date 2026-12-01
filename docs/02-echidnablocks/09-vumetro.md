@@ -63,3 +63,45 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 1. **Una lectura más estable:** Para que los LED no parpadeen, en lugar de usar cada lectura del micrófono calcula la **media** de varias (por ejemplo, de 10) y usa esa media en los condicionales. **Pista:** necesitas una variable que vaya sumando las lecturas (`suma`) y otra que las cuente (`numeroDatos`); la media es `suma / numeroDatos`. **Ayuda:** puedes encontrar la programación en **Archivo → Ejemplos → Vumetro_media_sonido**.
 2. **Calibra tu aula:** Observa qué valores mide el micrófono con silencio, hablando en voz baja y dando una palmada, y ajusta los umbrales (20 y 50) para que el vúmetro funcione bien en tu clase.
 3. **Vúmetro virtual en pantalla:** Diseña un vúmetro en la pantalla: crea un objeto en EchidnaML con cuatro disfraces (sin barras, una, dos y tres barras) y haz que cambie de disfraz al mismo tiempo que se encienden los LED de la placa.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Qué LED se encienden si el micrófono da **35**? ¿Y **50**?
+2. ¿Por qué los LED **parpadean** aunque el ruido sea constante?
+3. ¿Cómo se calcula la **media** de 10 lecturas?
+4. ¿Qué pasa si subimos los umbrales a `200` y `500`?
+
+!!! comprueba "Compruébalo"
+
+    Haz ruido cerca de la placa mirando el valor del micrófono en EchidnaML y los LED. Para la 1, sigue el programa paso a paso con cada valor.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Que los LED muestren el nivel de ruido.
+* Que los LED no parpadeen usando la media (Mejóralo 1).
+* Ajustar los umbrales al ruido de mi aula (Mejóralo 2).
+* Mostrar el vúmetro también en la pantalla (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé leer la intensidad del sonido con el micrófono y explicar cómo se calcula la media de varias lecturas.
+* Sé decir qué LED se encienden con un valor dado del micrófono.
+* Sé cambiar los umbrales para que el vúmetro sea más o menos sensible.
+* Sé explicar por qué los LED parpadean aunque el ruido sea constante.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Con 35, verde y naranja. Con 50, los tres: 50 no es menor de 50.
+    2. Porque el sonido es una onda que cambia muy deprisa y cada lectura cae en un punto distinto.
+    3. Sumando las 10 lecturas y dividiendo el resultado entre 10.
+    4. Hace falta mucho más ruido para que se encienda el naranja o el rojo; con ruido normal solo estará el verde.

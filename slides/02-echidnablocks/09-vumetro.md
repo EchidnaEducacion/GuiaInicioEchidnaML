@@ -305,16 +305,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A utilizar el **micrófono** para medir la **intensidad del sonido**.
-- A usar un condicional `si ... si no` **dentro de otro** para distinguir tres niveles.
-- A trabajar con **umbrales numéricos** para definir estados (silencio, ruido moderado y mucho ruido).
-- A entender por qué algunas señales, como el sonido, **cambian constantemente**.
+- Sé leer la intensidad del sonido con el micrófono y explicar cómo se calcula la media de varias lecturas.
+- Sé decir qué LED se encienden con un valor dado del micrófono.
+- Sé cambiar los umbrales para que el vúmetro sea más o menos sensible.
+- Sé explicar por qué los LED parpadean aunque el ruido sea constante.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Con 35, verde y naranja. Con 50, los tres: 50 no es menor de 50.
+2. Porque el sonido es una onda que cambia muy deprisa y cada lectura cae en un punto distinto.
+3. Sumando las 10 lecturas y dividiendo el resultado entre 10.
+4. Hace falta mucho más ruido para que se encienda el naranja o el rojo; con ruido normal solo estará el verde.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

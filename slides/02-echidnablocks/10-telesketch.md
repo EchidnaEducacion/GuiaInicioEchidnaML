@@ -318,17 +318,34 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A utilizar el **joystick** y sus dos ejes: horizontal (**X**) y vertical (**Y**).
-- A leer **valores analógicos** entre 0 y 1023.
-- A usar la extensión **Lápiz** de EchidnaML para dibujar en el escenario.
-- A combinar varios condicionales `si` con **umbrales** (`>` y `<`) para detectar hacia dónde movemos la palanca.
-- A mover un objeto por el escenario usando **direcciones** y **coordenadas**.
+- Sé decir qué eje cambia al mover la palanca a izquierda y derecha, y cuál arriba y abajo.
+- Sé decir qué valores da el joystick en reposo y en los extremos.
+- Sé explicar qué hace el bloque `bajar lápiz` y qué pasa si lo quito.
+- Sé explicar por qué usamos los umbrales 900 y 100, y no 512.
+- Sé mover el objeto en las cuatro direcciones con la palanca.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Alrededor de 512 en los dos ejes.
+2. Un valor cercano a 0.
+3. Porque en reposo el valor no es exactamente 512 y varía un poco: con margen, el lápiz solo se mueve cuando desplazamos la palanca.
+4. El objeto se mueve, pero no dibuja.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

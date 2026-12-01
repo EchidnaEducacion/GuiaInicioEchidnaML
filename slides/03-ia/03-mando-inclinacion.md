@@ -334,16 +334,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A crear un **modelo de machine learning** que clasifica **números**.
-- A recoger **datos** de un sensor para entrenar un modelo.
-- A introducir ejemplos con **varias columnas** (en nuestro caso, los ejes X e Y del acelerómetro).
-- A usar el modelo en EchidnaBlocks para controlar un personaje.
+- Sé entrenar un modelo que reconoce hacia dónde inclino la placa.
+- Sé recoger ejemplos del acelerómetro para cada clase.
+- Sé explicar por qué cada ejemplo tiene dos columnas y cómo las junta el bloque `unir`.
+- Sé explicar en qué se diferencia este mando del programa de 2.11, que usa umbrales.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Porque cada ejemplo tiene dos números: el eje X y el eje Y.
+2. Negativos (hasta -1) a la izquierda y positivos (hasta 1) a la derecha.
+3. Para juntar acelX y acelY con una coma, que es el formato que espera el modelo.
+4. En 2.11 la dirección se decide con umbrales que pone quien programa (0,5 y -0,5); aquí la aprende el modelo a partir de ejemplos.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 4.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

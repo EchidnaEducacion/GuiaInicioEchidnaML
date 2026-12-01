@@ -293,17 +293,34 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A leer **entradas digitales**: saber si un botón está pulsado o no.
-- A diferenciar una **entrada** (SR y SL: detectan la orden) de una **salida** (LED rojo: produce la respuesta).
-- A tomar decisiones con el bloque condicional **`si ... si no`**.
-- A usar **condicionales anidados**: un `si` dentro de otro.
-- A controlar un actuador (el LED) con eventos físicos (pulsaciones).
+- Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
+- Sé señalar cuál es la entrada y cuál la salida en este proyecto.
+- Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
+- Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
+- Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Entradas: los pulsadores SR y SL. Salida: el LED rojo.
+2. Falso (0).
+3. Se enciende el LED: el programa comprueba primero SR, y SL solo se mira si SR no está pulsado.
+4. Nada: se queda como estaba, porque el programa solo cambia el LED cuando hay una pulsación.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

@@ -61,3 +61,45 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 1. **Animación en pantalla:** Añade un objeto en EchidnaML (un instrumento o una nota musical) que cambie de disfraz, baile o salte en la pantalla cada vez que suene la nota.
 2. **Luz y sonido:** Haz que el **LED RGB** se ilumine de un color distinto cada vez que toques una tecla de tu piano MkMk.
 3. **Escala musical:** Utiliza los otros conectores disponibles (**A1, A2, A3**) con otros cables para programar diferentes notas (por ejemplo: Do=60, Re=62, Mi=64, Fa=65) y crea un mini teclado completo.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Por qué hay que llevar la **pulsera** conectada a MkMk I/O?
+2. ¿Qué objetos funcionan como tecla? ¿Cuáles no?
+3. ¿Qué pasa si mantienes el dedo sobre la fruta?
+4. ¿Qué ocurre si cambiamos la nota `60` por `72`?
+
+!!! comprueba "Compruébalo"
+
+    Prueba cada caso con la placa: quítate la pulsera, toca distintos objetos, mantén el dedo sobre la fruta y cambia la nota.
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Hacer sonar una nota al tocar una fruta.
+* Animar un objeto en la pantalla al tocar la nota (Mejóralo 1).
+* Encender el LED RGB de colores distintos (Mejóralo 2).
+* Crear un mini teclado de cuatro notas (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
+* Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
+* Sé explicar por qué no suena si me quito la pulsera.
+* Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. Para cerrar el circuito: la corriente va de la pulsera, por el cuerpo, hasta la fruta y la entrada A0.
+    2. Funcionan los conductores (fruta, plastilina, papel de aluminio, agua); no funcionan los aislantes (plástico, madera seca, papel).
+    3. La nota se repite mientras dure el contacto.
+    4. Suena el Do una octava más aguda (12 notas por encima).

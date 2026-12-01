@@ -278,16 +278,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A utilizar el **sensor de temperatura** para medir la temperatura ambiente en **grados Celsius** (°C).
-- A iniciar un programa al **pulsar una tecla** del ordenador.
-- A **unir textos** y valores de un sensor para construir una frase.
-- A hacer que un personaje **diga** mensajes en un bocadillo.
+- Sé leer la temperatura con el sensor y decir en qué unidad la da.
+- Sé cambiar la tecla o el evento que pone en marcha el programa.
+- Sé explicar por qué hace falta un `unir` dentro de otro para construir la frase.
+- Sé hacer que el echidna diga una frase con el valor de un sensor.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. En grados Celsius (°C).
+2. Porque en un `unir` solo caben dos partes y la frase tiene tres.
+3. El número sale pegado a la palabra «de».
+4. Cambiar `al presionar tecla t` por `al hacer clic en` la bandera verde.
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---

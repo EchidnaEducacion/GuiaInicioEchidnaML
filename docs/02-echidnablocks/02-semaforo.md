@@ -57,3 +57,44 @@ Prueba a perfeccionar tu semáforo con algunas de estas tres mejoras que te prop
 3. **Semáforo sonoro adaptado:** Añade el **zumbador** de la placa para avisar a personas con discapacidad visual:
     * **Fase verde:** Sonido intermitente lento.
     * **Fase roja:** Sonido continuo o apagado.
+
+## 3. Evaluación
+
+### 3.1 Comprueba lo que sabes
+
+1. ¿Cuánto dura un ciclo completo del semáforo?
+2. ¿Qué ocurre si quitamos el bloque `apagar LED verde`?
+3. ¿Qué cambiarías para que el rojo dure el **doble**?
+4. ¿Qué es una **secuencia temporizada**?
+
+!!! comprueba "Compruébalo"
+
+    Haz cada cambio en EchidnaML y mira el semáforo; para la 1, cronometra un ciclo completo. La respuesta a la 4 la tienes en «1.1 Qué vamos a aprender».
+
+### 3.2 He conseguido
+
+<div class="logros" markdown="1">
+
+* Hacer funcionar el semáforo con sus tres fases.
+* Hacer parpadear el naranja antes del rojo (Mejóralo 1).
+* Simular el semáforo en la pantalla con mensajes (Mejóralo 2).
+* Añadir avisos sonoros con el zumbador (Mejóralo 3).
+
+</div>
+
+### 3.3 Qué he aprendido
+
+<div class="logros" markdown="1">
+
+* Sé calcular cuánto dura un ciclo del semáforo y cambiar el tiempo de una fase.
+* Sé explicar qué pasa si falta un bloque `apagar LED` en la secuencia.
+* Sé explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo.
+
+</div>
+
+??? respuestas "Ver respuestas de 3.1"
+
+    1. 12 segundos: 5 (verde) + 2 (naranja) + 5 (rojo).
+    2. El LED verde no se apaga nunca: se queda encendido junto al naranja y al rojo.
+    3. Cambiar el último `esperar` de 5 a 10 segundos.
+    4. Una serie de acciones que ocurren en un orden fijo y durante un tiempo exacto, como las fases del semáforo.

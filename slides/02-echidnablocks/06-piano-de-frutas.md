@@ -293,16 +293,33 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- A detectar la conductividad eléctrica de objetos cotidianos usando el **modo Makey Makey (MkMk)**.
-- A conectar cables de cocodrilo en los conectores externos de la placa.
-- A entender cómo funciona un **circuito cerrado** a través de nuestro propio cuerpo.
-- A reproducir notas musicales y sonidos desde el software.
+- Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
+- Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
+- Sé explicar por qué no suena si me quito la pulsera.
+- Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
 
 </div>
 
 <!--
-Son los objetivos de «Qué vamos a aprender». El alumnado marca los que
-cree haber conseguido; sirve de autoevaluación.
+Son los objetivos de «Qué vamos a aprender» redactados como algo que el
+alumnado puede demostrar, no como una sensación. Va después de «Comprueba
+lo que sabes» para que la autoevaluación se apoye en las preguntas. El
+alumnado marca los que cree haber conseguido.
+-->
+
+---
+
+## Comprueba lo que sabes: respuestas
+
+1. Para cerrar el circuito: la corriente va de la pulsera, por el cuerpo, hasta la fruta y la entrada A0.
+2. Funcionan los conductores (fruta, plastilina, papel de aluminio, agua); no funcionan los aislantes (plástico, madera seca, papel).
+3. La nota se repite mientras dure el contacto.
+4. Suena el Do una octava más aguda (12 notas por encima).
+
+<!--
+Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
+mostrarlas, que el alumnado las compruebe como indica «Compruébalo» en la
+guía.
 -->
 
 ---
