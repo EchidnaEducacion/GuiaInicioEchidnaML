@@ -107,7 +107,7 @@ En el bloque elegimos:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -245,6 +245,60 @@ de empezar si hay muchas placas sonando en el aula.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea una **secuencia de luces propia** con los LED verde, naranja y rojo, con `encender LED`, `apagar LED`, `esperar` y `por siempre`.
+
+Algunas ideas, por si te sirven:
+
+- **Cuenta atrás:** los tres LED se apagan de uno en uno y al final parpadean todos.
+- **Luces que van y vienen:** se encienden de uno en uno y vuelven hacia atrás.
+- **Luces de feria:** un patrón propio con los tres LED que se repita.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto que use los
+tres LED con los bloques de este proyecto.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -280,6 +334,7 @@ Respuestas:
 - Hacer parpadear el naranja antes del rojo (Mejóralo 1).
 - Simular el semáforo en la pantalla con mensajes (Mejóralo 2).
 - Añadir avisos sonoros con el zumbador (Mejóralo 3).
+- Crear una secuencia de luces propia con los tres LED (Crea).
 
 </div>
 
@@ -289,7 +344,7 @@ Rúbrica orientativa:
   van en orden o con sus tiempos.
 - Conseguido: el semáforo funciona y resuelve los retos 1 y 2.
 - Avanzado: además, resuelve el reto 3 manteniendo la duración de cada
-  fase.
+  fase y crea un proyecto propio.
 -->
 
 ---

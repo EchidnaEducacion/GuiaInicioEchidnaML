@@ -60,6 +60,16 @@ Prueba a perfeccionar tu semáforo con algunas de estas tres mejoras que te prop
     * **Fase verde:** Sonido intermitente lento.
     * **Fase roja:** Sonido continuo o apagado.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea una secuencia de luces propia con los LED verde, naranja y rojo, con `encender LED`, `apagar LED`, `esperar` y `por siempre`.
+
+??? ideas "Ver ideas"
+
+    * **Cuenta atrás:** los tres LED encendidos se apagan de uno en uno y al final parpadean todos.
+    * **Luces que van y vienen:** los LED se encienden de uno en uno (verde, naranja, rojo) y vuelven hacia atrás.
+    * **Luces de feria:** inventa un patrón de luces con los tres LED que se repita.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
