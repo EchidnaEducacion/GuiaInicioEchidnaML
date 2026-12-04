@@ -77,6 +77,8 @@ Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el progr
 
 ![Bloques programación Asistente virtual](../assets/images/modelo_texto_EchidnaBlocks.png "Bloques programación Asistente virtual")
 
+**Explícalo tú:** antes de leer cómo funciona, di con tus palabras qué hace el programa. Después léelo y compara.
+
 **Cómo funciona**:
 
 El echidna pregunta "¿Qué necesitas?" y espera nuestra respuesta. Antes de actuar, comprueba la **confianza** del modelo para esa respuesta: solo nos hace caso si es mayor de 60.

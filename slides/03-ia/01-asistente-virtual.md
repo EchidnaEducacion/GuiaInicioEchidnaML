@@ -210,6 +210,9 @@ SI NO:
 Dentro de un `por siempre`, vuelve a preguntar, listo para una nueva orden.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Blanco es R 255, G 255, B 255; apagado, R 0, G 0, B 0.
 
 Errores típicos:
