@@ -211,6 +211,9 @@ SI la clase es "amarillo":
 A los **2 segundos** cierra el contenedor (90°) y apaga el LED.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Azul es R 0, G 0, B 255; amarillo, R 255, G 255, B 0.
 
 Errores típicos:

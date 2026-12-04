@@ -78,25 +78,27 @@ Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el progr
 
 ![Bloques programación Clasificador de residuos](../assets/images/Ejemplo_modelo_imagenes.png "Bloques programación Clasificador de residuos")
 
-**Cómo funciona**:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-**Configuración inicial:** al hacer clic en la bandera verde, activamos la cámara, colocamos los dos servos a 90° (tapas cerradas) y apagamos el LED RGB. El echidna dice "Presiona espacio y te digo a qué cubo va.".
+??? explicacion "Ver cómo funciona"
 
-Al pulsar la tecla **espacio**, el programa clasifica la imagen de la cámara:
+    **Configuración inicial:** al hacer clic en la bandera verde, activamos la cámara, colocamos los dos servos a 90° (tapas cerradas) y apagamos el LED RGB. El echidna dice "Presiona espacio y te digo a qué cubo va.".
 
-```
-SI la clase es "azul":
-    --> El servo D7 se mueve a 180° (abre el contenedor azul).
-    --> El LED RGB se ilumina en azul (R 0, G 0, B 255).
-    --> Espera 2 segundos, cierra el contenedor (servo D7 a 90°) y apaga el LED.
+    Al pulsar la tecla **espacio**, el programa clasifica la imagen de la cámara:
 
-SI la clase es "amarillo":
-    --> El servo D8 se mueve a 180° (abre el contenedor amarillo).
-    --> El LED RGB se ilumina en amarillo (R 255, G 255, B 0).
-    --> Espera 2 segundos, cierra el contenedor (servo D8 a 90°) y apaga el LED.
-```
+    ```
+    SI la clase es "azul":
+        --> El servo D7 se mueve a 180° (abre el contenedor azul).
+        --> El LED RGB se ilumina en azul (R 0, G 0, B 255).
+        --> Espera 2 segundos, cierra el contenedor (servo D7 a 90°) y apaga el LED.
 
-Después, el echidna vuelve a decir "Presiona espacio y te digo a qué cubo va.".
+    SI la clase es "amarillo":
+        --> El servo D8 se mueve a 180° (abre el contenedor amarillo).
+        --> El LED RGB se ilumina en amarillo (R 255, G 255, B 0).
+        --> Espera 2 segundos, cierra el contenedor (servo D8 a 90°) y apaga el LED.
+    ```
+
+    Después, el echidna vuelve a decir "Presiona espacio y te digo a qué cubo va.".
 
 ### 3.2 Mejóralo
 
