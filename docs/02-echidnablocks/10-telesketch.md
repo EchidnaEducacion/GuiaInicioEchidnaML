@@ -47,7 +47,7 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 * Fije el color y el grosor con el que va a pintar.
 * Baje el lápiz, para que dibuje al moverse.
 
-**Control con el joystick:** revisamos continuamente los dos ejes del joystick. Si la palanca está desplazada hacia un lado, el objeto apunta en esa dirección y avanza 20 pasos, dibujando una línea.
+**Control con el joystick:** construye este programa, que mueve el lápiz con la palanca del joystick.
 
 <div class="img-row" markdown="1">
 ![Configuración inicial del lápiz](../assets/images/Ejemplo_joystick_configuracion_inicial.png "Configuración inicial del lápiz"){ width="260" }
@@ -55,24 +55,29 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 ![Bloques programación Telesketch](../assets/images/Ejemplo_Pintamos.png "Bloques programación Telesketch"){ width="300" }
 </div>
 
-**Cómo funciona**:
+Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 900 y 100 actúan como umbrales.
 
-El programa revisa continuamente:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-```
-SI el eje x es mayor de 900 (palanca a la derecha):
-    --> Apunta en dirección 90 y avanza 20 pasos.
+??? explicacion "Ver cómo funciona"
 
-SI el eje x es menor de 100 (palanca a la izquierda):
-    --> Apunta en dirección -90 y avanza 20 pasos.
+    Revisamos continuamente los dos ejes del joystick. Si la palanca está desplazada hacia un lado, el objeto apunta en esa dirección y avanza 20 pasos, dibujando una línea.
 
-SI el eje y es mayor de 900 (palanca hacia arriba):
-    --> Apunta en dirección 0 y avanza 20 pasos.
+    ```
+    SI el eje x es mayor de 900 (palanca a la derecha):
+        --> Apunta en dirección 90 y avanza 20 pasos.
 
-SI el eje y es menor de 100 (palanca hacia abajo):
-    --> Apunta en dirección 180 y avanza 20 pasos.
-```
-Los valores 900 y 100 actúan como umbrales: mientras la palanca está en reposo (alrededor de 512) no se cumple ninguna condición y el lápiz no se mueve. El bloque `esperar 0.3 segundos` evita que el lápiz se mueva demasiado rápido.
+    SI el eje x es menor de 100 (palanca a la izquierda):
+        --> Apunta en dirección -90 y avanza 20 pasos.
+
+    SI el eje y es mayor de 900 (palanca hacia arriba):
+        --> Apunta en dirección 0 y avanza 20 pasos.
+
+    SI el eje y es menor de 100 (palanca hacia abajo):
+        --> Apunta en dirección 180 y avanza 20 pasos.
+    ```
+
+    Mientras la palanca está en reposo no se cumple ninguna condición y el lápiz no se mueve. El bloque `esperar 0.3 segundos` evita que el lápiz se mueva demasiado rápido.
 
 ### 2.2 Mejóralo
 
