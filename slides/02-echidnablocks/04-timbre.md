@@ -141,6 +141,9 @@ SI NO (SL está soltado):
 Así, el zumbador solo suena mientras mantenemos pulsado SL.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Errores típicos:
 - Falta el `apagar zumbador` en el `si no`: el zumbador empieza a sonar y
   ya no se calla.

@@ -191,12 +191,14 @@ img.solo-web { display: none; }
    WeasyPrint no pliega <details> y el PDF se imprime para el alumnado. */
 details.respuestas { display: none; }
 
-/* Pista y Ayuda de «Mejóralo» (??? pista / ??? ayuda) e ideas de «Crea»
-   (??? ideas): en la web van plegadas; en el PDF se ven, en un recuadro
-   titulado «Pista», «Ayuda» o «Ideas» (en papel no se pueden desplegar). */
+/* Pista y Ayuda de «Mejóralo» (??? pista / ??? ayuda), ideas de «Crea»
+   (??? ideas) y explicación de «Replica el ejemplo» (??? explicacion): en la
+   web van plegadas; en el PDF se ven, en un recuadro titulado «Pista»,
+   «Ayuda», «Ideas» o «Cómo funciona» (en papel no se pueden desplegar). */
 details.pista,
 details.ayuda,
-details.ideas {
+details.ideas,
+details.explicacion {
   border-left: 3pt solid var(--echidna-orange);
   background: var(--echidna-peach);
   padding: .4rem .8rem;
@@ -205,13 +207,15 @@ details.ideas {
 }
 details.pista > summary,
 details.ayuda > summary,
-details.ideas > summary {
+details.ideas,
+details.explicacion > summary {
   font-size: 0;
   margin: 0 0 .2rem;
 }
 details.pista > summary::before,
 details.ayuda > summary::before,
-details.ideas > summary::before {
+details.ideas,
+details.explicacion > summary::before {
   font-size: 10pt;
   font-weight: 700;
   color: var(--echidna-orange-dark);
@@ -219,9 +223,11 @@ details.ideas > summary::before {
 details.pista > summary::before { content: "Pista"; }
 details.ayuda > summary::before { content: "Ayuda"; }
 details.ideas > summary::before { content: "Ideas"; }
+details.explicacion > summary::before { content: "Cómo funciona"; }
 details.pista > p:last-child,
 details.ayuda > p:last-child { margin-bottom: 0; }
 details.ideas > ul { margin-bottom: 0; }
+details.explicacion > :last-child { margin-bottom: 0; }
 
 /* «Compruébalo» (!!! comprueba): sí sale en el PDF, en un recuadro naranja. */
 .admonition.comprueba {

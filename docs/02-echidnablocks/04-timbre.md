@@ -33,23 +33,25 @@ En el bloque puedes elegir si quieres **encender** o **apagar** el zumbador. El 
 
 ### 2.1 Replica el ejemplo
 
-La programación se basa en revisar continuamente si el pulsador SL está presionado, si lo está se activa el zumbador y, si no, se apaga.
+Construye este programa, que hace sonar el zumbador con el pulsador SL.
 
 ![Bloques programación zumbador](../assets/images/Ejemplo_pulsador-zumbador.png "Bloques programación zumbador")
 
-**Cómo funciona**:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-El programa revisa continuamente:
+??? explicacion "Ver cómo funciona"
 
-```
-SI el pulsador SL está presionado:
-    --> El zumbador suena.
+    La programación se basa en revisar continuamente si el pulsador SL está presionado: si lo está, se activa el zumbador y, si no, se apaga.
 
-SI NO (es decir, si SL está liberado):
-    --> El zumbador deja de sonar.
-```
+    ```
+    SI el pulsador SL está presionado:
+        --> El zumbador suena.
 
-De esta forma, el zumbador solo se activa mientras el pulsador se mantiene presionado.
+    SI NO (es decir, si SL está liberado):
+        --> El zumbador deja de sonar.
+    ```
+
+    De esta forma, el zumbador solo se activa mientras el pulsador se mantiene presionado.
 
 ### 2.2 Mejóralo
 
