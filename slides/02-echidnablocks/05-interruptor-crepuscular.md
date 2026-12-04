@@ -136,6 +136,9 @@ SI NO (valor mayor o igual que 200):
 El valor **200** es el **umbral**: marca cuándo es de noche y cuándo de día.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Errores típicos:
 - El umbral no sirve para la luz del aula: el LED está siempre encendido
   o siempre apagado. Se arregla en el reto 1.
