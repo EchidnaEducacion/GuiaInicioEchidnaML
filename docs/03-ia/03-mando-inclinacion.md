@@ -87,7 +87,7 @@ El modelo clasifica los dos valores del acelerómetro a la vez: el bloque `unir`
 
     ```
     SI está pulsado SL:
-        SI la confianza es suficiente:
+        SI la confianza es mayor de 70:
             SI la clase es "Derecha":
                 --> El echidna se desplaza 20 pasos a la derecha (sumar a x 20).
             SI la clase es "Izquierda":
