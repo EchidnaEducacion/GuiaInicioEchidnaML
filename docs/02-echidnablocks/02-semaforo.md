@@ -40,6 +40,8 @@ La programación se basa en una secuencia cíclica donde cada LED permanece ence
 
 ![Bloques programación semáforo](../assets/images/Semaforo.png "Bloques programación semáforo")
 
+**Explícalo tú:** antes de leer cómo funciona, di con tus palabras qué hace el programa. Después léelo y compara.
+
 **Cómo funciona**:
 
 1. El LED verde se enciende durante 5 segundos. Al finalizar este tiempo, se apaga.
