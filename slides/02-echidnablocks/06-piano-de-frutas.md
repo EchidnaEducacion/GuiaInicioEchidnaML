@@ -114,7 +114,7 @@ supera 350 en una escala de 0 a 1023.
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -246,6 +246,65 @@ todas las teclas.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que la entrada MkMk sea un **interruptor de contacto**, con objetos conductores o con tu cuerpo.
+
+Algunas ideas, por si te sirven:
+
+- **Choca esos cinco:** uno con la pulsera, otro toca la fruta; suena al chocar las manos.
+- **¿Conduce o no?:** prueba objetos en A0; si conduce, el echidna lo dice y se enciende el LED verde.
+- **Juego de pulso:** pasa una anilla por un alambre sin tocarlo; si lo tocas, suena un error.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto que use la
+entrada MkMk como interruptor de contacto.
+
+«Choca esos cinco» trabaja el circuito a través del cuerpo: la corriente
+pasa por las dos personas. En «Juego de pulso», el alambre va a A0 y la
+anilla al conector común MkMk I/O (5 V); el circuito se cierra al
+tocarse, sin pasar por el cuerpo.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -281,6 +340,7 @@ Respuestas:
 - Animar un objeto en la pantalla al tocar la nota (Mejóralo 1).
 - Encender el LED RGB de colores distintos (Mejóralo 2).
 - Crear un mini teclado de cuatro notas (Mejóralo 3).
+- Crear un proyecto propio con la entrada MkMk como interruptor de contacto (Crea).
 
 </div>
 
@@ -289,7 +349,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para montar el circuito o para construir
   el programa.
 - Conseguido: el piano funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con cuatro teclas.
+- Avanzado: además, resuelve el reto 3 con cuatro teclas y crea un
+  proyecto propio.
 -->
 
 ---

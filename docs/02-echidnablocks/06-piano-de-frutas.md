@@ -66,6 +66,16 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 2. **Luz y sonido:** Haz que el **LED RGB** se ilumine de un color distinto cada vez que toques una tecla de tu piano MkMk.
 3. **Escala musical:** Utiliza los otros conectores disponibles (**A1, A2, A3**) con otros cables para programar diferentes notas (por ejemplo: Do=60, Re=62, Mi=64, Fa=65) y crea un mini teclado completo.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que la entrada MkMk sea un **interruptor de contacto**, con objetos conductores o con tu cuerpo, que haga sonar algo, encienda una luz o haga hablar al echidna.
+
+??? ideas "Ver ideas"
+
+    * **Choca esos cinco:** una persona se pone la pulsera y otra toca la fruta. No suena nada hasta que chocáis las manos: entonces la corriente pasa por los dos y el circuito se cierra.
+    * **¿Conduce o no?:** conecta a A0 distintos objetos (una moneda, una goma, un lápiz, un papel, una fruta…) y tócalos. Si el circuito se cierra, el echidna dice «¡Conduce!» y se enciende el LED verde; si no, se enciende el rojo.
+    * **Juego de pulso:** conecta un alambre doblado a A0 y una anilla de alambre al conector común MkMk I/O. Pasa la anilla por el alambre sin tocarlo: si lo tocas, suena un error y se enciende el LED rojo.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
