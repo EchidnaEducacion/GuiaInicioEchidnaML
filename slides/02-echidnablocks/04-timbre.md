@@ -97,7 +97,7 @@ En el bloque elegimos si queremos **encender** o **apagar** el zumbador.
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -241,6 +241,59 @@ También puede hacerse con mensajes, como en los retos de LED virtual de
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que **los pulsadores controlen el zumbador** (y, si quieres, los LED).
+
+Algunas ideas, por si te sirven:
+
+- **Timbre con luz:** al pulsar, suena y se enciende el LED rojo, para quien no oye bien.
+- **Juego de reflejos:** tras una espera suena el zumbador; quien pulse antes enciende su LED.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto en el que
+los pulsadores controlen el zumbador.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -275,6 +328,7 @@ Respuestas:
 - Convertir el timbre en una alarma intermitente (Mejóralo 1).
 - Emitir pitidos cortos y largos para enviar Morse (Mejóralo 2).
 - Hacer que un objeto vibre en pantalla mientras suena (Mejóralo 3).
+- Crear un proyecto propio que usa el zumbador con los pulsadores (Crea).
 
 </div>
 
@@ -283,8 +337,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el programa o el zumbador no
   deja de sonar al soltar SL.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 y el objeto se mueve solo mientras
-  suena el zumbador.
+- Avanzado: además, resuelve el reto 3 (el objeto se mueve solo mientras
+  suena el zumbador) y crea un proyecto propio.
 -->
 
 ---

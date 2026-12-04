@@ -61,6 +61,15 @@ Prueba a realizar alguna de estas mejoras en tu proyecto:
 2. **Emisor de código Morse:** Programa los dos pulsadores para que emitan pitidos de distinta duración: **SL**, un pitido corto (punto, `0.2` segundos), y **SR**, un pitido largo (raya, `0.6` segundos). ¡Combina puntos y rayas para enviar mensajes secretos en código Morse a tus compañeros!
 3. **Efecto visual de altavoz (vibración en pantalla):** Crea o selecciona un objeto en EchidnaML con forma de altavoz o campana. Haz que el objeto cambie de tamaño ligeramente o gire de un lado a otro (simulando vibración) mientras el zumbador esté sonando.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que los pulsadores controlen el zumbador (y, si quieres, los LED).
+
+??? ideas "Ver ideas"
+
+    * **Timbre con luz:** al pulsar, además de sonar, se enciende el LED rojo, para quien no oye bien.
+    * **Juego de reflejos:** tras una espera, suena el zumbador; quien pulse antes enciende su LED (verde para SL, rojo para SR).
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
