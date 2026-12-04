@@ -38,39 +38,45 @@ Estos son los valores que nos da:
 
 ### 2.1 Replica el ejemplo
 
-Usaremos el personaje de **Echidna** que aparece en el escenario. El programa tiene **dos hilos** de ejecución, es decir, dos grupos de bloques que empiezan a la vez al hacer clic en la bandera verde y funcionan al mismo tiempo:
-
-* **Hilo de movimiento:** revisa continuamente los ejes X e Y. Si la placa está inclinada, suma o resta 10 a la posición del personaje y cambia de disfraz para que parezca que camina.
-* **Hilo de salto:** revisa continuamente el eje Z. Si detecta un movimiento brusco, el personaje sube 50 pasos (10 veces 5) y vuelve a bajar.
+Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este programa, que mueve el echidna al inclinar la placa y lo hace saltar al levantarla de golpe.
 
 ![Bloques programación Movemos el echidna](../assets/images/Ejemplo_acelerometro.png "Bloques programación Movemos el echidna")
 
-**Cómo funciona**:
+El programa tiene **dos hilos** de ejecución, es decir, dos grupos de bloques que empiezan a la vez al hacer clic en la bandera verde y funcionan al mismo tiempo.
 
-Hilo de movimiento, el programa revisa continuamente:
+Con la placa plana, los ejes x e y dan valores cercanos a 0. Los valores 0,5 y -0,5 actúan como umbrales.
 
-```
-SI el eje x es menor de -0,5 (placa inclinada a la izquierda):
-    --> El personaje se desplaza hacia la izquierda.
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-SI el eje x es mayor de 0,5 (placa inclinada a la derecha):
-    --> El personaje se desplaza hacia la derecha.
+??? explicacion "Ver cómo funciona"
 
-SI el eje y es menor de -0,5 (placa inclinada hacia atrás):
-    --> El personaje se desplaza hacia abajo.
+    * **Hilo de movimiento:** revisa continuamente los ejes X e Y. Si la placa está inclinada, suma o resta 10 a la posición del personaje y cambia de disfraz para que parezca que camina.
+    * **Hilo de salto:** revisa continuamente el eje Z. Si detecta un movimiento brusco, el personaje sube 50 pasos (10 veces 5) y vuelve a bajar.
 
-SI el eje y es mayor de 0,5 (placa inclinada hacia delante):
-    --> El personaje se desplaza hacia arriba.
-```
+    Hilo de movimiento, el programa revisa continuamente:
 
-Hilo de salto, el programa revisa continuamente:
+    ```
+    SI el eje x es menor de -0,5 (placa inclinada a la izquierda):
+        --> El personaje se desplaza hacia la izquierda.
 
-```
-SI el eje z es mayor de 1,5 (placa levantada de golpe):
-    --> El personaje salta: sube y vuelve a bajar.
-```
+    SI el eje x es mayor de 0,5 (placa inclinada a la derecha):
+        --> El personaje se desplaza hacia la derecha.
 
-Los valores 0,5 y -0,5 actúan como umbrales: si la placa está casi plana, no se cumple ninguna condición y el personaje se queda quieto.
+    SI el eje y es menor de -0,5 (placa inclinada hacia atrás):
+        --> El personaje se desplaza hacia abajo.
+
+    SI el eje y es mayor de 0,5 (placa inclinada hacia delante):
+        --> El personaje se desplaza hacia arriba.
+    ```
+
+    Hilo de salto, el programa revisa continuamente:
+
+    ```
+    SI el eje z es mayor de 1,5 (placa levantada de golpe):
+        --> El personaje salta: sube y vuelve a bajar.
+    ```
+
+    Si la placa está casi plana, no se cumple ninguna condición y el personaje se queda quieto.
 
 ### 2.2 Mejóralo
 
