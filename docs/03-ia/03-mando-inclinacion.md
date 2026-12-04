@@ -77,19 +77,23 @@ El segundo mueve el echidna según la clase:
 
 ![Bloques programación Mando de inclinación](../assets/images/NumerosEchidnaBlocks.png "Bloques programación Mando de inclinación")
 
-**Cómo funciona**:
+El modelo clasifica los dos valores del acelerómetro a la vez: el bloque `unir` los junta separados por una coma.
 
-El programa revisa continuamente el pulsador **SL**. Cuando lo pulsamos, une los valores `acelX` y `acelY` del acelerómetro con una coma (bloque `unir`) y se los da al modelo para que los clasifique. Antes de mover el echidna, comprueba la **confianza**:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-```
-SI está pulsado SL:
-    SI la confianza es suficiente:
-        SI la clase es "Derecha":
-            --> El echidna se desplaza 20 pasos a la derecha (sumar a x 20).
-        SI la clase es "Izquierda":
-            --> El echidna se desplaza 20 pasos a la izquierda (sumar a x -20).
-    --> Espera 0.5 segundos.
-```
+??? explicacion "Ver cómo funciona"
+
+    El programa revisa continuamente el pulsador **SL**. Cuando lo pulsamos, une los valores `acelX` y `acelY` del acelerómetro con una coma (bloque `unir`) y se los da al modelo para que los clasifique. Antes de mover el echidna, comprueba la **confianza**:
+
+    ```
+    SI está pulsado SL:
+        SI la confianza es suficiente:
+            SI la clase es "Derecha":
+                --> El echidna se desplaza 20 pasos a la derecha (sumar a x 20).
+            SI la clase es "Izquierda":
+                --> El echidna se desplaza 20 pasos a la izquierda (sumar a x -20).
+        --> Espera 0.5 segundos.
+    ```
 
 ### 3.2 Mejóralo
 

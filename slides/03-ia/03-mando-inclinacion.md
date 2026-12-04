@@ -214,6 +214,9 @@ SI la confianza es mayor de 70:
 ```
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Derecha es `sumar a x 20`; izquierda, `sumar a x -20`.
 
 Errores típicos:
