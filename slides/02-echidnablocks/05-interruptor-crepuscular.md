@@ -92,7 +92,7 @@ Para leer el sensor de luz usamos el bloque `leer sensor luz`:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -227,6 +227,64 @@ de colores. Mezclando rojo, verde y azul a tope sale el blanco.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un **sistema automático propio que reaccione a la luz**, con el sensor de luz y un umbral.
+
+Algunas ideas, por si te sirven:
+
+- **Alarma de cajón:** si alguien abre el cajón y entra luz, suena el zumbador.
+- **Medidor de luz:** cuanta más luz, más LED encendidos, hasta los tres.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier sistema que reaccione
+a la luz con el sensor y un umbral.
+
+«Medidor de luz» necesita condicionales uno dentro de otro para
+distinguir cuatro niveles (ningún LED, uno, dos o los tres), con tres
+umbrales; los condicionales anidados para varias zonas se ven en 2.8
+Termómetro de colores.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -262,6 +320,7 @@ Respuestas:
 - Ajustar el umbral a la luz de mi aula (Mejóralo 1).
 - Cambiar el fondo del escenario entre día y noche (Mejóralo 2).
 - Encender el LED RGB en blanco (Mejóralo 3).
+- Crear un sistema automático propio que reacciona a la luz (Crea).
 
 </div>
 
@@ -270,7 +329,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el programa o no entiende
   para qué sirve el umbral.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con el LED RGB.
+- Avanzado: además, resuelve el reto 3 con el LED RGB y crea un proyecto
+  propio.
 -->
 
 ---

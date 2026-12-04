@@ -66,6 +66,15 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
         Con el bloque `LED R G B`, el blanco se consigue poniendo los tres colores a `255`, y para apagarlo los ponemos a `0`.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un sistema automático propio que reaccione a la luz, con el sensor de luz y un umbral.
+
+??? ideas "Ver ideas"
+
+    * **Alarma de cajón:** si alguien abre el cajón y entra luz, suena el zumbador.
+    * **Medidor de luz:** los LED muestran cuánta luz hay; a oscuras, todos apagados, y cuanta más luz, más LED encendidos, hasta los tres con mucha luz.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
