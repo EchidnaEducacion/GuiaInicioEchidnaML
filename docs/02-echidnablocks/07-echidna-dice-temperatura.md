@@ -37,19 +37,23 @@ Si marcas la casilla que hay junto al bloque, verás la temperatura en el escena
 
 ### 2.1 Replica el ejemplo
 
-Usaremos el personaje de **Echidna** que aparece en el escenario. El programa empieza al pulsar la tecla **t**: el echidna dice durante 2 segundos una frase formada con el bloque `unir`, que junta tres partes: el texto "Hola, ahora hace una temperatura de ", el valor del sensor y el símbolo "ºC".
+Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este programa, que hace que el echidna diga la temperatura del aula.
 
 ![Bloques programación El echidna dice la temperatura](../assets/images/Ejemplo_temperatura.png "Bloques programación El echidna dice la temperatura")
 
-**Cómo funciona**:
+Dentro de un bloque `unir` solo caben dos partes: para juntar tres, usamos un `unir` dentro de otro.
 
-```
-CUANDO se pulsa la tecla t:
-    --> Se lee la temperatura del sensor.
-    --> El echidna dice la frase con la temperatura durante 2 segundos.
-```
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-Como dentro de un bloque `unir` solo caben dos partes, usamos un `unir` dentro de otro para juntar las tres.
+??? explicacion "Ver cómo funciona"
+
+    El programa empieza al pulsar la tecla **t**: el echidna dice durante 2 segundos una frase formada con el bloque `unir`, que junta tres partes: el texto "Hola, ahora hace una temperatura de ", el valor del sensor y el símbolo "ºC".
+
+    ```
+    CUANDO se pulsa la tecla t:
+        --> Se lee la temperatura del sensor.
+        --> El echidna dice la frase con la temperatura durante 2 segundos.
+    ```
 
 ### 2.2 Mejóralo
 

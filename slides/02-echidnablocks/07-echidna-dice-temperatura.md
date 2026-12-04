@@ -141,6 +141,9 @@ CUANDO se pulsa la tecla t:
 `unir` junta el texto, el valor del sensor y «ºC». Como en un `unir` solo caben **dos partes**, usamos un `unir` dentro de otro para juntar las tres.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Errores típicos:
 - El programa está en otro objeto o en el escenario: no habla nadie o
   no habla el echidna.
