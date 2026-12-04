@@ -39,20 +39,24 @@ En el bloque puedes elegir la entrada: **A0**, **A1**, **A2**, **A3**, **A6**, *
 
 ### 2.1 Replica el ejemplo
 
-Primero elegimos el instrumento con el bloque **`fijar instrumento a (1) Piano`**. Después revisamos continuamente la entrada MkMk A0: **cuando detecta contacto**, se reproduce la **nota 60** (que corresponde a la nota *Do central* del piano) durante **`0.25` tiempos** (con el tempo por defecto, 60 pulsos por minuto, equivale a un cuarto de segundo).
+Construye este programa, que toca una nota de piano cuando tocas la fruta.
 
 ![Bloques programación MkMk](../assets/images/Ejemplo_MkMk_piano.png "Bloques programación MkMk")
 
-**Cómo funciona**:
+La **nota 60** corresponde a la nota *Do central* del piano, y **`0.25` tiempos**, con el tempo por defecto (60 pulsos por minuto), equivalen a un cuarto de segundo.
 
-El programa revisa continuamente:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-```
-SI la entrada MkMk A0 detecta contacto:
-    --> Suena la nota 60 (Do central) durante 0.25 tiempos.
-```
+??? explicacion "Ver cómo funciona"
 
-Si no hay contacto, no ocurre nada y el programa vuelve a comprobar la entrada.
+    Primero elegimos el instrumento con el bloque **`fijar instrumento a (1) Piano`**. Después revisamos continuamente la entrada MkMk A0: **cuando detecta contacto**, se reproduce la **nota 60** durante **`0.25` tiempos**.
+
+    ```
+    SI la entrada MkMk A0 detecta contacto:
+        --> Suena la nota 60 (Do central) durante 0.25 tiempos.
+    ```
+
+    Si no hay contacto, no ocurre nada y el programa vuelve a comprobar la entrada.
 
 ### 2.2 Mejóralo
 

@@ -160,6 +160,9 @@ SI la entrada MkMk A0 detecta contacto:
 Si no hay contacto, no ocurre nada y el programa vuelve a comprobar la entrada.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Con el tempo por defecto (60 pulsos por minuto), 0.25 tiempos es un
 cuarto de segundo.
 
