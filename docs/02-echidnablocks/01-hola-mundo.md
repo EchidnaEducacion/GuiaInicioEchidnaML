@@ -75,9 +75,9 @@ Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se ap
 
 ??? ideas "Ver ideas"
 
-    * **Faro:** un destello corto y una pausa larga, como la luz de un faro.
-    * **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
     * **Latido:** dos destellos rápidos seguidos y una pausa, como un corazón.
+    * **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
+    * **Tu nombre en Morse:** el LED escribe tu nombre con destellos cortos y largos.
 
 ## 3. Evaluación
 

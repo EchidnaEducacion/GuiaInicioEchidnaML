@@ -244,9 +244,9 @@ Crea un proyecto propio en el que el LED se encienda y se apague siguiendo **un 
 
 Algunas ideas, por si te sirven:
 
-- **Faro:** un destello corto y una pausa larga.
-- **SOS:** tres destellos cortos, tres largos y tres cortos, en Morse.
 - **Latido:** dos destellos rápidos seguidos y una pausa.
+- **SOS:** tres destellos cortos, tres largos y tres cortos, en Morse.
+- **Tu nombre en Morse:** el LED escribe tu nombre con destellos cortos y largos.
 
 <!--
 Reto abierto: lo propones tú cuando haya tiempo. En la guía
