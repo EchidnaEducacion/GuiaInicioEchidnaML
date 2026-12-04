@@ -41,11 +41,15 @@ En el bloque puedes elegir el pulsador **SL** o **SR**. Devuelve **verdadero** (
 
 ### 2.1 Replica el ejemplo
 
-El programa comprueba si el pulsador derecho está presionado; en ese caso, enciende el LED rojo. Si no lo está y presionamos el pulsador izquierdo, el LED se apaga.
+Construye este programa, que enciende y apaga el LED rojo con los dos pulsadores.
 
 ![Bloques programación pulsadores](../assets/images/Ejemplo_encender_apagar_led_pulsadores.png "Bloques programación pulsadores")
 
+**Explícalo tú:** antes de leer cómo funciona, di con tus palabras qué hace el programa. Después léelo y compara.
+
 **Cómo funciona**:
+
+El programa comprueba si el pulsador derecho está presionado; en ese caso, enciende el LED rojo. Si no lo está y presionamos el pulsador izquierdo, el LED se apaga.
 
 El programa revisa continuamente:
 

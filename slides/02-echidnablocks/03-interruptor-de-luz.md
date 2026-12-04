@@ -141,6 +141,9 @@ SI NO:
 Si no pulsamos ninguno, no hace nada: el LED se queda como estaba.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Errores típicos:
 - SR y SL cambiados en los bloques `¿botón pulsado?`.
 - El segundo `si` fuera del hueco `si no`: funciona casi igual, pero ya
