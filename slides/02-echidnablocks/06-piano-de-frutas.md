@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Piano de frutas](../assets/images/MkMk.png)
 
+<div class="descarga"><a href="06-piano-de-frutas.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto con el modo Makey Makey (MkMk). Los
 objetos cotidianos se convierten en entradas: el circuito se cierra a

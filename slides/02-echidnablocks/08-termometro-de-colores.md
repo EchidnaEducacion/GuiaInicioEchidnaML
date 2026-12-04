@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Termómetro de colores](../assets/images/Mezclamos_colores.png)
 
+<div class="descarga"><a href="08-termometro-de-colores.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: se presenta el LED RGB y la mezcla de colores con
 valores de 0 a 255. También es el primer proyecto con un condicional

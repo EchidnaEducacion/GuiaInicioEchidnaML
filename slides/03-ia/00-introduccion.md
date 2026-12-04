@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Fases LearningML](../assets/images/Fases_LML.png)
 
+<div class="descarga"><a href="00-introduccion.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: presentación para la primera sesión de IA, antes de
 3.1 Asistente virtual. Conviene tener EchidnaML abierto para enseñar en

@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Modelo de imágenes](../assets/images/Modelo_IA_imagenes.png)
 
+<div class="descarga"><a href="02-clasificador-residuos.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: segundo proyecto con IA, ahora con un modelo de
 imágenes. Se presentan la cámara (webcam) en EchidnaBlocks y el servomotor

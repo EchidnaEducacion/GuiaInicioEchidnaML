@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Interruptor de luz](../assets/images/Pulsadores.png)
 
+<div class="descarga"><a href="03-interruptor-de-luz.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto con entradas. Hasta ahora el programa
 solo daba órdenes (encender y apagar LED); ahora también lee lo que hace

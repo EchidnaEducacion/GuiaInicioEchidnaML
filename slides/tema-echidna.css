@@ -169,6 +169,30 @@ section.portada > p:has(img) {
 
 section.portada img { max-width: 100%; max-height: 360px; }
 
+/* Botón de descarga del PDF en la portada de la versión web (HTML), como el
+   de la guía. En el PDF no hace falta y se oculta. */
+section.portada > .descarga {
+  grid-column: 1;
+  grid-row: 4;
+  align-self: start;
+  margin-top: 36px;
+}
+
+section.portada > .descarga a {
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 8px;
+  background: var(--echidna-orange);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media print {
+  section.portada > .descarga { display: none; }
+}
+
 section.portada footer {
   left: 0;
   right: 0;

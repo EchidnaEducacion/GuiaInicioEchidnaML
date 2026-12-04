@@ -1,10 +1,12 @@
 {
   "name": "proyectos-inicio-echidnaml-diapositivas",
   "private": true,
-  "description": "Diapositivas para el docente (Marp) de Proyectos de inicio con EchidnaML",
+  "description": "Diapositivas para el docente (Marp) de Proyectos de inicio con EchidnaML, en HTML y PDF",
   "license": "CC-BY-SA-4.0",
   "scripts": {
-    "slides:pdf": "for f in slides/*/*.md; do o=\"site-slides/${f#slides/}\"; marp \"$f\" -o \"${o%.md}.pdf\" --theme-set slides/tema-echidna.css --html --allow-local-files --no-stdin || exit 1; done"
+    "slides:pdf": "for f in slides/*/*.md; do o=\"site-slides/${f#slides/}\"; marp \"$f\" -o \"${o%.md}.pdf\" --theme-set slides/tema-echidna.css --html --allow-local-files --no-stdin || exit 1; done",
+    "slides:html": "for f in slides/*/*.md; do o=\"site-slides/${f#slides/}\"; marp \"$f\" -o \"${o%.md}.html\" --theme-set slides/tema-echidna.css --html --no-stdin || exit 1; done && mkdir -p site-slides && rm -rf site-slides/assets && cp -rL slides/assets site-slides/assets",
+    "slides": "npm run slides:html && npm run slides:pdf"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4"

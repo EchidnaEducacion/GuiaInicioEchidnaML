@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Semáforo](../assets/images/EchidnaSemaforo.png)
 
+<div class="descarga"><a href="02-semaforo.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: segundo proyecto. Usa el mismo bloque que Hola Mundo
 (`encender LED`), ahora con los tres LED coordinados. Si el alumnado viene

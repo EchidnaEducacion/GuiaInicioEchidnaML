@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Timbre](../assets/images/Zumbador.png)
 
+<div class="descarga"><a href="04-timbre.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto con sonido. Antes de empezar, baja el
 volumen con el potenciómetro Volume de cada placa: con muchas placas

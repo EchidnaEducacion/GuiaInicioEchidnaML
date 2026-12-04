@@ -148,9 +148,12 @@ alumnado que empiezan con la placa.
 - **Diapositivas para el docente** (`slides/`, Marp, tema `echidna`): una
   presentación por proyecto, `slides/<sección>/NN-nombre.md` con el mismo
   nombre que el proyecto y `footer` «N.M Título · Proyectos de inicio con
-  EchidnaML». Se publican solo en PDF (sin GIF ni «Paso a paso»): el CI los
-  genera en `diapositivas/<sección>/NN-nombre.pdf` de GitHub Pages y la web
-  de Echidna los enlaza con una miniatura de la portada en
+  EchidnaML». Se publican en HTML (versión principal: los GIF se mueven y
+  tiene modo presentador con las notas, tecla P) y en PDF (sin GIF ni «Paso
+  a paso»): el CI los genera en `diapositivas/<sección>/NN-nombre.html` y
+  `.pdf` de GitHub Pages, con las imágenes y fuentes en
+  `diapositivas/assets/`, y la web de Echidna los enlaza con una miniatura
+  de la portada en
   <https://echidnaeducacion.github.io/docentes/proyectos-inicio-echidnaml/diapositivas/>
   (repo `EchidnaEducacion.github.io`). Al añadir una presentación, añade
   también allí su tarjeta y su miniatura. Estructura
@@ -159,7 +162,10 @@ alumnado que empiezan con la placa.
     - **Portada** (`_class: portada`, `_footer: "Echidna Educación"`):
       «Proyectos de inicio con EchidnaML», `# N.M Título` e imagen de
       cabecera; el tema pone el logo de EchidnaML y la franja naranja de la
-      autoría.
+      autoría. Debajo de la imagen, el botón de descarga del PDF de la misma
+      presentación:
+      `<div class="descarga"><a href="NN-nombre.pdf">Descargar en PDF</a></div>`
+      (se ve en el HTML y se oculta en el PDF).
     - **Pantallas naranjas** (`_class: seccion`) para cada fase, con el
       número en negrita y sin punto (`## **1** Qué vamos a hacer`): el tema
       lo pone grande en naranja dentro de una banda blanca. Fases: `1 Qué vamos a hacer`, `2 Programamos`
@@ -204,7 +210,8 @@ alumnado que empiezan con la placa.
     - **Licencia**: la última diapositiva, tras el cierre y sin pantalla
       naranja (`.licencia` con la autoría y el resumen de la CC BY-SA).
     - **Notas** (`<!-- -->`): respuestas, rúbrica y avisos para el docente.
-      No salen en el PDF; serán la fuente del documento para el docente.
+      No salen en el PDF; en el HTML se ven en el modo presentador (y en el
+      código). Serán la fuente del documento para el docente.
     - **Clases del tema**: `portada`, `seccion` y `subseccion` (pantallas),
       `dos-columnas` (y `arriba`), `centro`,
       `img-bloque`, `pista`, `logros`, `licencia` y `pendiente` para los
@@ -230,8 +237,8 @@ alumnado que empiezan con la placa.
   de secciones y proyectos, un salto de página por sección y por proyecto).
   Requiere `zensical build --clean` previo.
 - `.github/workflows/docs.yml`: publicación en GitHub Pages (web, PDF y
-  diapositivas en `diapositivas/`) al hacer push a `main`. `.gitlab-ci.yml`:
-  GitLab Pages (sin PDF ni diapositivas).
+  diapositivas en HTML y PDF en `diapositivas/`) al hacer push a `main`.
+  `.gitlab-ci.yml`: GitLab Pages (sin PDF ni diapositivas).
 
 ## Al empezar a trabajar
 
@@ -263,14 +270,17 @@ Revisa la web (`zensical serve`) y el PDF: imágenes visibles, listas bien
 formadas y posición correcta en la navegación.
 
 Las diapositivas para el docente (`slides/`, Marp) se ven en VS Code con la
-extensión Marp for VS Code (recomendada en `.vscode/`). Para exportarlas a PDF
-hace falta Node.js (LTS) y un Chrome o Chromium; `CHROME_PATH` indica cuál usar
-(el Chromium de snap falla si está abierto, mejor un `chrome-headless-shell`
-instalado con `npx @puppeteer/browsers install chrome-headless-shell@stable`):
+extensión Marp for VS Code (recomendada en `.vscode/`). Para exportarlas hace
+falta Node.js (LTS); para el PDF, además, un Chrome o Chromium (`CHROME_PATH`
+indica cuál usar; el Chromium de snap falla si está abierto, mejor un
+`chrome-headless-shell` instalado con
+`npx @puppeteer/browsers install chrome-headless-shell@stable`):
 
 ```bash
 npm ci
-npm run slides:pdf   # genera site-slides/<sección>/<proyecto>.pdf
+npm run slides:html  # site-slides/<sección>/<proyecto>.html y site-slides/assets/
+npm run slides:pdf   # site-slides/<sección>/<proyecto>.pdf
+npm run slides       # las dos cosas (es lo que hace el CI)
 ```
 
 ## Licencia

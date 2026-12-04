@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Vúmetro](../assets/images/Vumetro.png)
 
+<div class="descarga"><a href="09-vumetro.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: se presenta el micrófono, un sensor cuya lectura
 cambia muy deprisa. Repite la estructura del Termómetro de colores (un

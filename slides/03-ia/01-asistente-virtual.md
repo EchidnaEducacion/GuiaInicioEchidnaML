@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Modelo de texto](../assets/images/MODELO_TEXTOS.png)
 
+<div class="descarga"><a href="01-asistente-virtual.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto con IA. Se presentan LearningML y sus
 fases (Entrenar, Aprender, Probar y Programar). Cómo abrir LearningML y su

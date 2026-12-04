@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![EchidnaBlack2](../assets/images/EchidnaBlack_2_perspectiva.jpg)
 
+<div class="descarga"><a href="00-introduccion.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: presentación para la primera sesión, antes de 2.1 Hola
 Mundo. Conviene tener la placa conectada y EchidnaML abierto para enseñar

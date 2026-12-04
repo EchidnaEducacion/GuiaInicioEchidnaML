@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Telesketch](../assets/images/Telesketch.png)
 
+<div class="descarga"><a href="10-telesketch.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: se presentan el joystick (dos ejes analógicos) y la
 extensión Lápiz. Es el primer proyecto con varios `si` seguidos e

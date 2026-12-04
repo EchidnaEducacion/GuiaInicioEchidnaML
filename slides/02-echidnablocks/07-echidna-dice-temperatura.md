@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![El echidna dice la temperatura](../assets/images/Temperatura.png)
 
+<div class="descarga"><a href="07-echidna-dice-temperatura.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: la placa y el escenario trabajan juntos. El sensor
 mide la temperatura y el personaje de EchidnaML la dice en un bocadillo.

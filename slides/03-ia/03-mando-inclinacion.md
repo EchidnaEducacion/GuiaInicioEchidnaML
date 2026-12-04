@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Modelo de números](../assets/images/MODELO_Numeros.png)
 
+<div class="descarga"><a href="03-mando-inclinacion.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: tercer proyecto con IA, ahora con un modelo de
 números. Los datos salen de un sensor de la placa (el acelerómetro), que ya

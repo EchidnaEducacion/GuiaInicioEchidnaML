@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Movemos el echidna](../assets/images/Movemos_echidna.png)
 
+<div class="descarga"><a href="11-movemos-el-echidna.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: último proyecto con EchidnaBlocks. Se presenta el
 acelerómetro y la placa pasa a ser un mando de videojuego. Es el primer

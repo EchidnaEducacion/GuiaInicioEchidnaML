@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Hola Mundo](../assets/images/Hola_Mundo.png)
 
+<div class="descarga"><a href="01-hola-mundo.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto. Antes de empezar, comprueba que la
 placa EchidnaBlack2 está conectada y que EchidnaML la detecta (ver la

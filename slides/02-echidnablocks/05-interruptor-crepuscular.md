@@ -15,6 +15,8 @@ Proyectos de inicio con EchidnaML
 
 ![Interruptor crepuscular](../assets/images/Interruptor_crepuscular.png)
 
+<div class="descarga"><a href="05-interruptor-crepuscular.pdf">Descargar en PDF</a></div>
+
 <!--
 Notas del docente: primer proyecto con un sensor analógico. Hasta ahora
 las entradas (pulsadores) solo daban verdadero o falso; el sensor de luz
