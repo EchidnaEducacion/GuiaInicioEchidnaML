@@ -32,27 +32,29 @@ Para controlar el LED RGB usamos el bloque `LED R G B`, en el que damos a cada c
 
 ### 2.1 Replica el ejemplo
 
-Revisamos continuamente la temperatura y encendemos el LED RGB de un color según la zona en la que esté: para el azul solo damos valor al canal B, para el verde solo al G y para el rojo solo al R.
+Construye este programa, que cambia el color del LED RGB según la temperatura.
 
 ![Bloques programación Termómetro de colores](../assets/images/Ejemplo_temperatura_RGB.png "Bloques programación Termómetro de colores")
 
-**Cómo funciona**:
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
 
-El programa revisa continuamente:
+??? explicacion "Ver cómo funciona"
 
-```
-SI la temperatura es menor de 20 °C (zona fría):
-    --> El LED RGB se ilumina en azul.
+    Revisamos continuamente la temperatura y encendemos el LED RGB de un color según la zona en la que esté: para el azul solo damos valor al canal B, para el verde solo al G y para el rojo solo al R.
 
-SI NO:
-    SI la temperatura es menor de 30 °C (entre 20 °C y 30 °C, zona agradable):
-        --> El LED RGB se ilumina en verde.
+    ```
+    SI la temperatura es menor de 20 °C (zona fría):
+        --> El LED RGB se ilumina en azul.
 
-    SI NO (30 °C o más, zona caliente):
-        --> El LED RGB se ilumina en rojo.
-```
+    SI NO:
+        SI la temperatura es menor de 30 °C (entre 20 °C y 30 °C, zona agradable):
+            --> El LED RGB se ilumina en verde.
 
-El segundo `si ... si no` solo se comprueba cuando la temperatura no es menor de 20 °C. Así, con dos condicionales, distinguimos tres zonas.
+        SI NO (30 °C o más, zona caliente):
+            --> El LED RGB se ilumina en rojo.
+    ```
+
+    El segundo `si ... si no` solo se comprueba cuando la temperatura no es menor de 20 °C. Así, con dos condicionales, distinguimos tres zonas.
 
 ### 2.2 Mejóralo
 

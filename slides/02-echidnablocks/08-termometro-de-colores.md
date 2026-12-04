@@ -149,6 +149,9 @@ SI NO:
 El segundo `si ... si no` solo se comprueba cuando la temperatura **no** es menor de 20 °C: con dos condicionales distinguimos **tres zonas**.
 
 <!--
+Antes de enseñar esta diapositiva, pide a la clase que explique con sus
+palabras qué hace el programa; después, compáralo con la explicación.
+
 Errores típicos:
 - Poner los dos `si` uno detrás de otro en lugar de uno dentro del otro:
   con menos de 20 °C se cumplen los dos y el LED parpadea entre azul y
