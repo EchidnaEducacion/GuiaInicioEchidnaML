@@ -80,6 +80,15 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 
         La clave es la variable **`estadoLED`**, que recuerda si el LED está apagado (`0`) o encendido (`1`). Cada vez que pulsamos **SL**, el programa cambia el LED al estado contrario y actualiza la variable. El bloque **`esperar hasta que no ¿botón SL pulsado?`** hace que el programa espere a que soltemos el pulsador; sin él, mientras lo mantenemos pulsado el LED se encendería y apagaría muchas veces seguidas.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL decidan qué hacen los LED, con `si ... si no`.
+
+??? ideas "Ver ideas"
+
+    * **Botón de aviso:** mientras pulses SR, el LED naranja parpadea; al soltarlo, se apaga.
+    * **Alarma:** SR activa la alarma (el LED rojo parpadea) y SL la desactiva.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes

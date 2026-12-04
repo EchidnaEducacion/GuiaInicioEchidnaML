@@ -96,7 +96,7 @@ En el bloque elegimos el pulsador **SL** o **SR**. Devuelve:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -245,6 +245,59 @@ enciende y se apaga muchas veces seguidas y queda en un estado al azar.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que **los pulsadores SR y SL decidan qué hacen los LED**, con `si ... si no`.
+
+Algunas ideas, por si te sirven:
+
+- **Botón de aviso:** mientras pulses SR, el naranja parpadea; al soltarlo, se apaga.
+- **Alarma:** SR la activa (el rojo parpadea) y SL la desactiva.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto en el que
+los pulsadores controlen los LED.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -280,6 +333,7 @@ Respuestas:
 - Hacer que el LED verde funcione al revés que el rojo (Mejóralo 1).
 - Simular el LED en la pantalla con mensajes (Mejóralo 2).
 - Encender y apagar el LED con un solo pulsador (Mejóralo 3).
+- Crear un proyecto propio en el que los pulsadores controlan los LED (Crea).
 
 </div>
 
@@ -288,8 +342,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el programa o confunde los
   pulsadores o la estructura `si ... si no`.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 y explica para qué sirven la
-  variable y el `esperar hasta que`.
+- Avanzado: además, resuelve el reto 3, explica para qué sirven la
+  variable y el `esperar hasta que` y crea un proyecto propio.
 -->
 
 ---
