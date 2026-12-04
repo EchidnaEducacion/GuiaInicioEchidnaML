@@ -34,27 +34,29 @@ Si marcas la casilla que hay junto al bloque, verás en el escenario el valor qu
 
 ### 2.1 Replica el ejemplo
 
-Revisamos continuamente el valor del micrófono y, según el nivel de ruido, encendemos o apagamos cada uno de los tres LED.
+Construye este programa, que enciende más o menos LED según el ruido que haya.
 
 ![Bloques programación Vúmetro](../assets/images/Ejemplo_vumetro.png "Bloques programación Vúmetro")
 
-**Cómo funciona**:
-
-El programa revisa continuamente:
-
-```
-SI el micrófono registra valores menores de 20 (silencio):
-    --> Se enciende el LED verde y se apagan el naranja y el rojo.
-
-SI NO:
-    SI registra valores menores de 50 (entre 20 y 50, ruido moderado):
-        --> Se encienden los LED verde y naranja y se apaga el rojo.
-
-    SI NO (50 o más, mucho ruido):
-        --> Se encienden los tres LED.
-```
-
 Es probable que veas que los LED **parpadean** aunque el ruido sea constante. Esto ocurre porque la señal del sonido cambia muy deprisa: el micrófono capta las vibraciones de la onda sonora y cada lectura da un valor distinto. En la primera propuesta de Mejóralo aprenderás a solucionarlo.
+
+**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+
+??? explicacion "Ver cómo funciona"
+
+    Revisamos continuamente el valor del micrófono y, según el nivel de ruido, encendemos o apagamos cada uno de los tres LED.
+
+    ```
+    SI el micrófono registra valores menores de 20 (silencio):
+        --> Se enciende el LED verde y se apagan el naranja y el rojo.
+
+    SI NO:
+        SI registra valores menores de 50 (entre 20 y 50, ruido moderado):
+            --> Se encienden los LED verde y naranja y se apaga el rojo.
+
+        SI NO (50 o más, mucho ruido):
+            --> Se encienden los tres LED.
+    ```
 
 ### 2.2 Mejóralo
 
