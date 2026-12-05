@@ -101,7 +101,7 @@ Para leer la temperatura usamos el bloque `leer temperatura`:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -234,6 +234,68 @@ volver a enfriarse.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que un personaje **informe** con frases construidas con `unir` a partir de los sensores de la placa (temperatura y luz).
+
+Algunas ideas, por si te sirven:
+
+- **Reportero del aula:** el echidna dice en una frase la temperatura y la luz.
+- **Entrevista:** otro personaje pregunta qué tiempo hace y el echidna contesta.
+- **Récord del día:** el echidna recuerda la temperatura más alta y la dice con la tecla r.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto en el que un
+personaje informe con frases hechas con `unir` y los sensores.
+
+«Reportero del aula» obliga a anidar más `unir`: «Hace 21 °C y la luz
+es 640» tiene cuatro partes (texto, temperatura, texto y luz), así que
+hacen falta tres `unir`. En «Entrevista», los personajes se
+turnan con mensajes, como en el Mejóralo 3 de Hola Mundo. «Récord del
+día» guarda en una variable la temperatura más alta: si la lectura es
+mayor que la variable, la variable toma ese valor. Para probarlo,
+calentar el sensor con el dedo.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -268,6 +330,7 @@ Respuestas:
 - Que diga la temperatura sin decimales (Mejóralo 1).
 - Que diga también la temperatura en grados Fahrenheit (Mejóralo 2).
 - Cambiar el fondo según haga frío o calor (Mejóralo 3).
+- Crear un proyecto propio en el que un personaje informa con los sensores (Crea).
 
 </div>
 
@@ -275,7 +338,8 @@ Respuestas:
 Rúbrica orientativa:
 - En proceso: necesita ayuda para construir la frase con `unir`.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con los fondos.
+- Avanzado: además, resuelve el reto 3 con los fondos y crea un
+  proyecto propio.
 -->
 
 ---

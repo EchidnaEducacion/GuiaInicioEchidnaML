@@ -63,6 +63,16 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Grados Fahrenheit:** Haz que el echidna diga también la temperatura en grados Fahrenheit (°F). Para calcularla, multiplica los grados Celsius por 1.8 y súmale 32.
 3. **Fondo de frío y calor:** Añade dos fondos al escenario de EchidnaML, uno que represente el frío (por ejemplo, un paisaje nevado) y otro el calor (por ejemplo, una playa). Haz que se muestre uno u otro según si la temperatura está por debajo o por encima de un valor. Para probarlo, calienta el sensor tocándolo suavemente con el dedo.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que un personaje **informe** con frases construidas con `unir` a partir de los sensores de la placa (temperatura y luz).
+
+??? ideas "Ver ideas"
+
+    * **Reportero del aula:** al pulsar una tecla, el echidna dice en una sola frase la temperatura y la luz del aula, por ejemplo: «Hace 21 °C y la luz es 640».
+    * **Entrevista:** otro personaje pregunta «¿Qué tiempo hace hoy?» y el echidna le contesta con la temperatura. Los dos personajes se turnan con mensajes, como en el Mejóralo 3 de Hola Mundo.
+    * **Récord del día:** el echidna recuerda la temperatura más alta que ha medido y, al pulsar la tecla **r**, dice «La máxima de hoy ha sido … °C». Necesitas una variable y un `si`.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes
