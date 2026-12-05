@@ -75,6 +75,16 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Calibra tu aula:** Observa qué valores mide el micrófono con silencio, hablando en voz baja y dando una palmada, y ajusta los umbrales (20 y 50) para que el vúmetro funcione bien en tu clase.
 3. **Vúmetro virtual en pantalla:** Diseña un vúmetro en la pantalla: crea un objeto en EchidnaML con cuatro disfraces (sin barras, una, dos y tres barras) y haz que cambie de disfraz al mismo tiempo que se encienden los LED de la placa.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio que use el **micrófono** y uno o varios **umbrales** para mostrar el ruido o avisar de él.
+
+??? ideas "Ver ideas"
+
+    * **Biblioteca silenciosa:** si hay demasiado ruido, suena el zumbador y el echidna dice «¡Silencio!».
+    * **Interruptor de palmada:** una palmada enciende el LED y otra lo apaga. Usa una variable que recuerde si está encendido o apagado.
+    * **Juego del silencio:** el echidna cuenta los segundos que la clase aguanta en silencio. Si alguien hace ruido, suena el zumbador, el echidna dice cuántos segundos habéis aguantado y la cuenta vuelve a 0.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes

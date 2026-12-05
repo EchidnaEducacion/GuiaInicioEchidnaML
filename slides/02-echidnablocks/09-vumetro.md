@@ -93,7 +93,7 @@ Para leer el micrófono usamos el bloque `leer micrófono`:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -259,6 +259,71 @@ colores (verde, naranja y rojo).
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio que use el **micrófono** y **umbrales** para mostrar el ruido o avisar de él.
+
+Algunas ideas, por si te sirven:
+
+- **Biblioteca silenciosa:** con demasiado ruido, suena el zumbador y el echidna pide silencio.
+- **Interruptor de palmada:** una palmada enciende el LED y otra lo apaga.
+- **Juego del silencio:** el echidna cuenta cuántos segundos aguanta la clase en silencio.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto que use el
+micrófono y umbrales.
+
+«Interruptor de palmada»: una variable recuerda si el LED está encendido
+o apagado. Tras cada palmada hay que esperar a que baje el ruido (como
+el `esperar hasta` del pulsador con memoria de 2.3); si no, una sola
+palmada enciende y apaga el LED varias veces.
+
+«Juego del silencio»: mejor con dos programas a la vez: uno cuenta
+(`esperar 1 segundos` y sumar 1 a la variable) y otro vigila el
+micrófono en un `por siempre`; si solo se mira una vez por segundo, se
+escapan los ruidos cortos. Con un umbral alto o con la media del
+Mejóralo 1, no se pierde por un pico suelto del micrófono.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -294,6 +359,7 @@ Respuestas:
 - Que los LED no parpadeen usando la media (Mejóralo 1).
 - Ajustar los umbrales al ruido de mi aula (Mejóralo 2).
 - Mostrar el vúmetro también en la pantalla (Mejóralo 3).
+- Crear un proyecto propio que reacciona al sonido (Crea).
 
 </div>
 
@@ -302,7 +368,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el condicional dentro de
   otro.
 - Conseguido: el programa funciona y resuelve los retos 2 y 3.
-- Avanzado: además, resuelve el reto 1 con la media.
+- Avanzado: además, resuelve el reto 1 con la media y crea un proyecto
+  propio.
 -->
 
 ---
