@@ -43,7 +43,7 @@ Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este
 
 Dentro de un bloque `unir` solo caben dos partes: para juntar tres, usamos un `unir` dentro de otro.
 
-**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
 ??? explicacion "Ver cómo funciona"
 

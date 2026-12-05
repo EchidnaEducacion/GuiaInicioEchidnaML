@@ -45,7 +45,7 @@ Construye este programa, que enciende y apaga el LED rojo con los dos pulsadores
 
 ![Bloques programación pulsadores](../assets/images/Ejemplo_encender_apagar_led_pulsadores.png "Bloques programación pulsadores")
 
-**Explícalo tú:** antes de leer cómo funciona, di con tus palabras qué hace el programa. Después léelo y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
 
 **Cómo funciona**:
 

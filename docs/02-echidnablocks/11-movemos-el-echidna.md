@@ -46,7 +46,7 @@ El programa tiene **dos hilos** de ejecución, es decir, dos grupos de bloques q
 
 Con la placa plana, los ejes x e y dan valores cercanos a 0. Los valores 0,5 y -0,5 actúan como umbrales.
 
-**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
 ??? explicacion "Ver cómo funciona"
 

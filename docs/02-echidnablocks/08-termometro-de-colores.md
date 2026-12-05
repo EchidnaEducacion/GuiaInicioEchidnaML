@@ -36,7 +36,7 @@ Construye este programa, que cambia el color del LED RGB según la temperatura.
 
 ![Bloques programación Termómetro de colores](../assets/images/Ejemplo_temperatura_RGB.png "Bloques programación Termómetro de colores")
 
-**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
 ??? explicacion "Ver cómo funciona"
 

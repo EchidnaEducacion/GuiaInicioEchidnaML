@@ -37,7 +37,7 @@ Construye este programa, que hace sonar el zumbador con el pulsador SL.
 
 ![Bloques programación zumbador](../assets/images/Ejemplo_pulsador-zumbador.png "Bloques programación zumbador")
 
-**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
 ??? explicacion "Ver cómo funciona"
 

@@ -39,28 +39,30 @@ alumnado que empiezan con la placa.
   debajo, para que se intente el reto antes de leerlas. En el PDF se ven,
   en un recuadro «Pista» o «Ayuda».
 - **«Explícalo tú» y «Cómo funciona» en «Replica el ejemplo»**: antes de
-  leer la explicación, el alumnado explica el programa con sus palabras
-  (autoexplicación), y la ayuda se retira poco a poco:
+  probar el programa, el alumnado predice con sus palabras qué hará
+  (autoexplicación); después lo prueba y lo compara con la explicación,
+  y la ayuda se retira poco a poco:
     - **2.1 Hola Mundo**: «Cómo funciona» visible, sin pregunta (todo es
       nuevo).
     - **2.2, 2.3 y 3.1** (rutina nueva, condicional, paradigma de IA):
-      visible, con `**Explícalo tú:** antes de leer cómo funciona, di con
-      tus palabras qué hace el programa. Después léelo y compara.` delante.
+      visible, con `**Explícalo tú:** antes de probarlo, di con tus
+      palabras qué crees que hará el programa. Después pruébalo, lee cómo
+      funciona y compara.` delante.
     - **Desde 2.4, y en 3.2 y 3.3** (la estructura ya se ha visto): bajo
       el título, una frase corta con lo que hay que construir
       («Construye este programa, que …»); la captura; visible, **solo lo
       que no se deduce del programa** (un dato del sensor, un umbral, un
       límite de un bloque, algo que se ve al probarlo); `**Explícalo tú:**
-      antes de abrir la explicación, di con tus palabras qué hace el
-      programa. Después ábrela y compara.`; y la explicación plegada,
+      antes de probarlo, di con tus palabras qué crees que hará el
+      programa. Después pruébalo, abre la explicación y compara.`; y la explicación plegada,
       `??? explicacion "Ver cómo funciona"`, con el texto sangrado 4
       espacios (sin el título «**Cómo funciona**:»). Si la frase que había
       bajo el título explicaba el programa, va tal cual dentro del
       plegable. En el PDF se ve, en un recuadro «Cómo funciona».
     - En las diapositivas, el contenido no cambia; las notas de «Cómo
       funciona» empiezan con «Antes de enseñar esta diapositiva, pide a la
-      clase que explique con sus palabras qué hace el programa; después,
-      compáralo con la explicación.» (desde 2.2).
+      clase que diga con sus palabras qué cree que hará el programa;
+      después, pruébalo y compáralo con la explicación.» (desde 2.2).
 - **Estructura fija de cada proyecto con IA** (sección 3, LearningML): la
   misma, con un apartado nuevo tras el 1, que sigue las fases del manual:
   `## 1. Qué vamos a hacer` (con 1.1 y 1.2), `## 2. Entrenamos el modelo`

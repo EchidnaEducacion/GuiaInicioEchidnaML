@@ -144,8 +144,9 @@ SI NO:
 Los LED pueden **parpadear** aunque el ruido sea constante: el sonido cambia muy deprisa y cada lectura da un valor distinto.
 
 <!--
-Antes de enseñar esta diapositiva, pide a la clase que explique con sus
-palabras qué hace el programa; después, compáralo con la explicación.
+Antes de enseñar esta diapositiva, pide a la clase que diga con sus
+palabras qué cree que hará el programa; después, pruébalo y compáralo con
+la explicación.
 
 El micrófono capta las vibraciones de la onda sonora: cada lectura cae
 en un punto distinto de la onda. El parpadeo se soluciona en el

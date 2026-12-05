@@ -155,8 +155,9 @@ SI el eje y es mayor de 0,5 (inclinada hacia delante):
 Con la placa **casi plana**, el echidna se queda quieto.
 
 <!--
-Antes de enseñar esta diapositiva, pide a la clase que explique con sus
-palabras qué hace el programa; después, compáralo con la explicación.
+Antes de enseñar esta diapositiva, pide a la clase que diga con sus
+palabras qué cree que hará el programa; después, pruébalo y compáralo con
+la explicación.
 
 Los valores 0,5 y -0,5 son los umbrales.
 

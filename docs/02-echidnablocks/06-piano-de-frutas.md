@@ -45,7 +45,7 @@ Construye este programa, que toca una nota de piano cuando tocas la fruta.
 
 La **nota 60** corresponde a la nota *Do central* del piano, y **`0.25` tiempos**, con el tempo por defecto (60 pulsos por minuto), equivalen a un cuarto de segundo.
 
-**Explícalo tú:** antes de abrir la explicación, di con tus palabras qué hace el programa. Después ábrela y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
 ??? explicacion "Ver cómo funciona"
 

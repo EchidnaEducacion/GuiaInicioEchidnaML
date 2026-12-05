@@ -187,8 +187,9 @@ SI el eje y es menor de 100 (abajo):
 En **reposo** (unos 512) no se cumple ninguna condición: el lápiz no se mueve.
 
 <!--
-Antes de enseñar esta diapositiva, pide a la clase que explique con sus
-palabras qué hace el programa; después, compáralo con la explicación.
+Antes de enseñar esta diapositiva, pide a la clase que diga con sus
+palabras qué cree que hará el programa; después, pruébalo y compáralo con
+la explicación.
 
 Los valores 900 y 100 son los umbrales. El bloque `esperar 0.3
 segundos` evita que el lápiz se mueva demasiado rápido.

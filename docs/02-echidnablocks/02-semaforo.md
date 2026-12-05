@@ -40,7 +40,7 @@ La programación se basa en una secuencia cíclica donde cada LED permanece ence
 
 ![Bloques programación semáforo](../assets/images/Semaforo.png "Bloques programación semáforo")
 
-**Explícalo tú:** antes de leer cómo funciona, di con tus palabras qué hace el programa. Después léelo y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
 
 **Cómo funciona**:
 

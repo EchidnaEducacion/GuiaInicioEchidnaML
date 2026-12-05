@@ -154,8 +154,9 @@ verde, duplícala dos veces y cambia el color y el tiempo en cada copia.
 Después, el ciclo vuelve a empezar por el verde.
 
 <!--
-Antes de enseñar esta diapositiva, pide a la clase que explique con sus
-palabras qué hace el programa; después, compáralo con la explicación.
+Antes de enseñar esta diapositiva, pide a la clase que diga con sus
+palabras qué cree que hará el programa; después, pruébalo y compáralo con
+la explicación.
 
 Errores típicos:
 - Falta un `apagar LED`: ese LED se queda encendido junto con el siguiente.
