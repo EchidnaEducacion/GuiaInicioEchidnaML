@@ -62,9 +62,19 @@ La **nota 60** corresponde a la nota *Do central* del piano, y **`0.25` tiempos*
 
 Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 
-1. **Animación en pantalla:** Añade un objeto en EchidnaML (un instrumento o una nota musical) que cambie de disfraz, baile o salte en la pantalla cada vez que suene la nota.
-2. **Luz y sonido:** Haz que el **LED RGB** se ilumine de un color distinto cada vez que toques una tecla de tu piano MkMk.
-3. **Escala musical:** Utiliza los otros conectores disponibles (**A1, A2, A3**) con otros cables para programar diferentes notas (por ejemplo: Do=60, Re=62, Mi=64, Fa=65) y crea un mini teclado completo.
+1. **Luz y sonido:** Haz que el **LED RGB** se ilumine de un color distinto cada vez que toques una tecla de tu piano MkMk.
+2. **Animación en pantalla:** Añade un objeto en EchidnaML (un instrumento o una nota musical) que cambie de disfraz, baile o salte en la pantalla cada vez que suene la nota.
+3. **Ajusta la sensibilidad:** Haz que tu piano suene también con objetos que conducen peor. Para ello, cambia el umbral a partir del cual la placa detecta el contacto y prueba a subirlo y bajarlo.
+
+    ??? pista "Ver pista"
+
+        El bloque `leer MK MK` detecta el contacto cuando la lectura supera **350**, y ese valor no se puede cambiar. En su lugar, usa el bloque `leer entrada analógica A0`, que da la lectura de 0 a 1023, y compárala con tu propio número. Solo se puede hacer en las entradas analógicas (A0, A1, A2, A3, A6 y A7), no en D2 ni D3.
+
+    ??? ayuda "Ver ayuda"
+
+        En este ejemplo del manual, el piano suena cuando la lectura de la entrada **A1** es mayor de **150**:
+
+        ![Bloques programación ajustar la sensibilidad](../assets/images/Ejemplo_MkMk_sensibilidad.png "Bloques programación ajustar la sensibilidad")
 
 ### 2.3 Crea
 
@@ -72,7 +82,7 @@ Ahora te toca a ti: crea un proyecto propio en el que la entrada MkMk sea un **i
 
 ??? ideas "Ver ideas"
 
-    * **Choca esos cinco:** una persona se pone la pulsera y otra toca la fruta. No suena nada hasta que chocáis las manos: entonces la corriente pasa por los dos y el circuito se cierra.
+    * **Escala musical:** conecta frutas a las entradas **A1, A2 y A3** y haz que cada una toque una nota distinta (por ejemplo: Do=60, Re=62, Mi=64, Fa=65) para crear un mini teclado.
     * **¿Conduce o no?:** conecta a A0 distintos objetos (una moneda, una goma, un lápiz, un papel, una fruta…) y tócalos. Si el circuito se cierra, el echidna dice «¡Conduce!» y se enciende el LED verde; si no, se enciende el rojo.
     * **Juego de pulso:** conecta un alambre doblado a A0 y una anilla de alambre al conector común MkMk I/O. Pasa la anilla por el alambre sin tocarlo: si lo tocas, suena un error y se enciende el LED rojo.
 
@@ -94,9 +104,9 @@ Ahora te toca a ti: crea un proyecto propio en el que la entrada MkMk sea un **i
 <div class="logros" markdown="1">
 
 * Hacer sonar una nota al tocar una fruta.
-* Animar un objeto en la pantalla al tocar la nota (Mejóralo 1).
-* Encender el LED RGB de colores distintos (Mejóralo 2).
-* Crear un mini teclado de cuatro notas (Mejóralo 3).
+* Encender el LED RGB de colores distintos (Mejóralo 1).
+* Animar un objeto en la pantalla al tocar la nota (Mejóralo 2).
+* Ajustar la sensibilidad del piano cambiando el umbral (Mejóralo 3).
 
 </div>
 

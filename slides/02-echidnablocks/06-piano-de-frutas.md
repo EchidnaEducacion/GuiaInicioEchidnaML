@@ -186,29 +186,13 @@ Tres retos, de menos a más difícil
 
 ---
 
-## Mejóralo 1: Animación en pantalla
-
-Añade un **objeto** en EchidnaML (un instrumento o una nota musical) que **cambie de disfraz**, baile o salte en la pantalla cada vez que suene la nota.
-
----
-
-## Mejóralo 1: Pista
-
-<div class="pista">
-
-**Pista:** añade el bloque `siguiente disfraz` dentro del `si`, justo antes de `tocar nota`. Elige un objeto que tenga varios disfraces.
-
-</div>
-
----
-
-## Mejóralo 2: Luz y sonido
+## Mejóralo 1: Luz y sonido
 
 Haz que el **LED RGB** se ilumine de un **color distinto** cada vez que toques una tecla de tu piano MkMk.
 
 ---
 
-## Mejóralo 2: Pista
+## Mejóralo 1: Pista
 
 <div class="pista">
 
@@ -224,25 +208,53 @@ intensidad).
 
 ---
 
-## Mejóralo 3: Escala musical
+## Mejóralo 2: Animación en pantalla
 
-Usa los otros conectores (**A1**, **A2** y **A3**) con más cables y frutas para programar **notas diferentes** y crea un **mini teclado** completo:
+Añade un **objeto** en EchidnaML (un instrumento o una nota musical) que **cambie de disfraz**, baile o salte en la pantalla cada vez que suene la nota.
 
-- **Do** = 60, **Re** = 62, **Mi** = 64, **Fa** = 65.
+---
+
+## Mejóralo 2: Pista
+
+<div class="pista">
+
+**Pista:** añade el bloque `siguiente disfraz` dentro del `si`, justo antes de `tocar nota`. Elige un objeto que tenga varios disfraces.
+
+</div>
+
+---
+
+## Mejóralo 3: Ajusta la sensibilidad
+
+Haz que tu piano suene también con **objetos que conducen peor**: cambia el **umbral** a partir del cual la placa detecta el contacto y prueba a subirlo y bajarlo.
 
 ---
 
 ## Mejóralo 3: Ayuda
 
+<div class="dos-columnas">
+<div>
+
 <div class="pista">
 
-**Ayuda:** duplica el programa tres veces y, en cada copia, adapta la entrada de `leer MK MK` (**A1**, **A2** y **A3**) y la nota de `tocar nota` (**62**, **64** y **65**).
+**Ayuda:** `leer MK MK` detecta el contacto cuando la lectura supera **350**. Usa `leer entrada analógica` (de 0 a 1023) y compárala con tu propio número: aquí, **150**.
 
 </div>
 
+</div>
+<div class="centro">
+
+![Bloques programación ajustar la sensibilidad](../assets/images/Ejemplo_MkMk_sensibilidad.png)
+
+</div>
+</div>
+
 <!--
-La pulsera sigue siendo una sola: el conector común MkMk I/O sirve para
-todas las teclas.
+Es el ejemplo «Ajustar la sensibilidad» del manual: usa la entrada A1
+y la nota 62; en el piano de la clase, A0 y 60. Con un umbral más bajo
+el piano es más sensible y suena con objetos que conducen peor (papel
+húmedo, lápiz de grafito); con uno más alto, menos. Solo se puede en
+las entradas analógicas (A0, A1, A2, A3, A6 y A7), no en D2 ni D3.
 -->
 
 ---
@@ -261,7 +273,7 @@ Crea un proyecto propio en el que la entrada MkMk sea un **interruptor de contac
 
 Algunas ideas, por si te sirven:
 
-- **Choca esos cinco:** uno con la pulsera, otro toca la fruta; suena al chocar las manos.
+- **Escala musical:** frutas en A1, A2 y A3, cada una con una nota: un mini teclado.
 - **¿Conduce o no?:** prueba objetos en A0; si conduce, el echidna lo dice y se enciende el LED verde.
 - **Juego de pulso:** pasa una anilla por un alambre sin tocarlo; si lo tocas, suena un error.
 
@@ -272,8 +284,10 @@ trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
 punto de partida, no una obligación; vale cualquier proyecto que use la
 entrada MkMk como interruptor de contacto.
 
-«Choca esos cinco» trabaja el circuito a través del cuerpo: la corriente
-pasa por las dos personas. En «Juego de pulso», el alambre va a A0 y la
+En «Escala musical», la pulsera sigue siendo una sola: el conector común
+MkMk I/O sirve para todas las teclas. Basta con duplicar el programa y
+cambiar la entrada (A1, A2, A3) y la nota (Do=60, Re=62, Mi=64, Fa=65).
+En «Juego de pulso», el alambre va a A0 y la
 anilla al conector común MkMk I/O (5 V); el circuito se cierra al
 tocarse, sin pasar por el cuerpo.
 -->
@@ -338,9 +352,9 @@ Respuestas:
 <div class="logros">
 
 - Hacer sonar una nota al tocar una fruta.
-- Animar un objeto en la pantalla al tocar la nota (Mejóralo 1).
-- Encender el LED RGB de colores distintos (Mejóralo 2).
-- Crear un mini teclado de cuatro notas (Mejóralo 3).
+- Encender el LED RGB de colores distintos (Mejóralo 1).
+- Animar un objeto en la pantalla al tocar la nota (Mejóralo 2).
+- Ajustar la sensibilidad del piano cambiando el umbral (Mejóralo 3).
 - Crear un proyecto propio con la entrada MkMk como interruptor de contacto (Crea).
 
 </div>
@@ -350,7 +364,7 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para montar el circuito o para construir
   el programa.
 - Conseguido: el piano funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con cuatro teclas y crea un
+- Avanzado: además, resuelve el reto 3 ajustando el umbral y crea un
   proyecto propio.
 -->
 
