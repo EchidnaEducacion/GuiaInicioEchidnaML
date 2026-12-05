@@ -43,6 +43,8 @@ Construye este programa, que toca una nota de piano cuando tocas la fruta.
 
 ![Bloques programación MkMk](../assets/images/Ejemplo_MkMk_piano.png "Bloques programación MkMk")
 
+**Añade la extensión Música:** pulsa el botón de extensiones, en la esquina inferior izquierda de EchidnaML, y elige **Música**. Así tendrás los bloques `fijar instrumento a` y `tocar nota`.
+
 La **nota 60** corresponde a la nota *Do central* del piano, y **`0.25` tiempos**, con el tempo por defecto (60 pulsos por minuto), equivalen a un cuarto de segundo.
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.

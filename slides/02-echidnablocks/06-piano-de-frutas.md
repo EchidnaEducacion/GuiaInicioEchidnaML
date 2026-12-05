@@ -133,6 +133,8 @@ Construimos el programa y vemos cómo funciona
 
 Construye este programa arrastrando los bloques al área de trabajo.
 
+Añade la extensión **Música**: pulsa el botón de extensiones (abajo a la izquierda) y elige **Música**.
+
 Pulsa la **bandera verde**, ponte la pulsera y toca la fruta.
 
 </div>
@@ -171,6 +173,8 @@ cuarto de segundo.
 
 Errores típicos:
 - El selector no está en MkMk: no detecta nada.
+- No añadir la extensión Música: no aparecen `fijar instrumento a` ni
+  `tocar nota`.
 - No llevan la pulsera o no toca la piel: el circuito no se cierra.
 - Si se mantiene el dedo sobre la fruta, la nota se repite sin parar:
   es lo esperado, porque `por siempre` vuelve a comprobar la entrada.
