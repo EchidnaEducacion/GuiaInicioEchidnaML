@@ -96,7 +96,7 @@ Para controlar el LED RGB usamos el bloque `LED R G B`:
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -237,29 +237,110 @@ Las zonas se comprueban de la más fría a la más caliente: < 10, < 20,
 
 ---
 
-## Mejóralo 3: Arcoíris
+## Mejóralo 3: Todos los colores
 
-Crea una **variable** y usa un bucle `repetir` para que el LED RGB pase **poco a poco del azul al rojo**.
+El LED RGB puede mostrar **más de 16 millones de colores** (256 × 256 × 256).
 
-En cada vuelta, **suma 1 al rojo** y **resta 1 al azul**.
+Haz un programa que los **recorra todos**, cambiando poco a poco el rojo, el verde y el azul.
 
 ---
 
-## Mejóralo 3: Pista
+## Mejóralo 3: Ayuda
+
+<div class="dos-columnas">
+<div>
 
 <div class="pista">
 
-**Pista:** crea la variable `rojo` y fíjala a `0`. Dentro de `repetir 255`, pon `LED R G B` con R = `rojo`, G = `0` y B = `255 - rojo`, y después `cambiar rojo por 1`.
+**Ayuda:** tres `repetir` anidados van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB.
+
+</div>
+
+</div>
+<div class="centro">
+
+![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png)
+
+</div>
+</div>
+
+<!--
+Es el ejemplo «Recorremos los 16.7 millones de colores» del manual
+(4.1.8 LED RGB). Es la primera vez que se usa un `repetir` dentro de
+otro. Si cuesta, que empiecen con un solo color: una variable `R` que
+va de 0 a 255 con `repetir 255` y `sumar a R 1`.
+
+256 × 256 × 256 = 16.777.216 colores: no da tiempo a verlos todos.
+
+Conviene hacerlo en un programa aparte (o quitar el del termómetro):
+si los dos funcionan a la vez, se pelean por el LED RGB.
+-->
+
+---
+
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que el **LED RGB** muestre con colores el valor de un sensor.
+
+Algunas ideas, por si te sirven:
+
+- **Lámpara de noche:** de noche se enciende en un color suave; SR y SL lo cambian.
+- **¿Sube o baja?:** rojo si la temperatura sube, azul si baja y verde si se mantiene.
+- **Mezclador de colores:** cada color del LED lo controla un sensor (escala su valor a 0–255).
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda, salvo la del
+Mezclador. Las ideas son un punto de partida, no una obligación; vale
+cualquier proyecto en el que el LED RGB muestre el valor de un sensor.
+
+«Lámpara de noche» junta el umbral de luz de 2.5 con los pulsadores de
+2.3. En «¿Sube o baja?», una variable guarda la lectura anterior y se
+compara con la nueva cada pocos segundos; para probarlo, calentar el
+sensor con el dedo. El sensor da decimales y oscila un poco: conviene
+redondear o dejar un margen para que no cambie de color sin parar.
+
+«Mezclador de colores» es libre: vale cualquier sensor, también los que
+vendrán (micrófono, joystick, acelerómetro). Para escalar: luz,
+micrófono y joystick (0 a 1023), entre 4; la temperatura casi no cambia
+en el aula y hay que estirarla, por ejemplo (temperatura − 15) × 20; el
+acelerómetro (más o menos de −1 a 1), (valor + 1) × 127.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
 
 </div>
 
 <!--
-Conviene hacerlo en un programa aparte (o quitar el del termómetro):
-si los dos funcionan a la vez, se pelean por el LED RGB.
-
-Con un `esperar 0.01 segundos` dentro del bucle, el cambio se ve más
-despacio.
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
 -->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
 
 ---
 
@@ -295,7 +376,8 @@ Respuestas:
 - Encender el LED RGB de un color según la temperatura.
 - Que el echidna diga si hace frío o calor (Mejóralo 1).
 - Crear colores nuevos y añadir más zonas (Mejóralo 2).
-- Pasar poco a poco del azul al rojo (Mejóralo 3).
+- Recorrer todos los colores con bucles anidados (Mejóralo 3).
+- Crear un proyecto propio que muestra el valor de un sensor con el LED RGB (Crea).
 
 </div>
 
@@ -304,7 +386,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el condicional dentro de
   otro.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con la variable y el bucle.
+- Avanzado: además, resuelve el reto 3 con los bucles anidados y crea
+  un proyecto propio.
 -->
 
 ---
