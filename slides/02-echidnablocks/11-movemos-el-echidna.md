@@ -106,7 +106,7 @@ placa.
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -250,6 +250,73 @@ casilla de la variable, los puntos se ven en el escenario.
 
 ---
 
+<!-- _class: subseccion -->
+
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio en el que el **acelerómetro** detecte la **inclinación** o los **movimientos** de la placa.
+
+Algunas ideas, por si te sirven:
+
+- **Nivel de burbuja:** LED verde con la placa horizontal y rojo si se inclina.
+- **Alarma antirrobo:** si alguien mueve la placa, suena el zumbador y parpadea el LED rojo.
+- **Dado electrónico:** al agitar la placa, el echidna dice un número del 1 al 6.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto en el que
+el acelerómetro detecte la inclinación o los movimientos de la placa.
+
+«Nivel de burbuja»: la placa está horizontal si los ejes x e y están
+cerca de 0 (por ejemplo, entre -0,1 y 0,1); se puede hacer con `si`
+anidados o con el bloque `y`.
+
+«Alarma antirrobo»: el eje z pasa de 1,5 al levantar la placa de golpe
+(como el salto); para detectar movimientos más suaves, mirar también si
+x o y se alejan de 0. Con la placa unida al ordenador por el cable USB
+no se puede andar con ella: por eso no hay podómetro.
+
+«Dado electrónico»: al agitar, el eje z pasa de 1,5; el número sale del
+bloque `número aleatorio entre 1 y 6` (Operadores). Conviene esperar un
+poco tras cada tirada para que una sola agitación no dé varios números.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
+
+<div class="pista">
+
+**Mi proyecto** hará … y usará …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
+
+---
+
 <!-- _class: seccion -->
 
 ## **3** Evaluación
@@ -284,6 +351,7 @@ Respuestas:
 - Que no se salga de la pantalla (Mejóralo 1).
 - Que suene el zumbador y se encienda el LED RGB al saltar (Mejóralo 2).
 - Recoger comida y contar los puntos (Mejóralo 3).
+- Crear un proyecto propio que se controla con el movimiento de la placa (Crea).
 
 </div>
 
@@ -292,7 +360,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir los condicionales o
   entender los dos hilos.
 - Conseguido: el juego funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con la variable de puntos.
+- Avanzado: además, resuelve el reto 3 con la variable de puntos y crea
+  un proyecto propio.
 -->
 
 ---

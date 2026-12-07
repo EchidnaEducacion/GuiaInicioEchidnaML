@@ -62,27 +62,28 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
 1. **El echidna avisa:** Haz que el echidna del escenario diga "¡Qué frío!", "¡Qué bien se está!" o "¡Qué calor!" según el color que se encienda.
 2. **Tu paleta de colores:** Prueba a mezclar colores en el bloque `LED R G B` y descubre qué valores necesitas para conseguir **amarillo**, **morado**, **blanco** o tu color favorito. Después úsalos para añadir una zona **muy fría** (menos de 10 °C) y otra **muy caliente** (más de 35 °C).
-3. **Todos los colores:** El LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul.
+3. **Color gradual:** En lugar de tres zonas, haz que el LED RGB pase **poco a poco** del azul (frío) al rojo (calor), con un color distinto para cada grado.
 
     ??? pista "Ver pista"
 
-        Empieza con un solo color: crea una variable `R`, dale el valor `0` y, dentro de un `repetir 255`, súmale `1` y ponla en el rojo de `LED R G B`. Para recorrer los demás colores, mete un `repetir` dentro de otro.
+        El rojo sube con la temperatura y el azul baja. Por ejemplo, pon en el rojo `(temperatura − 10) × 10` y en el azul, `255 −` ese valor: a 10 °C se ve azul, a 22 °C morado y a 35 °C rojo. Guarda el valor del rojo en una variable para no repetir la operación.
 
     ??? ayuda "Ver ayuda"
 
-        En este ejemplo del manual, tres `repetir` anidados van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB:
-
-        ![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png "Bloques programación recorrer todos los colores")
+        IMAGEN AYUDA TERMÓMETRO MEJORA 3
 
 ### 2.3 Crea
 
-Ahora te toca a ti: crea un proyecto propio en el que el **LED RGB** muestre con colores el valor de un sensor.
+Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 
 ??? ideas "Ver ideas"
 
     * **Lámpara de noche:** cuando se hace de noche, el LED RGB se enciende en un color suave. Con los pulsadores SR y SL puedes elegir otro color.
     * **¿Sube o baja?:** el LED RGB indica hacia dónde va la temperatura: rojo si sube, azul si baja y verde si se mantiene. Guarda la lectura anterior en una variable y compárala con la nueva cada pocos segundos. Para probarlo, calienta el sensor con el dedo.
-    * **Mezclador de colores:** elige un sensor para cada color del LED RGB (rojo, verde y azul) y mira cómo cambia la mezcla. **Pista:** cada color del LED va de 0 a 255, pero los sensores dan otros valores (la luz, de 0 a 1023), así que tienes que **escalar** el valor del sensor al rango 0–255.
+    * **Mezclador de colores:** elige un sensor para cada color del LED RGB (rojo, verde y azul) y mira cómo cambia la mezcla. **Pista:** escala el valor de cada sensor al rango 0–255, como en «Color gradual» (la luz, por ejemplo, va de 0 a 1023).
+    * **Todos los colores:** el LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul. **Pista:** empieza con un solo color: crea una variable `R`, dale el valor `0` y, dentro de un `repetir 255`, súmale `1` y ponla en el rojo de `LED R G B`. Para recorrer los demás colores, mete un `repetir` dentro de otro. En este ejemplo del manual, tres `repetir` anidados van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB:
+
+        ![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png "Bloques programación recorrer todos los colores")
 
 ## 3. Evaluación
 
@@ -104,7 +105,7 @@ Ahora te toca a ti: crea un proyecto propio en el que el **LED RGB** muestre con
 * Encender el LED RGB de un color según la temperatura.
 * Que el echidna diga si hace frío o calor (Mejóralo 1).
 * Crear colores nuevos y añadir más zonas (Mejóralo 2).
-* Recorrer todos los colores con bucles anidados (Mejóralo 3).
+* Hacer que el color cambie poco a poco con la temperatura (Mejóralo 3).
 
 </div>
 

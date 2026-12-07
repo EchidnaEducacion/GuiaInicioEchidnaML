@@ -116,7 +116,7 @@ exacto: por eso el programa usa umbrales con margen.
 
 ## **2** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -128,45 +128,28 @@ Construimos el programa y vemos cómo funciona
 
 ---
 
-## Configuración inicial
+## El programa
 
 <div class="dos-columnas">
 <div>
 
 Añade la extensión **Lápiz**: pulsa el botón de extensiones (abajo a la izquierda) y elige **Lápiz**.
 
-Al pulsar la **bandera verde**, el lápiz borra el escenario, va al centro (0, 0), fija color y grosor y **baja** para dibujar.
+Al pulsar la **bandera verde**, el lápiz **baja** para dibujar. Después revisamos continuamente el **eje X** del joystick.
+
+Si la palanca está desplazada a un lado, el objeto **apunta** en esa dirección y **avanza 20 pasos**, dibujando una línea.
 
 </div>
 <div class="centro">
 
-![Configuración inicial del lápiz](../assets/images/Ejemplo_joystick_configuracion_inicial.png)
-
-</div>
-</div>
-
----
-
-## Control con el joystick
-
-<div class="dos-columnas">
-<div>
-
-Revisamos continuamente los dos ejes del joystick.
-
-Si la palanca está desplazada hacia un lado, el objeto **apunta** en esa dirección y **avanza 20 pasos**, dibujando una línea.
-
-</div>
-<div class="centro">
-
-![Bloques programación Telesketch](../assets/images/Ejemplo_Pintamos.png)
+![Bloques programación Telesketch con el eje X](../assets/images/Ejemplo_Telesketch_eje_x.png)
 
 </div>
 </div>
 
 <!--
-Los dos programas empiezan con la bandera verde y van en el mismo
-objeto.
+El ejemplo solo controla el eje X: completar el eje Y es el Mejóralo 1.
+Borrar el dibujo y volver al centro es el Mejóralo 2.
 -->
 
 ---
@@ -178,10 +161,6 @@ SI el eje x es mayor de 900 (derecha):
     --> Apunta en dirección 90 y avanza 20 pasos.
 SI el eje x es menor de 100 (izquierda):
     --> Apunta en dirección -90 y avanza 20 pasos.
-SI el eje y es mayor de 900 (arriba):
-    --> Apunta en dirección 0 y avanza 20 pasos.
-SI el eje y es menor de 100 (abajo):
-    --> Apunta en dirección 180 y avanza 20 pasos.
 ```
 
 En **reposo** (unos 512) no se cumple ninguna condición: el lápiz no se mueve.
@@ -197,8 +176,7 @@ segundos` evita que el lápiz se mueva demasiado rápido.
 Errores típicos:
 - No añadir la extensión Lápiz: no aparecen sus bloques.
 - Olvidar `bajar lápiz`: el objeto se mueve pero no dibuja.
-- Confundir el eje (x en lugar de y) o la dirección (90 a la derecha,
-  -90 a la izquierda, 0 arriba y 180 abajo).
+- Confundir la dirección (90 a la derecha y -90 a la izquierda).
 -->
 
 ---
@@ -211,13 +189,34 @@ Tres retos, de menos a más difícil
 
 ---
 
-## Mejóralo 1: Borra la pizarra
+## Mejóralo 1: Completa el eje Y
 
-Como en un Telesketch de verdad, haz que al **presionar el joystick** (pulsador **SR**) se **borre el dibujo** y el lápiz **vuelva al centro** del escenario.
+Completa el programa para que el lápiz también **suba y baje** con la palanca del joystick.
 
 ---
 
 ## Mejóralo 1: Pista
+
+<div class="pista">
+
+**Pista:** copia los dos `si` del eje X y cambia el eje a `y`. Hacia arriba, el lápiz apunta en dirección `0`, y hacia abajo, en dirección `180`.
+
+</div>
+
+<!--
+Errores típicos: dejar el eje x en los `si` copiados o confundir las
+direcciones (0 arriba y 180 abajo).
+-->
+
+---
+
+## Mejóralo 2: Borra la pizarra
+
+Haz que al **presionar el joystick** (pulsador **SR**) se **borre el dibujo** y el lápiz **vuelva al centro** del escenario.
+
+---
+
+## Mejóralo 2: Pista
 
 <div class="pista">
 
@@ -227,49 +226,101 @@ Como en un Telesketch de verdad, haz que al **presionar el joystick** (pulsador 
 
 ---
 
-## Mejóralo 2: Cambia de color
+## Mejóralo 3: Levanta el lápiz
 
-Usa el pulsador **SL** para **cambiar el color del lápiz** cada vez que lo pulses.
+Haz que, mientras mantengas pulsado **SL**, el lápiz **se levante** y puedas moverte **sin dibujar**, para empezar otro trazo en otro sitio.
 
-Enciende el **LED RGB** del mismo color para saber con cuál estás pintando.
+Al soltarlo, vuelve a bajar.
 
 ---
 
-## Mejóralo 2: Pista
+## Mejóralo 3: Ayuda
 
 <div class="pista">
 
-**Pista:** con `si ¿botón SL pulsado? entonces`, cambia el color con `fijar color de lápiz a` y pon el mismo color en `LED R G B`. Para encontrar sus valores, usa el selector de colores de 2.8.
+**Ayuda:** añade un `si ¿botón SL pulsado? entonces ... si no` con `subir lápiz` en el `si` y `bajar lápiz` en el `si no`, como en el timbre (2.4).
+
+</div>
+
+<div class="pendiente">
+
+IMAGEN AYUDA TELESKETCH MEJORA 3
 
 </div>
 
 <!--
-Para alternar entre varios colores hace falta una variable que cuente
-las pulsaciones. Con `esperar hasta que no ¿botón SL pulsado?` cada
-pulsación cuenta solo una vez.
+Para ir más allá: que una pulsación suba el lápiz y otra lo baje. Hace
+falta una variable que recuerde si el lápiz está subido y
+`esperar hasta que no ¿botón SL pulsado?`, como en el pulsador con
+memoria (Mejóralo 3 de 2.3).
 -->
 
 ---
 
-## Mejóralo 3: Controla la velocidad
+<!-- _class: subseccion -->
 
-Haz que el lápiz avance **más o menos pasos** según **cuánto** muevas la palanca del joystick.
+## **2.3** Crea
+
+Tu propio proyecto con lo que has aprendido
 
 ---
 
-## Mejóralo 3: Pista
+## Crea: el reto
+
+Crea un proyecto propio en el que el **joystick** controle algo usando **umbrales**.
+
+Algunas ideas, por si te sirven:
+
+- **Sigue mejorando el Telesketch:** cambia el color del lápiz (y del LED RGB) o borra el dibujo al agitar la placa.
+- **Laberinto:** mueve un objeto por un laberinto; si toca la pared, vuelve al inicio.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto en el que
+el joystick controle algo con umbrales.
+
+«Sigue mejorando el Telesketch»:
+- Colores: SR y SL ya se usan en los Mejóralo 2 y 3, así que el
+  alumnado elige con qué cambia el color (una tecla del teclado, por
+  ejemplo). Con `fijar color de lápiz a` y el mismo color en
+  `LED R G B`; para encontrar los valores, el selector de colores de
+  2.8. Para alternar entre varios colores hace falta una variable que
+  cuente las pulsaciones.
+- Borrar agitando: usa el acelerómetro, que se presenta en 2.11. Con un
+  movimiento brusco, `leer acelerómetro` eje `z` pasa de 1,5 (el mismo
+  umbral que en 2.11); después, `borrar todo` e `ir a x: 0 y: 0`.
+
+«Laberinto» necesita el bloque `¿tocando …?` (o `¿tocando el color …?`),
+que aparece en el Mejóralo 3 de 2.11.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué componentes usará:
 
 <div class="pista">
 
-**Pista:** usa los bloques `cambiar x en` y `cambiar y en` con el valor de cada eje **menos 512** (para que en reposo valga 0) y divídelo, por ejemplo, **entre 50**.
+**Mi proyecto** hará … y usará …
 
 </div>
 
 <!--
-Con la palanca a tope, (1023 - 512) / 50 da unos 10 pasos; en reposo,
-0. Así ya no hacen falta los cuatro `si` ni las direcciones, y se
-pueden dibujar diagonales.
+Revisa el plan antes de que empiecen a programar: que sea concreto y que
+se pueda hacer con lo aprendido.
 -->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **cómo funciona** tu programa,
+- **qué decisiones** has tomado y por qué.
 
 ---
 
@@ -303,10 +354,11 @@ Respuestas:
 
 <div class="logros">
 
-- Dibujar en el escenario moviendo el joystick.
-- Borrar el dibujo presionando el joystick (Mejóralo 1).
-- Cambiar el color del lápiz y del LED RGB con SL (Mejóralo 2).
-- Controlar la velocidad con la palanca (Mejóralo 3).
+- Dibujar líneas horizontales moviendo el joystick.
+- Dibujar en las cuatro direcciones con el eje Y (Mejóralo 1).
+- Borrar el dibujo presionando el joystick (Mejóralo 2).
+- Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 3).
+- Crear un proyecto propio que se controla con el joystick (Crea).
 
 </div>
 
@@ -315,7 +367,7 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir los condicionales o
   configurar el lápiz.
 - Conseguido: el Telesketch funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 y dibuja diagonales.
+- Avanzado: además, resuelve el reto 3 y crea un proyecto propio.
 -->
 
 ---

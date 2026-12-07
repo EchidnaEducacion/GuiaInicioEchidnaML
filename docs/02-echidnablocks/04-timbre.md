@@ -57,8 +57,8 @@ Construye este programa, que hace sonar el zumbador con el pulsador SL.
 
 Prueba a realizar alguna de estas mejoras en tu proyecto:
 
-1. **Alarma intermitente:** Modifica el programa para que, al mantener pulsado **SL**, el sonido no sea continuo, sino que emita pitidos intermitentes tipo alarma (sonido `0.1` segundos, silencio `0.1` segundos).
-2. **Emisor de código Morse:** Programa los dos pulsadores para que emitan pitidos de distinta duración: **SL**, un pitido corto (punto, `0.2` segundos), y **SR**, un pitido largo (raya, `0.6` segundos). ¡Combina puntos y rayas para enviar mensajes secretos en código Morse a tus compañeros!
+1. **Timbre con luz:** Haz que, al pulsar **SL**, además de sonar el zumbador se encienda el **LED rojo**, para que también lo note quien no oye bien. Al soltarlo, se apagan los dos.
+2. **Alarma intermitente:** Modifica el programa para que, al mantener pulsado **SL**, el sonido no sea continuo, sino que emita pitidos intermitentes tipo alarma (sonido `0.1` segundos, silencio `0.1` segundos).
 3. **Efecto visual de altavoz (vibración en pantalla):** Crea o selecciona un objeto en EchidnaML con forma de altavoz o campana. Haz que el objeto cambie de tamaño ligeramente o gire de un lado a otro (simulando vibración) mientras el zumbador esté sonando.
 
 ### 2.3 Crea
@@ -67,7 +67,7 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores controlen e
 
 ??? ideas "Ver ideas"
 
-    * **Timbre con luz:** al pulsar, además de sonar, se enciende el LED rojo, para quien no oye bien.
+    * **Mensajes en Morse:** SL emite un pitido corto (punto, `0.2` segundos) y SR, uno largo (raya, `0.6` segundos). Combina puntos y rayas para enviar mensajes secretos a tus compañeros.
     * **Juego de reflejos:** tras una espera, suena el zumbador; quien pulse antes enciende su LED (verde para SL, rojo para SR).
 
 ## 3. Evaluación
@@ -88,8 +88,8 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores controlen e
 <div class="logros" markdown="1">
 
 * Hacer sonar el zumbador solo mientras pulso SL.
-* Convertir el timbre en una alarma intermitente (Mejóralo 1).
-* Emitir pitidos cortos y largos para enviar Morse (Mejóralo 2).
+* Encender el LED rojo mientras suena el timbre (Mejóralo 1).
+* Convertir el timbre en una alarma intermitente (Mejóralo 2).
 * Hacer que un objeto vibre en pantalla mientras suena (Mejóralo 3).
 
 </div>

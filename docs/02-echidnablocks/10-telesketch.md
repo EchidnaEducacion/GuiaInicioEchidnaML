@@ -40,20 +40,9 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 
 **Añade la extensión Lápiz:** pulsa el botón de extensiones, en la esquina inferior izquierda de EchidnaML, y elige **Lápiz**. Así tendrás los bloques para dibujar en el escenario.
 
-**Configuración inicial:** al hacer clic en la bandera verde preparamos el lápiz para que:
+Construye este programa, que mueve el lápiz a izquierda y derecha con el eje **X** de la palanca del joystick.
 
-* Borre todo lo que haya dibujado en el escenario.
-* Se coloque en el centro del escenario, el punto (0, 0).
-* Fije el color y el grosor con el que va a pintar.
-* Baje el lápiz, para que dibuje al moverse.
-
-**Control con el joystick:** construye este programa, que mueve el lápiz con la palanca del joystick.
-
-<div class="img-row" markdown="1">
-![Configuración inicial del lápiz](../assets/images/Ejemplo_joystick_configuracion_inicial.png "Configuración inicial del lápiz"){ width="260" }
-
-![Bloques programación Telesketch](../assets/images/Ejemplo_Pintamos.png "Bloques programación Telesketch"){ width="300" }
-</div>
+![Bloques programación Telesketch con el eje X](../assets/images/Ejemplo_Telesketch_eje_x.png "Bloques programación Telesketch con el eje X"){ width="300" }
 
 Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 900 y 100 actúan como umbrales.
 
@@ -61,7 +50,7 @@ Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 9
 
 ??? explicacion "Ver cómo funciona"
 
-    Revisamos continuamente los dos ejes del joystick. Si la palanca está desplazada hacia un lado, el objeto apunta en esa dirección y avanza 20 pasos, dibujando una línea.
+    Al hacer clic en la bandera verde bajamos el lápiz, para que dibuje al moverse. Después revisamos continuamente el eje X del joystick. Si la palanca está desplazada hacia un lado, el objeto apunta en esa dirección y avanza 20 pasos, dibujando una línea.
 
     ```
     SI el eje x es mayor de 900 (palanca a la derecha):
@@ -69,12 +58,6 @@ Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 9
 
     SI el eje x es menor de 100 (palanca a la izquierda):
         --> Apunta en dirección -90 y avanza 20 pasos.
-
-    SI el eje y es mayor de 900 (palanca hacia arriba):
-        --> Apunta en dirección 0 y avanza 20 pasos.
-
-    SI el eje y es menor de 100 (palanca hacia abajo):
-        --> Apunta en dirección 180 y avanza 20 pasos.
     ```
 
     Mientras la palanca está en reposo no se cumple ninguna condición y el lápiz no se mueve. El bloque `esperar 0.3 segundos` evita que el lápiz se mueva demasiado rápido.
@@ -83,13 +66,27 @@ Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 9
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
-1. **Borra la pizarra:** Como en un Telesketch de verdad, haz que al presionar el joystick (pulsador **SR**) se borre el dibujo y el lápiz vuelva al centro del escenario.
-2. **Cambia de color:** Usa el pulsador **SL** para cambiar el color del lápiz cada vez que lo pulses, y enciende el **LED RGB** del mismo color para saber con cuál estás pintando.
-3. **Controla la velocidad:** Haz que el lápiz avance más o menos pasos según cuánto muevas la palanca del joystick.
+1. **Completa el eje Y:** Completa el programa para que el lápiz también suba y baje con la palanca del joystick.
 
     ??? pista "Ver pista"
 
-        Usa los bloques `cambiar x en` y `cambiar y en` con el valor de cada eje menos 512 (para que en reposo valga 0) y divídelo, por ejemplo, entre 50.
+        Copia los dos `si` del eje X y cambia el eje a `y`. Hacia arriba, el lápiz apunta en dirección `0`, y hacia abajo, en dirección `180`.
+
+2. **Borra la pizarra:** Haz que al presionar el joystick (pulsador **SR**) se borre el dibujo y el lápiz vuelva al centro del escenario.
+3. **Levanta el lápiz:** Haz que, mientras mantengas pulsado **SL**, el lápiz se levante y puedas moverte sin dibujar, para empezar otro trazo en otro sitio. Al soltarlo, vuelve a bajar.
+
+    ??? pista "Ver pista"
+
+        Añade un `si ¿botón SL pulsado? entonces ... si no` con `subir lápiz` en el `si` y `bajar lápiz` en el `si no`, como en el timbre (2.4). ¿Te atreves a que una pulsación lo suba y otra lo baje? Usa una variable que recuerde si el lápiz está subido, como en el pulsador con memoria (2.3).
+
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que el **joystick** controle algo usando **umbrales**.
+
+??? ideas "Ver ideas"
+
+    * **Sigue mejorando el Telesketch:** haz que el lápiz cambie de color y que el **LED RGB** se encienda del mismo color, para saber con cuál estás pintando (tú eliges con qué se cambia el color, por ejemplo con una tecla). O borra el dibujo al **agitar la placa**, como en un Telesketch de verdad, con el **acelerómetro**, que verás en el proyecto siguiente: con un movimiento brusco, su eje `z` pasa de `1.5`.
+    * **Laberinto:** dibuja un laberinto en el fondo del escenario y mueve un objeto por él con el joystick. Si toca la pared, vuelve al inicio.
 
 ## 3. Evaluación
 
@@ -108,10 +105,10 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
 <div class="logros" markdown="1">
 
-* Dibujar en el escenario moviendo el joystick.
-* Borrar el dibujo presionando el joystick (Mejóralo 1).
-* Cambiar el color del lápiz y del LED RGB con SL (Mejóralo 2).
-* Controlar la velocidad con la palanca (Mejóralo 3).
+* Dibujar líneas horizontales moviendo el joystick.
+* Dibujar en las cuatro direcciones con el eje Y (Mejóralo 1).
+* Borrar el dibujo presionando el joystick (Mejóralo 2).
+* Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 3).
 
 </div>
 

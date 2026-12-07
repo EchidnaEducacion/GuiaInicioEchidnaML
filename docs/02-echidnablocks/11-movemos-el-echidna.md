@@ -91,6 +91,16 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Salto con efectos:** Haz que, cada vez que el personaje salte, suene el **zumbador** y se encienda el **LED RGB**.
 3. **Recoge la comida:** Añade un nuevo objeto (por ejemplo, una hormiga) en una posición al azar. Cuando el echidna lo toque, suma un punto a una **variable** y mueve la comida a otra posición al azar.
 
+### 2.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio en el que el **acelerómetro** detecte la inclinación o los movimientos de la placa.
+
+??? ideas "Ver ideas"
+
+    * **Nivel de burbuja:** el LED verde se enciende cuando la placa está horizontal y el rojo, cuando está inclinada.
+    * **Alarma antirrobo:** si alguien levanta o mueve la placa, suena el zumbador y parpadea el LED rojo.
+    * **Dado electrónico:** al agitar la placa, el echidna dice un número al azar del 1 al 6.
+
 ## 3. Evaluación
 
 ### 3.1 Comprueba lo que sabes

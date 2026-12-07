@@ -165,7 +165,25 @@ Tres retos, de menos a más difícil
 
 ---
 
-## Mejóralo 1: Alarma intermitente
+## Mejóralo 1: Timbre con luz
+
+Haz que, al pulsar **SL**, además de sonar el zumbador se encienda el **LED rojo**, para que también lo note quien no oye bien.
+
+Al soltarlo, se apagan los dos.
+
+---
+
+## Mejóralo 1: Pista
+
+<div class="pista">
+
+**Pista:** añade `encender LED rojo` en el `si`, junto a `encender zumbador`, y `apagar LED rojo` en el `si no`.
+
+</div>
+
+---
+
+## Mejóralo 2: Alarma intermitente
 
 Haz que, al mantener pulsado **SL**, el sonido no sea continuo, sino **pitidos intermitentes** tipo alarma:
 
@@ -174,37 +192,11 @@ Haz que, al mantener pulsado **SL**, el sonido no sea continuo, sino **pitidos i
 
 ---
 
-## Mejóralo 1: Pista
-
-<div class="pista">
-
-**Pista:** dentro del `si`, enciende el zumbador, espera `0.1` segundos, apágalo y vuelve a esperar `0.1` segundos.
-
-</div>
-
----
-
-## Mejóralo 2: Emisor de código Morse
-
-Programa los dos pulsadores para que emitan pitidos de **distinta duración**:
-
-- **SL:** pitido corto (punto, `0.2` segundos).
-- **SR:** pitido largo (raya, `0.6` segundos).
-
-Combina puntos y rayas para enviar **mensajes secretos** en código Morse a tus compañeros.
-
-<!--
-En Morse, la raya dura tres veces el punto. Por ejemplo, SOS es
-· · · — — — · · ·
--->
-
----
-
 ## Mejóralo 2: Pista
 
 <div class="pista">
 
-**Pista:** usa un `si` para cada pulsador. Dentro de cada uno, enciende el zumbador, espera el tiempo del pitido y apágalo.
+**Pista:** dentro del `si`, enciende el zumbador, espera `0.1` segundos, apágalo y vuelve a esperar `0.1` segundos.
 
 </div>
 
@@ -256,10 +248,13 @@ Crea un proyecto propio en el que **los pulsadores controlen el zumbador** (y, s
 
 Algunas ideas, por si te sirven:
 
-- **Timbre con luz:** al pulsar, suena y se enciende el LED rojo, para quien no oye bien.
+- **Mensajes en Morse:** SL, pitido corto (punto); SR, pitido largo (raya).
 - **Juego de reflejos:** tras una espera suena el zumbador; quien pulse antes enciende su LED.
 
 <!--
+Mensajes en Morse: el punto dura `0.2` segundos y la raya, `0.6` (tres
+veces el punto). Por ejemplo, SOS es · · · — — — · · ·
+
 Reto abierto: lo propones tú cuando haya tiempo. En la guía
 solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
 trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
@@ -326,8 +321,8 @@ Respuestas:
 <div class="logros">
 
 - Hacer sonar el zumbador solo mientras pulso SL.
-- Convertir el timbre en una alarma intermitente (Mejóralo 1).
-- Emitir pitidos cortos y largos para enviar Morse (Mejóralo 2).
+- Encender el LED rojo mientras suena el timbre (Mejóralo 1).
+- Convertir el timbre en una alarma intermitente (Mejóralo 2).
 - Hacer que un objeto vibre en pantalla mientras suena (Mejóralo 3).
 - Crear un proyecto propio que usa el zumbador con los pulsadores (Crea).
 
