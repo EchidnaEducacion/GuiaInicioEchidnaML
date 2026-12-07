@@ -20,7 +20,8 @@ Proyectos de inicio con EchidnaML
 <!--
 Notas del docente: último proyecto con EchidnaBlocks. Se presenta el
 acelerómetro y la placa pasa a ser un mando de videojuego. Es el primer
-proyecto con dos hilos de ejecución que funcionan a la vez.
+proyecto con dos hilos de ejecución que funcionan a la vez (en el
+Mejóralo 3).
 -->
 
 ---
@@ -54,7 +55,7 @@ móvil, la pantalla que gira…).
 - A leer los valores de los tres ejes: **X**, **Y** y **Z**.
 - A mover un personaje por el escenario usando sus **coordenadas** (`sumar a x` y `sumar a y`).
 - A animar un personaje cambiando de **disfraz**.
-- A ejecutar dos programas a la vez usando **dos hilos** de ejecución.
+- A ejecutar dos programas a la vez usando **dos hilos** de ejecución (en el Mejóralo 3).
 
 ---
 
@@ -120,36 +121,35 @@ Construimos el programa y vemos cómo funciona
 
 ## El programa
 
-En el **Echidna**, **dos hilos** que empiezan a la vez con la **bandera verde**:
+<div class="dos-columnas">
+<div>
 
+En el **Echidna**, un programa que empieza con la **bandera verde** y mueve el echidna a **izquierda y derecha** al inclinar la placa.
+
+</div>
 <div class="centro">
 
-![height:380px Bloques programación Movemos el echidna](../assets/images/Ejemplo_acelerometro.png)
+![height:380px Bloques programación Movemos el echidna con el eje X](../assets/images/Ejemplo_acelerometro_eje_x.png)
 
+</div>
 </div>
 
 <!--
-Hilo de movimiento: si la placa está inclinada, el echidna se desplaza y
-cambia de disfraz. Hilo de salto: si se levanta de golpe, sube y vuelve
-a bajar.
+El ejemplo solo controla el eje X: completar el eje Y es el Mejóralo 1
+y el salto, con el segundo hilo, el Mejóralo 3.
 
-El cambio de disfraz hace que parezca que camina. Al saltar sube 50
-pasos: 10 veces 5.
+El cambio de disfraz hace que parezca que camina.
 -->
 
 ---
 
-## Cómo funciona: movimiento
+## Cómo funciona
 
 ```
 SI el eje x es menor de -0,5 (inclinada a la izquierda):
     --> El echidna se desplaza hacia la izquierda.
 SI el eje x es mayor de 0,5 (inclinada a la derecha):
     --> El echidna se desplaza hacia la derecha.
-SI el eje y es menor de -0,5 (inclinada hacia atrás):
-    --> El echidna se desplaza hacia abajo.
-SI el eje y es mayor de 0,5 (inclinada hacia delante):
-    --> El echidna se desplaza hacia arriba.
 ```
 
 Con la placa **casi plana**, el echidna se queda quieto.
@@ -162,27 +162,8 @@ la explicación.
 Los valores 0,5 y -0,5 son los umbrales.
 
 Errores típicos:
-- Confundir el eje o el signo: el echidna va al revés.
-- Poner `sumar a x` donde va `sumar a y`.
--->
-
----
-
-## Cómo funciona: salto
-
-```
-SI el eje z es mayor de 1,5 (placa levantada de golpe):
-    --> El echidna salta: sube y vuelve a bajar.
-```
-
-Los dos hilos funcionan **al mismo tiempo**: el echidna puede saltar mientras se mueve.
-
-<!--
-Si todo estuviera en un solo `por siempre`, durante el salto el echidna
-no podría moverse hacia los lados.
-
-Aviso: al levantar la placa de golpe, sujetarla bien y con cuidado del
-cable USB.
+- Confundir el signo: el echidna va al revés.
+- Poner `sumar a y` donde va `sumar a x`.
 -->
 
 ---
@@ -195,13 +176,34 @@ Tres retos, de menos a más difícil
 
 ---
 
-## Mejóralo 1: Sin salirse de la pantalla
+## Mejóralo 1: Completa el eje Y
+
+Completa el programa para que el echidna también **suba y baje** al inclinar la placa hacia delante y hacia atrás.
+
+---
+
+## Mejóralo 1: Pista
+
+<div class="pista">
+
+**Pista:** copia los dos `si` del eje X, cambia el eje a `y` y usa `sumar a y` en lugar de `sumar a x`.
+
+</div>
+
+<!--
+Hacia delante, y mayor de 0,5: el echidna sube (`sumar a y 10`). Hacia
+atrás, y menor de -0,5: baja (`sumar a y -10`).
+-->
+
+---
+
+## Mejóralo 2: Sin salirse de la pantalla
 
 Haz que el echidna **vuelva al centro** del escenario al hacer clic en la bandera verde y que **no pueda salirse** por los bordes.
 
 ---
 
-## Mejóralo 1: Pista
+## Mejóralo 2: Pista
 
 <div class="pista">
 
@@ -211,41 +213,40 @@ Haz que el echidna **vuelva al centro** del escenario al hacer clic en la bander
 
 ---
 
-## Mejóralo 2: Salto con efectos
+## Mejóralo 3: Salta
 
-Haz que, cada vez que el echidna salte, suene el **zumbador** y se encienda el **LED RGB**.
+Haz que el echidna dé un **salto** al **levantar la placa de golpe**: con un movimiento brusco, el eje **z** pasa de `1.5`.
+
+Para que pueda saltar mientras camina, usa un **segundo programa** que también empiece con la bandera verde: **dos hilos** que funcionan al mismo tiempo.
 
 ---
 
-## Mejóralo 2: Pista
+## Mejóralo 3: Ayuda
+
+<div class="dos-columnas">
+<div>
 
 <div class="pista">
 
-**Pista:** en el hilo de salto, dentro del `si`, enciende el zumbador y el `LED R G B` antes de subir, y apágalos cuando vuelva a bajar.
+**Ayuda:** en el segundo hilo, si el eje `z` pasa de `1.5`, el echidna sube 50 pasos (10 veces 5) y vuelve a bajar.
 
 </div>
 
----
+</div>
+<div class="centro">
 
-## Mejóralo 3: Recoge la comida
+![height:380px Bloques programación Movemos el echidna con salto](../assets/images/Ejemplo_acelerometro.png)
 
-Añade un **nuevo objeto** (por ejemplo, una hormiga) en una **posición al azar**.
-
-Cuando el echidna lo toque, **suma un punto** a una **variable** y mueve la comida a otra posición al azar.
-
----
-
-## Mejóralo 3: Pista
-
-<div class="pista">
-
-**Pista:** en el nuevo objeto «comida», crea la variable `puntos` y ponla a `0` al empezar. Dentro de un `por siempre`, usa `si ¿tocando Echidna? entonces` con `sumar a puntos 1` e `ir a posición aleatoria`.
-
+</div>
 </div>
 
 <!--
-El programa va en el objeto de la comida, no en el echidna. Marcando la
-casilla de la variable, los puntos se ven en el escenario.
+Es el primer proyecto con dos hilos de ejecución. Si todo estuviera en
+un solo `por siempre`, durante el salto el echidna no podría moverse
+hacia los lados.
+
+Aviso: al levantar la placa de golpe, sujetarla bien y con cuidado del
+cable USB.
 -->
 
 ---
@@ -264,6 +265,7 @@ Crea un proyecto propio en el que el **acelerómetro** detecte la **inclinación
 
 Algunas ideas, por si te sirven:
 
+- **Sigue mejorando el videojuego:** comida que el echidna recoge y puntos, o efectos al saltar.
 - **Nivel de burbuja:** LED verde con la placa horizontal y rojo si se inclina.
 - **Alarma antirrobo:** si alguien mueve la placa, suena el zumbador y parpadea el LED rojo.
 - **Dado electrónico:** al agitar la placa, el echidna dice un número del 1 al 6.
@@ -274,6 +276,15 @@ solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
 trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
 punto de partida, no una obligación; vale cualquier proyecto en el que
 el acelerómetro detecte la inclinación o los movimientos de la placa.
+
+«Sigue mejorando el videojuego»:
+- Comida: en el nuevo objeto «comida», crear la variable `puntos` y
+  ponerla a `0` al empezar. Dentro de un `por siempre`, `si ¿tocando
+  Echidna? entonces` con `sumar a puntos 1` e `ir a posición aleatoria`.
+  El programa va en el objeto de la comida, no en el echidna; marcando
+  la casilla de la variable, los puntos se ven en el escenario.
+- Efectos al saltar: en el hilo de salto, dentro del `si`, encender el
+  zumbador y el `LED R G B` antes de subir y apagarlos al bajar.
 
 «Nivel de burbuja»: la placa está horizontal si los ejes x e y están
 cerca de 0 (por ejemplo, entre -0,1 y 0,1); se puede hacer con `si`
@@ -327,18 +338,19 @@ Comprueba lo que has conseguido
 
 ## Comprueba lo que sabes
 
-1. ¿Qué valor da el eje **z** con la placa en reposo?
+1. ¿Qué valor da el eje **x** con la placa plana?
 2. ¿Qué pasa si inclinas la placa **muy poco**?
-3. ¿Qué es un **hilo** y por qué usamos dos?
-4. ¿Cuántos pasos sube el echidna al saltar?
+3. ¿Qué pasa si quitamos el bloque `siguiente disfraz`?
+4. ¿Qué cambiarías para que el echidna camine **más deprisa**?
 
 <!--
 Respuestas:
-1. Alrededor de 1.
+1. Alrededor de 0.
 2. Nada: no se llega al umbral de 0,5 y el echidna se queda quieto.
-3. Un grupo de bloques que funciona a la vez que otros. Usamos dos para
-   que el echidna pueda moverse y saltar al mismo tiempo.
-4. 50 pasos: repite 10 veces sumar 5.
+3. El echidna se desplaza, pero sin mover las patas: parece que se
+   desliza.
+4. Sumar más en `sumar a x`, por ejemplo `20` y `-20` en lugar de `10`
+   y `-10`.
 -->
 
 ---
@@ -347,21 +359,20 @@ Respuestas:
 
 <div class="logros">
 
-- Mover el echidna inclinando la placa y hacerlo saltar.
-- Que no se salga de la pantalla (Mejóralo 1).
-- Que suene el zumbador y se encienda el LED RGB al saltar (Mejóralo 2).
-- Recoger comida y contar los puntos (Mejóralo 3).
+- Mover el echidna a izquierda y derecha inclinando la placa.
+- Moverlo también arriba y abajo con el eje Y (Mejóralo 1).
+- Que no se salga de la pantalla (Mejóralo 2).
+- Hacerlo saltar con un segundo hilo (Mejóralo 3).
 - Crear un proyecto propio que se controla con el movimiento de la placa (Crea).
 
 </div>
 
 <!--
 Rúbrica orientativa:
-- En proceso: necesita ayuda para construir los condicionales o
-  entender los dos hilos.
+- En proceso: necesita ayuda para construir los condicionales.
 - Conseguido: el juego funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con la variable de puntos y crea
-  un proyecto propio.
+- Avanzado: además, resuelve el reto 3 con los dos hilos y crea un
+  proyecto propio.
 -->
 
 ---
@@ -371,10 +382,10 @@ Rúbrica orientativa:
 <div class="logros">
 
 - Sé explicar qué pasa si inclino poco la placa y por qué.
-- Sé decir qué valor da el eje z con la placa en reposo.
-- Sé calcular cuántos pasos sube el echidna al saltar.
-- Sé animar el echidna cambiando de disfraz.
-- Sé explicar qué es un hilo y por qué usamos dos.
+- Sé decir qué valor da el eje x con la placa plana.
+- Sé hacer que el echidna camine más deprisa cambiando `sumar a x`.
+- Sé explicar qué pasa si quito `siguiente disfraz`.
+- Sé explicar qué es un hilo y por qué usamos dos para saltar (Mejóralo 3).
 
 </div>
 
@@ -389,10 +400,10 @@ alumnado marca los que cree haber conseguido.
 
 ## Comprueba lo que sabes: respuestas
 
-1. Alrededor de 1.
+1. Alrededor de 0.
 2. Nada: no se llega al umbral de 0,5 y el echidna se queda quieto.
-3. Un grupo de bloques que funciona a la vez que otros. Usamos dos para que el echidna pueda moverse y saltar al mismo tiempo.
-4. 50 pasos: repite 10 veces sumar 5.
+3. El echidna se desplaza, pero sin mover las patas: parece que se desliza.
+4. Sumar más en `sumar a x`, por ejemplo `20` y `-20` en lugar de `10` y `-10`.
 
 <!--
 Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de
