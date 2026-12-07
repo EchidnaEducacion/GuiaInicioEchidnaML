@@ -23,9 +23,27 @@ alumnado que empiezan con la placa.
   `### 1.2 Qué vamos a usar` (con `#### Componentes` y
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
-  cuando aplica) y `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil), y `## 3. Evaluación` (ver «Evaluación»). Más adelante
-  se añadirá `### 2.3 Crea`. Mantén este patrón al añadir un proyecto.
+  cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
+  a más difícil) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
+  `## 3. Evaluación` (ver «Evaluación»). Mantén este patrón al añadir un
+  proyecto.
+- **Mejóralo y Crea**: el criterio para repartir los retos es
+    - **Mejóralo**: hace mejor **lo mismo** que se ha construido (el mismo
+      timbre, el mismo Telesketch); no es otra idea. El reto 3 es para el
+      alumnado más avanzado y puede usar componentes o bloques que aún no
+      se han visto.
+    - **Crea**: amplía lo construido o es una idea nueva. Una frase con el
+      reto abierto («Ahora te toca a ti: crea un proyecto propio …», con
+      lo que debe usar, por ejemplo el **LED RGB**) y las ideas plegadas
+      en `??? ideas "Ver ideas"`, en lista con `*` y sangradas 4 espacios,
+      de más fácil a más difícil. Sin Pista ni Ayuda, salvo una pista
+      breve dentro de la idea si hace falta. Las ideas no usan lo que aún
+      no se ha visto, salvo excepciones decididas por el autor (y
+      anotadas en las notas del docente de las diapositivas). Una idea
+      «Sigue mejorando …» recoge mejoras que no caben en Mejóralo.
+    - **El ejemplo puede quedarse en una parte** para que el Mejóralo 1
+      la complete: en 2.10 y 2.11 el ejemplo solo controla el eje X y el
+      reto 1 es «Completa el eje Y».
 - **Qué vamos a usar (1.2)**: dos subapartados. `#### Componentes`: lista
   de componentes (o frase con lo que se usa en los proyectos con IA),
   imagen de la lupa y avisos de montaje (por ejemplo, el selector MkMk o
@@ -70,7 +88,8 @@ alumnado que empiezan con la placa.
   `### 2.3 Probar`, que incluye volver a entrenar si no clasifica bien),
   y `## 3. Programamos`, con `### 3.1 Replica el ejemplo` (con
   **Cómo funciona**, incluida la comprobación de confianza) y
-  `### 3.2 Mejóralo` (más adelante, `### 3.3 Crea`), y `## 4. Evaluación`.
+  `### 3.2 Mejóralo` y `### 3.3 Crea` (un modelo propio del mismo tipo de
+  datos: texto, imágenes o números), y `## 4. Evaluación`.
   En el 1.2, el bloque que se
   presenta es el de LearningML que introduce el proyecto. Cómo abrir
   LearningML y su entorno se explica una sola vez en `docs/03-ia/index.md`.
@@ -171,10 +190,10 @@ alumnado que empiezan con la placa.
     - **Pantallas naranjas** (`_class: seccion`) para cada fase, con el
       número en negrita y sin punto (`## **1** Qué vamos a hacer`): el tema
       lo pone grande en naranja dentro de una banda blanca. Fases: `1 Qué vamos a hacer`, `2 Programamos`
-      (subtítulo «Replica el ejemplo y mejóralo») y `3 Evaluación`.
+      (subtítulo «Replica, mejora y crea») y `3 Evaluación`.
     - **Pantallas blancas** (`_class: subseccion`) para los subapartados
-      de Programamos, como en la guía: `## **2.1** Replica el ejemplo` y
-      `## **2.2** Mejóralo`. El tema pone el número y el título en blanco
+      de Programamos, como en la guía: `## **2.1** Replica el ejemplo`,
+      `## **2.2** Mejóralo` y `## **2.3** Crea`. El tema pone el número y el título en blanco
       en una banda naranja sobre fondo blanco.
     - **1**: El reto, Qué vamos a aprender, Componentes y Programación (el
       único bloque del 1.2, con `.img-bloque`). **2.1**: El programa y Cómo
@@ -187,19 +206,29 @@ alumnado que empiezan con la placa.
       Cuando llega la imagen, sustituye al marcador centrada y sin el
       recuadro de puntos, que es solo para lo pendiente.
       Las Pistas pueden ampliar las de la guía sin llevarlas a ella.
+      **2.3**: «Crea: el reto» (el reto y las ideas, una línea cada una;
+      en las notas, cómo hacer cada idea y las excepciones), «Crea: tu
+      plan» (recuadro `.pista` con «**Mi proyecto** hará … y usará …») y
+      «Crea: muéstralo» (cómo funciona y qué decisiones ha tomado).
       **3**: Comprueba lo que sabes (respuestas en las notas), He
       conseguido…, Qué he aprendido (con la misma redacción demostrable que
       la guía) y Comprueba lo que sabes: respuestas, para corregir en
       clase; He conseguido y Qué he aprendido con casillas (`.logros`).
+      En las diapositivas, He conseguido termina con la línea del Crea
+      («Crear un proyecto propio … (Crea)», que la guía no lleva) y la
+      rúbrica Avanzado, con «y crea un proyecto propio».
     - **Proyectos con IA** (`slides/03-ia/`, plantilla
       `slides/03-ia/01-asistente-virtual.md`): cuatro fases, con una nueva
       tras la 1 que sigue el apartado 2 de la guía: `1 Qué vamos a hacer`,
       `2 Entrenamos el modelo` (una diapositiva por fase de LearningML:
       Entrenar: clases y ejemplos, Aprender y Probar, que incluye volver a
       entrenar), `3 Programamos` (con las pantallas blancas `3.1 Replica el
-      ejemplo` y `3.2 Mejóralo`) y `4 Evaluación`. En
+      ejemplo`, `3.2 Mejóralo` y `3.3 Crea`) y `4 Evaluación`. En
       Programación va el bloque de LearningML del 1.2 y en Cómo funciona,
-      la comprobación de confianza.
+      la comprobación de confianza. En el Crea, «tu plan» pide también
+      las clases («**Mi proyecto** hará … y mi modelo tendrá las clases
+      …») y «muéstralo», las clases, los ejemplos y qué hace el programa
+      con la confianza baja.
     - **Introducciones** (`00-introduccion.md`, la primera de cada
       sección): `2. Introducción a EchidnaBlocks` (con EchidnaML y
       EchidnaBlack2, de `docs/01-introduccion.md` y

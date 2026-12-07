@@ -41,5 +41,6 @@ Todos los proyectos siguen la misma estructura:
 1. **Qué vamos a hacer**: descripción del proyecto, qué vamos a aprender y qué vamos a usar.
 2. **Programamos**:
     1. **Replica el ejemplo**: el programa de bloques y cómo funciona.
-    2. **Mejóralo**: propuestas para ampliar el proyecto por tu cuenta.
+    2. **Mejóralo**: tres retos para mejorar el proyecto por tu cuenta, de menos a más difícil.
+    3. **Crea**: tu propio proyecto con lo que has aprendido, con algunas ideas por si te sirven.
 3. **Evaluación**: preguntas para comprobar lo que sabes, lo que has conseguido y lo que has aprendido.

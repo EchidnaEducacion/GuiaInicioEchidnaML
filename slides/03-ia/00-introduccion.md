@@ -182,7 +182,8 @@ Qué vamos a hacer y cómo
 2. **Entrenamos el modelo:** creamos las clases y los ejemplos, el modelo aprende y lo probamos.
 3. **Programamos:** el programa de bloques que usa el modelo y cómo funciona.
 4. **Mejóralo:** tres retos, de menos a más difícil, con una pista o una ayuda.
-5. **Evaluación:** preguntas para comprobar lo que sabes y lo que has conseguido.
+5. **Crea:** tu propio proyecto con un modelo entrenado por ti.
+6. **Evaluación:** preguntas para comprobar lo que sabes y lo que has conseguido.
 
 ---
 

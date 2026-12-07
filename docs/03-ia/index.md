@@ -48,5 +48,6 @@ Todos los proyectos con IA siguen la misma estructura:
 2. **Entrenamos el modelo**: creamos las clases y los ejemplos, el modelo aprende y lo probamos.
 3. **Programamos**:
     1. **Replica el ejemplo**: el programa de bloques que usa el modelo y cómo funciona.
-    2. **Mejóralo**: propuestas para ampliar el proyecto por tu cuenta.
+    2. **Mejóralo**: tres retos para mejorar el proyecto por tu cuenta, de menos a más difícil.
+    3. **Crea**: tu propio proyecto con lo que has aprendido, con algunas ideas por si te sirven.
 4. **Evaluación**: preguntas para comprobar lo que sabes, lo que has conseguido y lo que has aprendido.
