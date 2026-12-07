@@ -103,6 +103,16 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Entrénalo mejor:** Busca frases que el asistente no entienda o clasifique mal, añádelas como ejemplos a su clase y vuelve a entrenar el modelo. ¿Sube la confianza?
 3. **Elige el color:** Añade las clases **Rojo**, **Verde** y **Azul** para que, además de encender y apagar, el asistente cambie el color del LED RGB según lo que le pidas.
 
+### 3.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio con un **modelo de texto** entrenado por ti (tus clases y tus ejemplos) que haga actuar a la placa o al echidna.
+
+??? ideas "Ver ideas"
+
+    * **Portero educado:** el modelo distingue saludos y despedidas, y el echidna te contesta «¡Hola!» o «¡Hasta luego!».
+    * **Ventilador:** dos clases, **Tengo calor** y **No tengo calor** (por ejemplo, «¡Qué calor hace!» o «Me estoy asando», y «Qué fresquito» o «Tengo frío»). Según lo que escribas, un **servomotor continuo** conectado al pin **D4** gira como un ventilador o se para.
+    * **Detector de ánimo:** clases **Contento** y **Triste**; el echidna te responde y el LED RGB se pone amarillo o azul.
+
 ## 4. Evaluación
 
 ### 4.1 Comprueba lo que sabes

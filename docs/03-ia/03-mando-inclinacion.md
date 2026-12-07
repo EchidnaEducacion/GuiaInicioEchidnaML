@@ -103,6 +103,15 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Placa quieta:** Añade la clase **Quieta** con ejemplos de la placa en horizontal, para que el echidna no se mueva cuando no la inclinas.
 3. **Cuatro direcciones:** Añade las clases **Adelante** y **Atrás** (inclinando la placa en el eje Y) para que el echidna también se mueva hacia arriba y hacia abajo.
 
+### 3.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio con un **modelo de números** entrenado por ti con los datos de los **sensores** de la placa.
+
+??? ideas "Ver ideas"
+
+    * **¿Cómo está la placa?:** un modelo con **tres columnas** (los ejes x, y y z del acelerómetro) distingue si la placa está **boca arriba**, **boca abajo** o **de canto**, y el echidna lo dice. ¿Y si lo conviertes en un **dado**, en el que cada posición es una cara?
+    * **Termómetro inteligente:** las clases **Frío**, **Agradable** y **Calor**, aprendidas a partir de la temperatura, encienden el LED RGB de un color. Compáralo con los `si` del 2.8 Termómetro de colores: ¿quién decide dónde está el límite?
+
 ## 4. Evaluación
 
 ### 4.1 Comprueba lo que sabes

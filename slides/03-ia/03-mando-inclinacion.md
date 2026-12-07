@@ -161,7 +161,7 @@ Si se equivoca, volvemos a **Entrenar**: más ejemplos o revisamos los que hay.
 
 ## **3** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -287,6 +287,74 @@ Añade las clases **Adelante** y **Atrás** (inclinando la placa en el eje Y) pa
 
 ---
 
+<!-- _class: subseccion -->
+
+## **3.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio con un **modelo de números** entrenado por ti con los datos de los **sensores** de la placa.
+
+Algunas ideas, por si te sirven:
+
+- **¿Cómo está la placa?:** boca arriba, boca abajo o de canto, con los tres ejes.
+- **Termómetro inteligente:** Frío, Agradable o Calor encienden el LED RGB.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación.
+
+Recuerda las fases: entrenar (clases y ejemplos), aprender y probar con
+valores que no estén en los ejemplos, y comprobar la confianza en el
+programa. Los ejemplos se anotan mirando los valores del sensor en el
+escenario, como en este proyecto.
+
+«¿Cómo está la placa?»: tres columnas (x, y, z). Boca arriba, z cerca
+de 1; boca abajo, cerca de -1; de canto, x o y cerca de 1 o -1. Para el
+dado hacen falta más clases (una por posición).
+
+«Termómetro inteligente»: una sola columna. Los ejemplos se pueden
+escribir a mano (por ejemplo, 15 Frío, 22 Agradable, 30 Calor): en el
+aula la temperatura casi no cambia. Sirve para comparar el modelo, que
+aprende el límite de los ejemplos, con los `si` de 2.8, donde lo pone
+quien programa.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué clases tendrá tu modelo:
+
+<div class="pista">
+
+**Mi proyecto** hará … y mi modelo tendrá las clases …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen: que sea concreto, que las clases
+se distingan bien entre sí y que se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **qué clases** tiene tu modelo y **qué ejemplos** les has dado,
+- **cómo funciona** tu programa y qué hace si la confianza es baja.
+
+
+---
+
 <!-- _class: seccion -->
 
 ## **4** Evaluación
@@ -323,6 +391,7 @@ Respuestas:
 - Cambiar la velocidad del echidna (Mejóralo 1).
 - Que el echidna no se mueva con la placa quieta (Mejóralo 2).
 - Mover el echidna en cuatro direcciones (Mejóralo 3).
+- Crear y entrenar un modelo de números propio con los sensores de la placa (Crea).
 
 </div>
 
@@ -331,7 +400,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para recoger los datos o entrenar el modelo,
   o el echidna no se mueve.
 - Conseguido: el mando funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con las cuatro direcciones.
+- Avanzado: además, resuelve el reto 3 con las cuatro direcciones y crea
+  un proyecto propio.
 -->
 
 ---

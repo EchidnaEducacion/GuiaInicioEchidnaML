@@ -175,7 +175,7 @@ Si se equivoca, volvemos a **Entrenar**: más imágenes o revisamos las que hay.
 
 ## **3** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -286,6 +286,76 @@ Añade la clase **verde** (vidrio) con imágenes de botellas y tarros, un tercer
 
 ---
 
+<!-- _class: subseccion -->
+
+## **3.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio con un **modelo de imágenes** entrenado por ti, con la **cámara**, que haga actuar a la placa o al echidna.
+
+Algunas ideas, por si te sirven:
+
+- **Cartulinas de colores:** una cartulina roja o verde enciende el LED de ese color.
+- **¿Qué gesto es?:** piedra, papel o tijera; ¿y si juegas contra el echidna?
+- **Puerta de garaje:** reconoce tu cara y abre la puerta con el servo.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación.
+
+Recuerda las fases: entrenar (clases y ejemplos), aprender y probar con
+imágenes que no estén en los ejemplos, y comprobar la confianza en el
+programa. Con la cámara, conviene variar la luz, la distancia y el fondo
+de los ejemplos.
+
+«¿Qué gesto es?»: para jugar contra el echidna hace falta
+`número aleatorio entre 1 y 3` (Operadores) y comparar las dos jugadas;
+es la parte más difícil de las ideas. Conviene una cuarta clase «Nada»
+(mano fuera) para que no juegue sin querer.
+
+«Puerta de garaje»: las caras son datos personales: trabajad en el
+aula, no compartáis ni publiquéis las imágenes ni el modelo y borradlos
+al terminar. Con pocos ejemplos el modelo confunde caras parecidas: buen
+momento para hablar de los límites del reconocimiento facial (por qué no
+se usa así en una puerta de verdad) y de los sesgos de los datos.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué clases tendrá tu modelo:
+
+<div class="pista">
+
+**Mi proyecto** hará … y mi modelo tendrá las clases …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen: que sea concreto, que las clases
+se distingan bien entre sí y que se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **qué clases** tiene tu modelo y **qué ejemplos** les has dado,
+- **cómo funciona** tu programa y qué hace si la confianza es baja.
+
+
+---
+
 <!-- _class: seccion -->
 
 ## **4** Evaluación
@@ -323,6 +393,7 @@ Respuestas:
 - Que el echidna diga a qué contenedor va (Mejóralo 1).
 - Abrir solo si el modelo está seguro (Mejóralo 2).
 - Añadir el contenedor verde (Mejóralo 3).
+- Crear y entrenar un modelo de imágenes propio que controla la placa (Crea).
 
 </div>
 
@@ -331,7 +402,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para entrenar el modelo o los servos no
   responden.
 - Conseguido: el clasificador funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con la clase verde y el tercer servo.
+- Avanzado: además, resuelve el reto 3 con la clase verde y el tercer servo,
+  y crea un proyecto propio.
 -->
 
 ---

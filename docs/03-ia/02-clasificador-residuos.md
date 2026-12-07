@@ -108,6 +108,16 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 2. **Solo si está seguro:** Usa el bloque `confianza para la imagen` para que solo abra un contenedor si la confianza es mayor de 70; si no, el echidna dirá "No estoy seguro, prueba otra vez".
 3. **Contenedor verde:** Añade la clase **verde** (vidrio) con imágenes de botellas y tarros, un tercer servomotor en el pin **D4** y el LED RGB en verde.
 
+### 3.3 Crea
+
+Ahora te toca a ti: crea un proyecto propio con un **modelo de imágenes** entrenado por ti, con la **cámara**, que haga actuar a la placa o al echidna.
+
+??? ideas "Ver ideas"
+
+    * **Cartulinas de colores:** enseñas una cartulina roja o verde a la cámara y se enciende el LED de ese color.
+    * **¿Qué gesto es?:** el modelo reconoce **piedra**, **papel** o **tijera** con tu mano y el echidna dice qué gesto ve. ¿Te atreves a que el echidna juegue contigo? Haz que elija una jugada al azar y diga quién gana.
+    * **Puerta de garaje:** el modelo reconoce tu cara y abre la puerta del garaje con el servo. Añade una clase **Otra cosa** (otras caras, el fondo vacío) para que no se abra con cualquier imagen.
+
 ## 4. Evaluación
 
 ### 4.1 Comprueba lo que sabes

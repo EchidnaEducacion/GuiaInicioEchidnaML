@@ -164,7 +164,7 @@ memorizado los ejemplos.
 
 ## **3** Programamos
 
-Replica el ejemplo y mejóralo
+Replica, mejora y crea
 
 ---
 
@@ -287,6 +287,75 @@ Añade las clases **Rojo**, **Verde** y **Azul** para que, además de encender y
 
 ---
 
+<!-- _class: subseccion -->
+
+## **3.3** Crea
+
+Tu propio proyecto con lo que has aprendido
+
+---
+
+## Crea: el reto
+
+Crea un proyecto propio con un **modelo de texto** entrenado por ti (tus clases y tus ejemplos) que haga actuar a la placa o al echidna.
+
+Algunas ideas, por si te sirven:
+
+- **Portero educado:** distingue saludos y despedidas, y el echidna contesta.
+- **Ventilador:** «Tengo calor» o «No tengo calor» encienden o apagan un servo que gira.
+- **Detector de ánimo:** Contento o Triste; el echidna responde y el LED RGB cambia de color.
+
+<!--
+Reto abierto: lo propones tú cuando haya tiempo. En la guía
+solo aparecen el reto y las ideas (plegadas); el plan y el muéstralo se
+trabajan con estas diapositivas. Sin Pista ni Ayuda. Las ideas son un
+punto de partida, no una obligación; vale cualquier proyecto con un
+modelo de texto propio que haga actuar a la placa o al echidna.
+
+Recuerda las fases: entrenar (clases y ejemplos), aprender y probar con
+frases que no estén en los ejemplos, y comprobar la confianza en el
+programa.
+
+«Ventilador»: un servomotor continuo conectado a un pin externo (por
+ejemplo, D4), con el bloque del servo continuo del manual: girar para
+encender y parar para apagar. Conexión como en 3.2 (Vcc, GND y señal:
+rojo, negro y amarillo); con un solo servo no hace falta alimentación
+externa. Los servos aparecen en 3.2 (allí, de posición). Si no hay
+servo, vale un objeto en el escenario que gire.
+
+«Detector de ánimo»: conviene que las frases sean variadas («Hoy estoy
+genial», «Qué día más malo»…) y probar con frases ambiguas para hablar
+de la confianza.
+-->
+
+---
+
+## Crea: tu plan
+
+Antes de programar, escribe en una frase qué hará tu proyecto y qué clases tendrá tu modelo:
+
+<div class="pista">
+
+**Mi proyecto** hará … y mi modelo tendrá las clases …
+
+</div>
+
+<!--
+Revisa el plan antes de que empiecen: que sea concreto, que las clases
+se distingan bien entre sí y que se pueda hacer con lo aprendido.
+-->
+
+---
+
+## Crea: muéstralo
+
+Cuando funcione, enséñaselo a un compañero o a la clase y explica:
+
+- **qué clases** tiene tu modelo y **qué ejemplos** les has dado,
+- **cómo funciona** tu programa y qué hace si la confianza es baja.
+
+---
+
 <!-- _class: seccion -->
 
 ## **4** Evaluación
@@ -323,6 +392,7 @@ Respuestas:
 - Hacer el asistente más exigente con la confianza (Mejóralo 1).
 - Mejorar el modelo con nuevos ejemplos (Mejóralo 2).
 - Cambiar el color del LED RGB con clases nuevas (Mejóralo 3).
+- Crear y entrenar un modelo de texto propio que controla la placa (Crea).
 
 </div>
 
@@ -331,7 +401,8 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para entrenar el modelo o el programa no
   responde a las órdenes.
 - Conseguido: el asistente funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con las clases de colores.
+- Avanzado: además, resuelve el reto 3 con las clases de colores y crea
+  un proyecto propio.
 -->
 
 ---
