@@ -234,17 +234,11 @@ Al soltarlo, vuelve a bajar.
 
 ---
 
-## Mejóralo 3: Ayuda
+## Mejóralo 3: Pista
 
 <div class="pista">
 
-**Ayuda:** añade un `si ¿botón SL pulsado? entonces ... si no` con `subir lápiz` en el `si` y `bajar lápiz` en el `si no`, como en el timbre (2.4).
-
-</div>
-
-<div class="pendiente">
-
-IMAGEN AYUDA TELESKETCH MEJORA 3
+**Pista:** añade un `si ¿botón SL pulsado? entonces ... si no` con `subir lápiz` en el `si` y `bajar lápiz` en el `si no`, como en el timbre (2.4).
 
 </div>
 

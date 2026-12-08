@@ -201,12 +201,12 @@ alumnado que empiezan con la placa.
       único bloque del 1.2, con `.img-bloque`). **2.1**: El programa y Cómo
       funciona. **2.2**: dos diapositivas por reto, la propuesta (solo el
       enunciado) y otra con la ayuda. En los retos 1 y 2 es «Mejóralo N:
-      Pista», solo con el recuadro `.pista` («**Pista:** …»). En el 3 es
-      «Mejóralo 3: Ayuda», con el recuadro `.pista` encabezado
-      «**Ayuda:** …» y debajo un único marcador `.pendiente`
-      (`IMAGEN AYUDA <PROYECTO> MEJORA 3`), que se concreta en cada proyecto.
-      Cuando llega la imagen, sustituye al marcador centrada y sin el
-      recuadro de puntos, que es solo para lo pendiente.
+      Pista», solo con el recuadro `.pista` («**Pista:** …»). En el 3 la
+      Ayuda no es obligatoria: puede ser «Mejóralo 3: Pista», como los
+      otros, o «Mejóralo 3: Ayuda», con el recuadro `.pista` encabezado
+      «**Ayuda:** …» y debajo la captura de la solución, centrada. Si la
+      captura aún no existe, no se pone marcador: se deja como Pista hasta
+      tenerla.
       Las Pistas pueden ampliar las de la guía sin llevarlas a ella.
       **2.3**: «Crea: el reto» (el reto y las ideas, una línea cada una;
       en las notas, cómo hacer cada idea y las excepciones), «Crea: tu

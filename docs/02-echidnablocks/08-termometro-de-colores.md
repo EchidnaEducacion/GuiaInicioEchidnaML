@@ -68,10 +68,6 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
         El rojo sube con la temperatura y el azul baja. Por ejemplo, pon en el rojo `(temperatura − 10) × 10` y en el azul, `255 −` ese valor: a 10 °C se ve azul, a 22 °C morado y a 35 °C rojo. Guarda el valor del rojo en una variable para no repetir la operación.
 
-    ??? ayuda "Ver ayuda"
-
-        IMAGEN AYUDA TERMÓMETRO MEJORA 3
-
 ### 2.3 Crea
 
 Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.

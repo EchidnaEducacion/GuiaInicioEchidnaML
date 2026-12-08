@@ -245,17 +245,11 @@ Cada grado tendrá un color distinto.
 
 ---
 
-## Mejóralo 3: Ayuda
+## Mejóralo 3: Pista
 
 <div class="pista">
 
-**Ayuda:** el rojo sube con la temperatura y el azul baja. Guarda en una variable `rojo` el valor `(temperatura − 10) × 10` y pon en el LED RGB `rojo`, `0` y `255 − rojo`: a 10 °C se ve azul, a 22 °C morado y a 35 °C rojo.
-
-</div>
-
-<div class="pendiente">
-
-IMAGEN AYUDA TERMÓMETRO MEJORA 3
+**Pista:** el rojo sube con la temperatura y el azul baja. Guarda en una variable `rojo` el valor `(temperatura − 10) × 10` y pon en el LED RGB `rojo`, `0` y `255 − rojo`: a 10 °C se ve azul, a 22 °C morado y a 35 °C rojo.
 
 </div>
 
