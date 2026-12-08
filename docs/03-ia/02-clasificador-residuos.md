@@ -118,7 +118,7 @@ Ahora te toca a ti: crea un proyecto propio con un **modelo de imágenes** entre
     * **¿Qué gesto es?:** el modelo reconoce **piedra**, **papel** o **tijera** con tu mano y el echidna dice qué gesto ve. ¿Te atreves a que el echidna juegue contigo? Haz que elija una jugada al azar y diga quién gana.
     * **Puerta de garaje:** el modelo reconoce tu cara y abre la puerta del garaje con el servo. Añade una clase **Otra cosa** (otras caras, el fondo vacío) para que no se abra con cualquier imagen.
 
-## 4. Evaluación
+## 4. Reflexionamos
 
 ### 4.1 Comprueba lo que sabes
 

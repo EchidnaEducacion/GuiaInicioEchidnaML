@@ -85,7 +85,7 @@ Ahora te toca a ti: crea un proyecto propio que use el **micrófono** y uno o va
     * **Interruptor de palmada:** una palmada enciende el LED y otra lo apaga. Usa una variable que recuerde si está encendido o apagado.
     * **Juego del silencio:** el echidna cuenta los segundos que la clase aguanta en silencio. Si alguien hace ruido, suena el zumbador, el echidna dice cuántos segundos habéis aguantado y la cuenta vuelve a 0.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

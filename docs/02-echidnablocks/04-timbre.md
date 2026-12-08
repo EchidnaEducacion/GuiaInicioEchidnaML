@@ -70,7 +70,7 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores controlen e
     * **Mensajes en Morse:** SL emite un pitido corto (punto, `0.2` segundos) y SR, uno largo (raya, `0.6` segundos). Combina puntos y rayas para enviar mensajes secretos a tus compañeros.
     * **Juego de reflejos:** tras una espera, suena el zumbador; quien pulse antes enciende su LED (verde para SL, rojo para SR).
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

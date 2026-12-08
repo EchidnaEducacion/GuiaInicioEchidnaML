@@ -70,7 +70,7 @@ Ahora te toca a ti: crea una secuencia de luces propia con los LED verde, naranj
     * **Luces que van y vienen:** los LED se encienden de uno en uno (verde, naranja, rojo) y vuelven hacia atrás.
     * **Luces de feria:** inventa un patrón de luces con los tres LED que se repita.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

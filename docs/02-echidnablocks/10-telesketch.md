@@ -88,7 +88,7 @@ Ahora te toca a ti: crea un proyecto propio en el que el **joystick** controle a
     * **Sigue mejorando el Telesketch:** haz que el lápiz cambie de color y que el **LED RGB** se encienda del mismo color, para saber con cuál estás pintando (tú eliges con qué se cambia el color, por ejemplo con una tecla). O borra el dibujo al **agitar la placa**, como en un Telesketch de verdad, con el **acelerómetro**, que verás en el proyecto siguiente: con un movimiento brusco, su eje `z` pasa de `1.5`.
     * **Laberinto:** dibuja un laberinto en el fondo del escenario y mueve un objeto por él con el joystick. Si toca la pared, vuelve al inicio.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

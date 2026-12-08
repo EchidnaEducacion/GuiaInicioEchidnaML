@@ -112,7 +112,7 @@ Ahora te toca a ti: crea un proyecto propio con un **modelo de números** entren
     * **¿Cómo está la placa?:** un modelo con **tres columnas** (los ejes x, y y z del acelerómetro) distingue si la placa está **boca arriba**, **boca abajo** o **de canto**, y el echidna lo dice. ¿Y si lo conviertes en un **dado**, en el que cada posición es una cara?
     * **Termómetro inteligente:** las clases **Frío**, **Agradable** y **Calor**, aprendidas a partir de la temperatura, encienden el LED RGB de un color. Compáralo con los `si` del 2.8 Termómetro de colores: ¿quién decide dónde está el límite?
 
-## 4. Evaluación
+## 4. Reflexionamos
 
 ### 4.1 Comprueba lo que sabes
 

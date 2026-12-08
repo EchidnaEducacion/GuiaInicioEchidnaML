@@ -85,7 +85,7 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 
         ![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png "Bloques programación recorrer todos los colores")
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

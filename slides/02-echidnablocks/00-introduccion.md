@@ -277,13 +277,13 @@ Cada proyecto presenta un **componente nuevo** y va creciendo en complejidad. De
 2. **Programamos:** el programa de bloques y cómo funciona.
 3. **Mejóralo:** tres retos, de menos a más difícil, con una pista o una ayuda.
 4. **Crea:** tu propio proyecto con lo que has aprendido.
-5. **Evaluación:** preguntas para comprobar lo que sabes y lo que has conseguido.
+5. **Reflexionamos:** preguntas para comprobar lo que sabes y lo que has conseguido.
 
 ---
 
 <!-- _class: seccion -->
 
-## **5** Evaluación
+## **5** Reflexionamos
 
 Comprueba lo que has aprendido
 

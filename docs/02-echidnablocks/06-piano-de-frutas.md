@@ -88,7 +88,7 @@ Ahora te toca a ti: crea un proyecto propio en el que la entrada MkMk sea un **i
     * **¿Conduce o no?:** conecta a A0 distintos objetos (una moneda, una goma, un lápiz, un papel, una fruta…) y tócalos. Si el circuito se cierra, el echidna dice «¡Conduce!» y se enciende el LED verde; si no, se enciende el rojo.
     * **Juego de pulso:** conecta un alambre doblado a A0 y una anilla de alambre al conector común MkMk I/O. Pasa la anilla por el alambre sin tocarlo: si lo tocas, suena un error y se enciende el LED rojo.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

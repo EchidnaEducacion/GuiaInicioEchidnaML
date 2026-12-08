@@ -73,7 +73,7 @@ Ahora te toca a ti: crea un proyecto propio en el que un personaje **informe** c
     * **Entrevista:** otro personaje pregunta «¿Qué tiempo hace hoy?» y el echidna le contesta con la temperatura. Los dos personajes se turnan con mensajes, como en el Mejóralo 3 de Hola Mundo.
     * **Récord del día:** el echidna recuerda la temperatura más alta que ha medido y, al pulsar la tecla **r**, dice «La máxima de hoy ha sido … °C». Necesitas una variable y un `si`.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

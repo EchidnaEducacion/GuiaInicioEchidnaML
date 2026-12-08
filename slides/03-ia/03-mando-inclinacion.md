@@ -357,7 +357,7 @@ Cuando funcione, enséñaselo a un compañero o a la clase y explica:
 
 <!-- _class: seccion -->
 
-## **4** Evaluación
+## **4** Reflexionamos
 
 Comprueba lo que has conseguido
 

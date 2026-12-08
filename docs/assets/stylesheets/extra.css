@@ -231,7 +231,7 @@
   color: var(--md-echidna-orange);
 }
 
-/* Listas de logros de la Evaluación (<div class="logros">): casillas para
+/* Listas de logros de «Reflexionamos» (<div class="logros">): casillas para
    marcar, como en las diapositivas. */
 .md-typeset .logros ul {
   list-style: none;

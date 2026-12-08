@@ -95,7 +95,7 @@ Ahora te toca a ti: crea un proyecto propio en el que el **acelerómetro** detec
     * **Alarma antirrobo:** si alguien levanta o mueve la placa, suena el zumbador y parpadea el LED rojo.
     * **Dado electrónico:** al agitar la placa, el echidna dice un número al azar del 1 al 6.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

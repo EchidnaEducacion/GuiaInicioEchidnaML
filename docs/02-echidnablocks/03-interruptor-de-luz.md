@@ -89,7 +89,7 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL dec
     * **Botón de aviso:** mientras pulses SR, el LED naranja parpadea; al soltarlo, se apaga.
     * **Alarma:** SR activa la alarma (el LED rojo parpadea) y SL la desactiva.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

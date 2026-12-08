@@ -113,7 +113,7 @@ Ahora te toca a ti: crea un proyecto propio con un **modelo de texto** entrenado
     * **Ventilador:** dos clases, **Tengo calor** y **No tengo calor** (por ejemplo, «¡Qué calor hace!» o «Me estoy asando», y «Qué fresquito» o «Tengo frío»). Según lo que escribas, un **servomotor continuo** conectado al pin **D4** gira como un ventilador o se para.
     * **Detector de ánimo:** clases **Contento** y **Triste**; el echidna te responde y el LED RGB se pone amarillo o azul.
 
-## 4. Evaluación
+## 4. Reflexionamos
 
 ### 4.1 Comprueba lo que sabes
 

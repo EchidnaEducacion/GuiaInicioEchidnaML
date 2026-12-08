@@ -244,7 +244,7 @@ details.explicacion > :last-child { margin-bottom: 0; }
 }
 .admonition.comprueba > p:last-child { margin-bottom: 0; }
 
-/* Listas de logros de la Evaluación (<div class="logros">): casillas
+/* Listas de logros de «Reflexionamos» (<div class="logros">): casillas
    dibujadas para marcar a mano en la copia impresa. La lista no se parte
    entre páginas: si no cabe, pasa entera con su título a la siguiente. */
 .logros ul { list-style: none; padding-left: 0; break-inside: avoid-page; }

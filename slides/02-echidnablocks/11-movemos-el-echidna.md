@@ -330,7 +330,7 @@ Cuando funcione, enséñaselo a un compañero o a la clase y explica:
 
 <!-- _class: seccion -->
 
-## **3** Evaluación
+## **3** Reflexionamos
 
 Comprueba lo que has conseguido
 

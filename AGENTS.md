@@ -25,7 +25,7 @@ alumnado que empiezan con la placa.
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
   a más difícil) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
-  `## 3. Evaluación` (ver «Evaluación»). Mantén este patrón al añadir un
+  `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
 - **Mejóralo y Crea**: el criterio para repartir los retos es
     - **Mejóralo**: hace mejor **lo mismo** que se ha construido (el mismo
@@ -89,12 +89,14 @@ alumnado que empiezan con la placa.
   y `## 3. Programamos`, con `### 3.1 Replica el ejemplo` (con
   **Cómo funciona**, incluida la comprobación de confianza) y
   `### 3.2 Mejóralo` y `### 3.3 Crea` (un modelo propio del mismo tipo de
-  datos: texto, imágenes o números), y `## 4. Evaluación`.
+  datos: texto, imágenes o números), y `## 4. Reflexionamos`.
   En el 1.2, el bloque que se
   presenta es el de LearningML que introduce el proyecto. Cómo abrir
   LearningML y su entorno se explica una sola vez en `docs/03-ia/index.md`.
-- **Evaluación** (`## 3.` o `## 4.` en IA; aquí, `N`): sale de la fase
-  Evaluación de las diapositivas. `### N.1 Comprueba lo que sabes`: las
+- **Reflexionamos** (`## 3.` o `## 4.` en IA; aquí, `N`; hasta el
+  08/12/2026 se llamaba «Evaluación»): sale de la fase Reflexionamos de
+  las diapositivas (pantalla naranja con el subtítulo «Comprueba lo que
+  has conseguido»). `### N.1 Comprueba lo que sabes`: las
   cuatro preguntas y un recuadro `!!! comprueba "Compruébalo"` que dice
   cómo comprobar las respuestas sin mirarlas (haciendo el cambio en
   EchidnaML o buscándolas en el proyecto). `### N.2 He conseguido` y
@@ -190,7 +192,7 @@ alumnado que empiezan con la placa.
     - **Pantallas naranjas** (`_class: seccion`) para cada fase, con el
       número en negrita y sin punto (`## **1** Qué vamos a hacer`): el tema
       lo pone grande en naranja dentro de una banda blanca. Fases: `1 Qué vamos a hacer`, `2 Programamos`
-      (subtítulo «Replica, mejora y crea») y `3 Evaluación`.
+      (subtítulo «Replica, mejora y crea») y `3 Reflexionamos`.
     - **Pantallas blancas** (`_class: subseccion`) para los subapartados
       de Programamos, como en la guía: `## **2.1** Replica el ejemplo`,
       `## **2.2** Mejóralo` y `## **2.3** Crea`. El tema pone el número y el título en blanco
@@ -223,7 +225,7 @@ alumnado que empiezan con la placa.
       `2 Entrenamos el modelo` (una diapositiva por fase de LearningML:
       Entrenar: clases y ejemplos, Aprender y Probar, que incluye volver a
       entrenar), `3 Programamos` (con las pantallas blancas `3.1 Replica el
-      ejemplo`, `3.2 Mejóralo` y `3.3 Crea`) y `4 Evaluación`. En
+      ejemplo`, `3.2 Mejóralo` y `3.3 Crea`) y `4 Reflexionamos`. En
       Programación va el bloque de LearningML del 1.2 y en Cómo funciona,
       la comprobación de confianza. En el Crea, «tu plan» pide también
       las clases («**Mi proyecto** hará … y mi modelo tendrá las clases
@@ -235,8 +237,8 @@ alumnado que empiezan con la placa.
       `docs/02-echidnablocks/index.md`) y `3. Introducción a LearningML`
       (de `docs/03-ia/index.md`). Misma portada, pantallas naranjas,
       cierre y licencia que los proyectos, pero sin Mejóralo: fases de
-      contenido y una `Evaluación` corta (Comprueba lo que sabes y Qué he
-      aprendido). El cierre lleva al primer proyecto de la sección.
+      contenido y un `Reflexionamos` corto (subtítulo «Comprueba lo que
+      has aprendido», con Comprueba lo que sabes y Qué he aprendido). El cierre lleva al primer proyecto de la sección.
     - **Cierre** (`_class: seccion`): ¡Enhorabuena! y el siguiente proyecto.
     - **Licencia**: la última diapositiva, tras el cierre y sin pantalla
       naranja (`.licencia` con la autoría y el resumen de la CC BY-SA).

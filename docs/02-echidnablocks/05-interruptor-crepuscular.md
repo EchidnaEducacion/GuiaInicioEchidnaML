@@ -75,7 +75,7 @@ Ahora te toca a ti: crea un sistema automático propio que reaccione a la luz, c
     * **Alarma de cajón:** si alguien abre el cajón y entra luz, suena el zumbador.
     * **Medidor de luz:** los LED muestran cuánta luz hay; a oscuras, todos apagados, y cuanta más luz, más LED encendidos, hasta los tres con mucha luz.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 

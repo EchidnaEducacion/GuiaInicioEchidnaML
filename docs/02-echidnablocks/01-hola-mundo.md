@@ -79,7 +79,7 @@ Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se ap
     * **SOS:** tres destellos cortos, tres largos y tres cortos, la señal de socorro en Morse.
     * **Tu nombre en Morse:** el LED escribe tu nombre con destellos cortos y largos.
 
-## 3. Evaluación
+## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 
