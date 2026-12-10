@@ -120,7 +120,12 @@ def render_page(depth, md_path, url_to_id):
     return lxml_html.tostring(article, encoding="unicode"), toc_entry
 
 
-def render_cover(site_title, site_author):
+# La portada lleva la editorial, no el autor (site_author), que va en los
+# metadatos del PDF.
+EDITA = "Echidna Educación"
+
+
+def render_cover(site_title):
     explorador = (SITE_DIR / "assets/images/Echidna_explorador.svg").resolve().as_uri()
     logo_ml = (SITE_DIR / "assets/images/pegataechidnaml.png").resolve().as_uri()
     # A diferencia del manual, este recurso no tiene una ilustración de portada
@@ -138,7 +143,7 @@ def render_cover(site_title, site_author):
   <img class="cover-image" src="{explorador}" alt="Echidna con gafas de aviador">
   <div class="cover-pie">
     <img class="cover-ml" src="{logo_ml}" alt="EchidnaML">
-    <p class="cover-author">{site_author}</p>
+    <p class="cover-author">{EDITA}</p>
   </div>
 </section>
 """
@@ -176,8 +181,8 @@ def main():
 
     document_html = (
         "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\">"
-        f"<title>{site_title}</title></head><body>"
-        f"{render_cover(site_title, site_author)}{render_toc(toc_entries)}{''.join(body_parts)}"
+        f"<title>{site_title}</title><meta name=\"author\" content=\"{site_author}\"></head><body>"
+        f"{render_cover(site_title)}{render_toc(toc_entries)}{''.join(body_parts)}"
         "</body></html>"
     )
 
