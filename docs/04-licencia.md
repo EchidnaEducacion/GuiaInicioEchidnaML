@@ -4,7 +4,11 @@
 
 **Proyectos de inicio con EchidnaML**: proyectos sencillos para iniciarse con **EchidnaML** y la placa **EchidnaBlack2**.
 
-**Autoría:** Echidna Educación.
+**Autor:** José Pujol.
+
+**Edita:** Echidna Educación.
+
+A partir del manual de Echidna, elaborado por el equipo de Echidna.
 
 Este recurso se publica bajo la licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es){ target="_blank" rel="noopener" }. Esto significa que puedes:
 
@@ -13,5 +17,5 @@ Este recurso se publica bajo la licencia [Creative Commons Reconocimiento-Compar
 
 Siempre que cumplas estas condiciones:
 
-* **Reconocimiento:** debes citar la autoría (Echidna Educación), enlazar la licencia e indicar si has hecho cambios.
+* **Reconocimiento:** debes citar la autoría (José Pujol, editado por Echidna Educación), enlazar la licencia e indicar si has hecho cambios.
 * **Compartir igual:** si remezclas, transformas o creas a partir del material, debes difundir tu obra con la misma licencia.
