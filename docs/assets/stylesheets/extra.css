@@ -282,6 +282,17 @@
   width: 7.5em;
 }
 
+/* La tabla ocupa todo el ancho (el tema la envuelve en un bloque que se
+   encoge al contenido) y un bloque de programación no se parte entre dos
+   líneas, como en las diapositivas. */
+.md-typeset .logros .md-typeset__table {
+  display: block;
+}
+
+.md-typeset .logros td code {
+  white-space: nowrap;
+}
+
 /* En el móvil, columnas de casillas más estrechas para dejar sitio al
    texto de cada logro. */
 @media screen and (max-width: 30em) {
