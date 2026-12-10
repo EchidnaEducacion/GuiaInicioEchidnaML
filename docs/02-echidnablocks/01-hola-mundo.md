@@ -113,9 +113,9 @@ Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se ap
 
 | Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
 |---|:-:|:-:|:-:|
-| Crear un programa en EchidnaML y ejecutarlo con la bandera verde. | | | |
-| Explicar qué es una **programación cíclica** y para qué sirve el bloque `por siempre`. | | | |
-| Cambiar el programa para que parpadee otro LED o cambie el ritmo. | | | |
+| A crear un programa en EchidnaML y ejecutarlo con la bandera verde. | | | |
+| A explicar qué es una **programación cíclica** y para qué sirve el bloque `por siempre`. | | | |
+| A cambiar el programa para que parpadee otro LED o cambie el ritmo. | | | |
 
 </div>
 
