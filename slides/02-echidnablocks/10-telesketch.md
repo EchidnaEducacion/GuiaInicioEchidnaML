@@ -418,7 +418,11 @@ Siguiente proyecto: **2.11 Movemos el echidna**
 
 ![Licencia Creative Commons BY-SA 4.0](../assets/images/Licencia_CC_BY-SA.svg)
 
-**Proyectos de inicio con EchidnaML** · **Autoría:** Echidna Educación
+**Proyectos de inicio con EchidnaML**
+
+**Autor:** José Pujol · **Edita:** Echidna Educación
+
+A partir del manual de Echidna, elaborado por el equipo de Echidna.
 
 Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)</a>
 
