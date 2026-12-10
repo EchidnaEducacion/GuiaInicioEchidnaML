@@ -1,0 +1,540 @@
+# Propuesta: «Qué he aprendido» en los 14 proyectos
+
+Borrador para revisar. No forma parte de la guía ni se publica.
+
+**Estado (10/12/2026):**
+
+- Piloto publicado en 2.1 Hola Mundo (guía y diapositivas): tablas en «He conseguido» y «Qué he
+  aprendido».
+- **Vamos por aquí:** revisar aquí las filas de «Qué he aprendido» de 2.2 a 3.3. Sin aplicar.
+- Después: ver «Al aplicar», al final.
+
+## Nota: dudas por proyecto
+
+Resumen de las dudas de cada proyecto (el detalle está en su apartado). Apunta la decisión
+en «Decisión» antes de aplicar.
+
+- **2.2 Semáforo.** La fila de la programación cíclica no tiene pregunta propia y repite el
+  objetivo del Hola Mundo: ¿se mantiene como repaso o se cambia la P1 para que la apoye?
+  Decisión: pendiente.
+- **2.3 Interruptor de luz.** Los objetivos 3 y 4 se solapan (condicional y condicional
+  anidado): ¿se juntan en una fila y quedan cuatro? Decisión: pendiente.
+- **2.4 Timbre.** La fila 3 sustituye a «qué pasa si quito `apagar zumbador`», como en el Hola
+  Mundo: ¿de acuerdo con la nueva redacción? Decisión: pendiente.
+- **2.5 Interruptor crepuscular.** Ninguna pregunta pide explicar el sistema automático: ¿basta
+  con el Compruébalo (tapar el sensor)? Decisión: pendiente.
+- **2.6 Piano de frutas.** El objetivo del circuito cerrado dice «entender» y la fila lo
+  concreta en «explicar»: ¿de acuerdo? Decisión: pendiente.
+- **2.7 El echidna dice la temperatura.** La fila «decir en un bocadillo» es sencilla y casi
+  está dentro de la de unir textos: ¿se mantiene o se juntan? Decisión: pendiente.
+- **2.8 Termómetro de colores.** Las filas de mezclar e intensidad se apoyan en la misma
+  pregunta (P4) y ninguna pide un color mezclado: ¿se cambia alguna pregunta? Decisión:
+  pendiente.
+- **2.9 Vúmetro.** Sin dudas.
+- **2.10 Telesketch.** La fila de `bajar lápiz` pasa a «para qué sirve»; la de las cuatro
+  direcciones depende del Mejóralo 1 y no tiene pregunta: ¿se marca «(Mejóralo 1)»? Decisión:
+  pendiente.
+- **2.11 Movemos el echidna.** Los movimientos bruscos (salto) solo están en el Mejóralo 3; el
+  1.1 dice «tres ejes» y las preguntas solo usan x; la fila de los hilos no tiene pregunta y
+  depende del Mejóralo 3: ¿se mantiene con «(Mejóralo 3)»? Decisión: pendiente.
+- **3.1 Asistente virtual.** Sin dudas.
+- **3.2 Clasificador de residuos.** La P2 (enseñar la mano) trata la confianza, que no está
+  entre los objetivos: ¿se añade un objetivo o se deja? Decisión: pendiente.
+- **3.3 Mando de inclinación.** La fila «en qué se diferencia del 2.11» no corresponde a ningún
+  objetivo: ¿se quita, se añade como quinta fila o se añade un objetivo al 1.1? Decisión:
+  pendiente.
+
+## Criterio
+
+«Qué he aprendido» es la autoevaluación del alumnado sobre los **objetivos** del proyecto. Se
+gradúa en tres columnas: **Sé explicarlo / hacerlo**, **Con ayuda** y **Todavía no**.
+
+- **Sale del 1.1.** Una fila por objetivo de `### 1.1 Qué vamos a aprender`, en el mismo orden.
+- **Redactada como comprobación.** Cada fila dice algo que el alumnado puede **demostrar**
+  haciéndolo o explicándolo, no una sensación («He entendido los sensores»).
+- **Empieza por «A …»** y un verbo que se pueda observar: crear, programar, explicar, cambiar,
+  leer, ajustar, entrenar… Así se lee con el título de la columna («He aprendido **a** …») y
+  repite el arranque de los objetivos del 1.1, para que se vea que se vuelve a ellos.
+- **Recoge el objetivo, no una respuesta.** La fila no copia una pregunta de «Comprueba lo que
+  sabes». Sí tiene que poder comprobarse con esas preguntas o con el «Compruébalo».
+- **Concreta el 1.1 cuando hace falta.** Si el objetivo no se puede demostrar tal cual («A
+  utilizar bucles infinitos…», «A entender…»), la fila dice qué se demuestra.
+- **Solo lo que se ve en el proyecto.** Bloques entre comillas invertidas y términos clave en
+  **negrita**, como en el 1.1. Sin emojis.
+
+### Ejemplo: 2.1 Hola Mundo
+
+| Objetivo del 1.1 | Fila de «Qué he aprendido» |
+|---|---|
+| A crear nuestro primer programa en EchidnaML. | A crear un programa en EchidnaML y ejecutarlo con la bandera verde. |
+| A utilizar bucles infinitos para realizar una **programación cíclica** (tareas que se repiten para siempre). | A explicar qué es una **programación cíclica** y para qué sirve el bloque `por siempre`. |
+| A controlar el estado (encendido/apagado) de un componente de la placa. | A cambiar el programa para que parpadee otro LED o cambie el ritmo. |
+
+**Contraejemplo.** La segunda fila era «Explicar qué pasa si quito el bloque `por siempre`».
+Se descartó porque medía la respuesta de la pregunta 1 de «Comprueba lo que sabes», que el
+alumnado acaba de comprobar y tiene plegada debajo, y no el objetivo (usar el bucle). La nueva
+se comprueba con las preguntas 1 y 4.
+
+## Propuesta por proyecto
+
+En cada proyecto: finalidad, objetivos del 1.1 (literales), filas actuales, propuesta con la
+pregunta que la comprueba (P1… son las preguntas de «Comprueba lo que sabes») y dudas.
+
+### 2.2 Semáforo
+
+**Finalidad:** un semáforo que enciende el verde 5 s, el naranja 2 s y el rojo 5 s, y repite el
+ciclo sin parar.
+
+**Objetivos (1.1):**
+
+* A diseñar **secuencias temporizadas** (eventos que ocurren en un orden y tiempo exactos).
+* A controlar múltiples componentes digitales (LED) de forma coordinada.
+* A estructurar un ciclo de estados infinito (**programación cíclica**).
+
+**Ahora:**
+
+* Sé calcular cuánto dura un ciclo del semáforo y cambiar el tiempo de una fase.
+* Sé explicar qué pasa si falta un bloque `apagar LED` en la secuencia.
+* Sé explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A programar una **secuencia temporizada**: calcular cuánto dura un ciclo y cambiar el tiempo de una fase. | P1, P3, P4 |
+| A coordinar varios LED para que en cada fase solo esté encendido el que toca. | P2 |
+| A explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo (**programación cíclica**). | Compruébalo (sin pregunta) |
+
+**Dudas:**
+
+- La fila 2 deja de ser «qué pasa si falta `apagar LED`» (respuesta de P2) y pasa al objetivo
+  (coordinar).
+- La fila 3 no tiene pregunta propia y repite el objetivo del Hola Mundo. ¿Se mantiene como
+  repaso o se cambia la P1 para que la apoye?
+
+### 2.3 Interruptor de luz
+
+**Finalidad:** encender el LED rojo con el pulsador SR y apagarlo con SL.
+
+**Objetivos (1.1):**
+
+* A leer **entradas digitales** (saber si un botón está presionado o no).
+* A diferenciar claramente entre una **Entrada (Input)** y una **Salida (Output)** en robótica
+  (SR y SL entrada, LED rojo salida).
+* A tomar decisiones en el programa mediante el bloque condicional **`si ... si no`**: si se
+  cumple la condición se ejecuta una parte del programa y, si no, la otra.
+* A utilizar **condicionales anidados** (`si ... si no` y dentro otro `si`).
+* A controlar el estado de un actuador (LED) mediante eventos físicos (pulsaciones).
+
+**Ahora:**
+
+* Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
+* Sé señalar cuál es la entrada y cuál la salida en este proyecto.
+* Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
+* Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
+* Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A leer una **entrada digital**: decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar. | P2 |
+| A distinguir la **entrada** y la **salida** de un proyecto. | P1 |
+| A explicar qué parte del `si ... si no` se ejecuta al pulsar SR y al pulsar SL. | Compruébalo |
+| A explicar para qué sirve el `si` dentro del `si no` y qué pasa al pulsar SR y SL a la vez. | P3 |
+| A controlar el LED con pulsaciones y explicar por qué se queda como estaba al soltar el pulsador. | P4 |
+
+**Dudas:**
+
+- Los objetivos 3 y 4 se solapan (condicional y condicional anidado). ¿Se juntan en una fila y
+  quedan cuatro?
+
+### 2.4 Timbre
+
+**Finalidad:** un timbre: el zumbador suena solo mientras se mantiene pulsado SL.
+
+**Objetivos (1.1):**
+
+* A controlar un actuador de sonido (**zumbador**) mediante un botón de entrada.
+* A evaluar estados en tiempo real (`presionado` vs `liberado`).
+* A usar el condicional **`si ... si no`** para que el zumbador suene solo mientras el pulsador
+  está presionado.
+
+**Ahora:**
+
+* Sé hacer que el zumbador suene con un pulsador y cambiar qué pulsador lo activa.
+* Sé explicar en qué se diferencia el timbre del interruptor de luz al soltar el botón.
+* Sé explicar qué pasa si quito `apagar zumbador` del `si no`.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A hacer sonar el **zumbador** con un pulsador, y cambiar el pulsador y el volumen. | P2, P3 |
+| A explicar en qué se diferencia `presionado` de `liberado` comparando el timbre con el interruptor de luz. | P4 |
+| A usar `si ... si no` para que el zumbador suene solo mientras pulso, y explicar qué hace cada parte. | P1 |
+
+**Dudas:**
+
+- La fila 3 sustituye a «qué pasa si quito `apagar zumbador`» (respuesta de P1), el mismo caso
+  que el contraejemplo del Hola Mundo.
+
+### 2.5 Interruptor crepuscular
+
+**Finalidad:** como una farola: el LED verde se enciende solo cuando baja la luz y se apaga
+cuando hay luz.
+
+**Objetivos (1.1):**
+
+* A programar un **sistema automático** que reaccione al entorno.
+* A utilizar el **sensor de luz (LDR)** para medir la iluminación ambiental.
+* A usar un **operador de comparación** (`<`) para que el condicional `si ... si no` decida a
+  partir de la lectura de un sensor.
+* A trabajar con **umbrales numéricos** para definir estados (día/noche).
+
+**Ahora:**
+
+* Sé explicar por qué el LED se enciende solo, sin tocar la placa.
+* Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
+* Sé explicar qué pasa si cambio `<` por `>` en la condición.
+* Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A explicar qué hace que un **sistema automático** funcione solo, sin tocar la placa. | Compruébalo |
+| A leer el **sensor de luz** y decir qué valores da con mucha luz y a oscuras. | P1 |
+| A usar `<` para que el `si ... si no` compare la lectura del sensor con un número, y explicar qué decide. | P3 |
+| A elegir un **umbral** que separe el día de la noche y ajustarlo a la oscuridad que quiera. | P2, P4 |
+
+**Dudas:**
+
+- Fila 1: ninguna pregunta pide explicarlo. ¿Basta con el Compruébalo (tapar el sensor)?
+
+### 2.6 Piano de frutas
+
+**Finalidad:** convertir la entrada MkMk A0 en una tecla táctil que hace sonar una nota al
+tocarla, directamente o con un objeto conductor.
+
+**Objetivos (1.1):**
+
+* A detectar la conductividad eléctrica de objetos cotidianos usando el **modo Makey Makey
+  (MkMk)**.
+* A conectar cables de cocodrilo en los conectores externos de la placa.
+* A entender cómo funciona un **circuito cerrado** a través de nuestro propio cuerpo.
+* A reproducir notas musicales y sonidos desde el software.
+
+**Ahora:**
+
+* Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
+* Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
+* Sé explicar por qué no suena si me quito la pulsera.
+* Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A comprobar qué objetos **conducen** y sirven como tecla en **modo MkMk**, y explicar por qué. | P2 |
+| A conectar la pulsera y una fruta a la placa con los cables de cocodrilo. | Compruébalo |
+| A explicar el **circuito cerrado** que se forma a través del cuerpo y para qué sirve la pulsera. | P1 |
+| A hacer sonar una nota desde el programa y cambiarla, por ejemplo una octava más aguda. | P3, P4 |
+
+**Dudas:**
+
+- Fila 3: el 1.1 dice «entender»; la fila lo concreta en «explicar».
+
+### 2.7 El echidna dice la temperatura
+
+**Finalidad:** al pulsar la tecla **t**, el echidna dice en un bocadillo la temperatura que mide
+el sensor de la placa.
+
+**Objetivos (1.1):**
+
+* A utilizar el **sensor de temperatura** para medir la temperatura ambiente en **grados
+  Celsius** (°C).
+* A iniciar un programa al **pulsar una tecla** del ordenador.
+* A **unir textos** y valores de un sensor para construir una frase.
+* A hacer que un personaje **diga** mensajes en un bocadillo.
+
+**Ahora:**
+
+* Sé leer la temperatura con el sensor y decir en qué unidad la da.
+* Sé cambiar la tecla o el evento que pone en marcha el programa.
+* Sé explicar por qué hace falta un `unir` dentro de otro para construir la frase.
+* Sé hacer que el echidna diga una frase con el valor de un sensor.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A leer la temperatura con el **sensor de temperatura** y decir en qué unidad la da. | P1 |
+| A poner en marcha un programa al **pulsar una tecla** y cambiar el evento que lo inicia. | P4 |
+| A **unir textos** y el valor del sensor en una frase, y explicar por qué hace falta un `unir` dentro de otro. | P2, P3 |
+| A hacer que un personaje **diga** una frase en un bocadillo. | Compruébalo |
+
+**Dudas:**
+
+- La fila 4 es sencilla y casi está dentro de la 3. ¿Se mantiene por ser un objetivo o se
+  junta con la 3?
+
+### 2.8 Termómetro de colores
+
+**Finalidad:** el LED RGB cambia de color según la temperatura: azul si hace frío, verde si es
+agradable y rojo si hace calor.
+
+**Objetivos (1.1):**
+
+* A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul) para
+  conseguir otros.
+* A ajustar la **intensidad** de cada color con valores de 0 a 255.
+* A usar el **sensor de temperatura** como entrada para controlar un actuador.
+* A usar un condicional `si ... si no` **dentro de otro** para distinguir tres zonas de
+  temperatura.
+
+**Ahora:**
+
+* Sé poner los valores de `LED R G B` para conseguir rojo, blanco o apagado.
+* Sé ajustar la intensidad de un color con valores entre 0 y 255.
+* Sé decir de qué color se enciende el LED con una temperatura dada.
+* Sé explicar por qué hace falta un `si ... si no` dentro de otro para tres zonas.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A **mezclar** los colores del **LED RGB** con `LED R G B` para conseguir el color que quiera. | P1, P4 |
+| A ajustar la **intensidad** de cada color con valores de 0 a 255. | P4 |
+| A usar la temperatura para elegir el color: decir de qué color se enciende el LED con una temperatura dada. | P2 |
+| A explicar por qué hace falta un `si ... si no` **dentro de otro** para distinguir tres zonas. | P3 |
+
+**Dudas:**
+
+- Las filas 1 y 2 se apoyan en la misma pregunta (P4). Ninguna pregunta pide un color mezclado
+  (amarillo, morado…).
+
+### 2.9 Vúmetro
+
+**Finalidad:** un semáforo de ruido: con silencio, solo el LED verde; con algo de ruido, también
+el naranja; con mucho ruido, los tres.
+
+**Objetivos (1.1):**
+
+* A utilizar el **micrófono** para medir la **intensidad del sonido**.
+* A usar un condicional `si ... si no` **dentro de otro** para distinguir tres niveles.
+* A trabajar con **umbrales numéricos** para definir estados (silencio, ruido moderado y mucho
+  ruido).
+* A entender por qué algunas señales, como el sonido, **cambian constantemente**.
+
+**Ahora:**
+
+* Sé leer la intensidad del sonido con el micrófono y explicar cómo se calcula la media de
+  varias lecturas.
+* Sé decir qué LED se encienden con un valor dado del micrófono.
+* Sé cambiar los umbrales para que el vúmetro sea más o menos sensible.
+* Sé explicar por qué los LED parpadean aunque el ruido sea constante.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A medir la **intensidad del sonido** con el micrófono y explicar cómo se calcula la media de varias lecturas. | P3 |
+| A usar un `si ... si no` **dentro de otro** para distinguir tres niveles: decir qué LED se encienden con un valor dado. | P1 |
+| A ajustar los **umbrales** para que el vúmetro sea más o menos sensible. | P4 |
+| A explicar por qué el sonido **cambia constantemente** y por eso los LED parpadean aunque el ruido sea constante. | P2 |
+
+**Dudas:** ninguna. Las filas actuales ya siguen el orden y el criterio; solo cambia el
+arranque y se nombra el objetivo.
+
+### 2.10 Telesketch
+
+**Finalidad:** dibujar en el escenario con el lápiz moviendo el joystick, como la pizarra mágica
+de dos ruedas.
+
+**Objetivos (1.1):**
+
+* A utilizar el **joystick** y sus dos ejes: horizontal (**X**) y vertical (**Y**).
+* A leer **valores analógicos** entre 0 y 1023.
+* A usar la extensión **Lápiz** de EchidnaML para dibujar en el escenario.
+* A combinar varios condicionales `si` con **umbrales** (`>` y `<`) para detectar hacia dónde
+  movemos la palanca.
+* A mover un objeto por el escenario usando **direcciones** y **coordenadas**.
+
+**Ahora:**
+
+* Sé decir qué eje cambia al mover la palanca a izquierda y derecha, y cuál arriba y abajo.
+* Sé decir qué valores da el joystick en reposo y en los extremos.
+* Sé explicar qué hace el bloque `bajar lápiz` y qué pasa si lo quito.
+* Sé explicar por qué usamos los umbrales 900 y 100, y no 512.
+* Sé mover el objeto en las cuatro direcciones con la palanca.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A distinguir los ejes **X** e **Y** del joystick: qué eje cambia en cada dirección. | P2 |
+| A leer **valores analógicos** del joystick y decir cuánto dan en reposo y en los extremos. | P1, P2 |
+| A dibujar con el **Lápiz** y explicar para qué sirve `bajar lápiz`. | P4 |
+| A combinar condicionales `si` con **umbrales** para detectar hacia dónde muevo la palanca, y explicar por qué 900 y 100 y no 512. | P3 |
+| A mover el objeto en las cuatro direcciones con **direcciones** y **coordenadas**. | Mejóralo 1 (eje Y) |
+
+**Dudas:**
+
+- Fila 3: era «qué hace `bajar lápiz` y qué pasa si lo quito» (respuesta de P4). Pasa a «para
+  qué sirve», como en el Hola Mundo.
+- Fila 5: el ejemplo solo mueve en el eje X y las cuatro direcciones son el Mejóralo 1, sin
+  pregunta. ¿Se indica «(Mejóralo 1)», como en «He conseguido»?
+
+### 2.11 Movemos el echidna
+
+**Finalidad:** usar la placa como mando: al inclinarla, el echidna se mueve en esa dirección, y
+al levantarla de golpe, salta.
+
+**Objetivos (1.1):**
+
+* A utilizar el **acelerómetro** para detectar la **inclinación** y los **movimientos bruscos**
+  de la placa.
+* A leer los valores de los tres ejes: **X**, **Y** y **Z**.
+* A mover un personaje por el escenario usando sus **coordenadas** (`sumar a x` y `sumar a y`).
+* A animar un personaje cambiando de **disfraz**.
+* A ejecutar dos programas a la vez usando **dos hilos** de ejecución (en el Mejóralo 3).
+
+**Ahora:**
+
+* Sé explicar qué pasa si inclino poco la placa y por qué.
+* Sé decir qué valor da el eje x con la placa plana.
+* Sé hacer que el echidna camine más deprisa cambiando `sumar a x`.
+* Sé explicar qué pasa si quito `siguiente disfraz`.
+* Sé explicar qué es un hilo y por qué usamos dos para saltar (Mejóralo 3).
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A detectar con el **acelerómetro** hacia dónde inclino la placa y explicar por qué no pasa nada si la inclino poco. | P2 |
+| A leer los valores de los ejes del acelerómetro y decir cuánto da el eje x con la placa plana. | P1 |
+| A mover el personaje con `sumar a x` y `sumar a y`, y hacer que camine más deprisa. | P4 |
+| A animar el personaje con **disfraces** y explicar para qué sirve `siguiente disfraz`. | P3 |
+| A explicar qué es un **hilo** y por qué usamos dos para saltar (Mejóralo 3). | Sin pregunta |
+
+**Dudas:**
+
+- Fila 1: el 1.1 incluye los **movimientos bruscos** (el salto), que solo están en el Mejóralo
+  3. Se dejan para la fila 5.
+- Fila 2: el 1.1 dice «tres ejes», pero las preguntas solo usan x.
+- Fila 5: no hay pregunta que la compruebe y depende del Mejóralo 3 (avanzado). ¿Se mantiene
+  con «(Mejóralo 3)»?
+
+### 3.1 Asistente virtual
+
+**Finalidad:** un asistente que enciende o apaga el LED RGB según lo que le escribimos, con un
+modelo de texto entrenado en LearningML.
+
+**Objetivos (1.1):**
+
+* A crear un **modelo de machine learning** que clasifica **textos**.
+* A organizar los datos en **clases** y a añadir **ejemplos** a cada una.
+* A **entrenar**, **probar** y **mejorar** un modelo.
+* A usar la **confianza** del modelo para decidir si nos fiamos de su respuesta.
+* A usar el modelo en EchidnaBlocks para controlar la placa.
+
+**Ahora:**
+
+* Sé entrenar en LearningML un modelo que clasifica frases en **Enciende** y **Apaga**.
+* Sé explicar qué es una **clase** y qué es un **ejemplo** con este proyecto.
+* Sé mejorar el modelo cuando se equivoca: añado ejemplos y vuelvo a aprender.
+* Sé explicar qué hace el programa cuando la **confianza** no pasa de 60.
+* Sé usar el bloque `clasificar texto` para encender y apagar el LED RGB.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A crear en LearningML un **modelo** que clasifica frases en **Enciende** y **Apaga**. | Compruébalo |
+| A explicar qué es una **clase** y qué es un **ejemplo** con este proyecto. | P1 |
+| A **probar** el modelo con frases nuevas y **mejorarlo** cuando se equivoca. | P2, P3 |
+| A usar la **confianza** para decidir si nos fiamos: explicar qué hace el programa cuando no pasa de 60. | P4 |
+| A usar `clasificar texto` en EchidnaBlocks para encender y apagar el LED RGB. | P4 |
+
+**Dudas:** ninguna. Las filas actuales ya siguen los objetivos.
+
+### 3.2 Clasificador de residuos
+
+**Finalidad:** enseñar un residuo a la cámara para que el sistema decida si va al contenedor
+amarillo o al azul, encienda el LED RGB de ese color y abra la tapa con un servo.
+
+**Objetivos (1.1):**
+
+* A crear un **modelo de machine learning** que clasifica **imágenes**.
+* A preparar buenas **imágenes de entrenamiento** para cada **clase**.
+* A usar la **cámara** (webcam) en EchidnaBlocks para clasificar lo que ve.
+* A mover un **servomotor de posición** a un ángulo concreto.
+
+**Ahora:**
+
+* Sé entrenar un modelo que clasifica imágenes de residuos en sus clases.
+* Sé explicar por qué cada clase necesita muchas imágenes distintas.
+* Sé usar `imagen de vídeo` y `clasificar imagen` para clasificar lo que ve la cámara.
+* Sé mover el servo al ángulo que abre las tapas y al que las cierra.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A crear un **modelo** que clasifica **imágenes** de residuos y probarlo con residuos que no usé al entrenar. | P3 |
+| A preparar buenas **imágenes de entrenamiento** y explicar por qué cada clase necesita muchas distintas. | P1 |
+| A clasificar lo que ve la **cámara** con `imagen de vídeo` y `clasificar imagen`. | P2 |
+| A mover el **servomotor** al ángulo que abre las tapas y al que las cierra. | P4 |
+
+**Dudas:**
+
+- P2 (enseñar la mano) toca la **confianza**, que no está entre los objetivos de este proyecto.
+
+### 3.3 Mando de inclinación
+
+**Finalidad:** mover el echidna inclinando la placa y pulsando SL, con un modelo de números
+entrenado con los valores del acelerómetro.
+
+**Objetivos (1.1):**
+
+* A crear un **modelo de machine learning** que clasifica **números**.
+* A recoger **datos** de un sensor para entrenar un modelo.
+* A introducir ejemplos con **varias columnas** (en nuestro caso, los ejes X e Y del
+  acelerómetro).
+* A usar el modelo en EchidnaBlocks para controlar un personaje.
+
+**Ahora:**
+
+* Sé entrenar un modelo que reconoce hacia dónde inclino la placa.
+* Sé recoger ejemplos del acelerómetro para cada clase.
+* Sé explicar por qué cada ejemplo tiene dos columnas y cómo las junta el bloque `unir`.
+* Sé explicar en qué se diferencia este mando del programa de 2.11, que usa umbrales.
+
+**Propuesta:**
+
+| Fila | Se comprueba con |
+|---|---|
+| A crear un **modelo** que clasifica **números** y reconoce hacia dónde inclino la placa. | Compruébalo |
+| A recoger **datos** del acelerómetro para cada clase. | P2 |
+| A introducir ejemplos con **dos columnas** y explicar cómo las junta el bloque `unir`. | P1 |
+| A usar el modelo en EchidnaBlocks para mover el echidna y calcular cuánto se mueve. | P3 |
+
+**Dudas:**
+
+- La fila actual «en qué se diferencia este mando del programa de 2.11» (P4) no corresponde a
+  ningún objetivo. ¿Se quita, se añade como quinta fila o se añade un objetivo al 1.1?
+
+## Al aplicar
+
+Cuando se apruebe esta propuesta:
+
+- Tablas en «He conseguido» (Hecha / Con ayuda / Todavía no, con la línea «Con ayuda: …») y en
+  «Qué he aprendido» (Sé explicarlo / hacerlo / Con ayuda / Todavía no) en los 13 proyectos,
+  en la guía y en las diapositivas, como en el 2.1. En las diapositivas, «He conseguido» termina
+  con la fila del Crea.
+- Unir con `&nbsp;` «Mejóralo» y su número en las filas de las diapositivas.
+- Notas del docente de «Qué he aprendido»: «El alumnado gradúa cada uno…».
+- AGENTS.md: el ejemplo «Sé explicar…» pasa a «A explicar…» y se describen las tablas y el
+  criterio de este documento.
+- Revisar en la web (ordenador y móvil), el PDF y las diapositivas.
