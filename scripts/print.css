@@ -260,6 +260,25 @@ details.explicacion > :last-child { margin-bottom: 0; }
   border-radius: 1mm;
 }
 
+/* Tabla de logros (piloto en 2.1): una casilla por columna para graduar
+   cada logro (Hecha / Con ayuda / Todavía no). */
+.logros table { break-inside: avoid-page; }
+.logros th, .logros td { vertical-align: middle; }
+.logros th:not(:first-child) { width: 18mm; text-align: center; }
+.logros th:nth-child(2) { width: 26mm; }
+/* Aclaración bajo la tabla («Con ayuda: …»). El PDF solo carga la Open Sans
+   redonda (sin cursiva): se distingue con cuerpo menor y gris. */
+.logros + p { font-size: 9pt; color: #555; margin-top: -.3rem; }
+.logros td:not(:first-child) { text-align: center; line-height: 0; }
+.logros td:not(:first-child)::before {
+  content: "";
+  display: inline-block;
+  width: 3.6mm;
+  height: 3.6mm;
+  border: 1.2pt solid var(--echidna-orange);
+  border-radius: 1mm;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;

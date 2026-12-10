@@ -329,6 +329,47 @@ img.img-bloque { zoom: 1.6; }
   border-radius: 4px;
 }
 
+/* Tabla de logros (piloto en 2.1): una casilla por columna para graduar
+   cada logro (Hecha / Con ayuda / Todavía no). */
+.logros table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: .78em;
+  margin: .3em 0;
+}
+
+.logros th,
+.logros td {
+  border: 2px solid #f3d3b8;
+  padding: .25em .6em;
+  vertical-align: middle;
+  background: transparent;
+}
+
+.logros th { background: #fff4ea; text-align: left; }
+
+.logros th:first-child { width: 55%; }
+
+.logros th:not(:first-child) { width: 14%; text-align: center; line-height: 1.2; }
+
+.logros th:nth-child(2) { width: 17%; }
+
+.logros td:not(:first-child) { text-align: center; line-height: 0; }
+
+.logros td:not(:first-child)::before {
+  content: "";
+  display: inline-block;
+  width: .9em;
+  height: .9em;
+  border: 3px solid var(--echidna-orange);
+  border-radius: 4px;
+}
+
+/* Aclaración bajo la tabla («Con ayuda: …»). */
+.nota-logros { font-size: .7em; margin-top: .3em; }
+
 /* Marcadores de contenido pendiente (IMAGEN ...): bien visibles. */
 .pendiente {
   border: 3px dashed var(--echidna-orange);

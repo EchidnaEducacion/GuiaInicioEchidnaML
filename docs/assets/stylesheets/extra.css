@@ -256,3 +256,74 @@
   border: 2px solid var(--md-echidna-orange);
   border-radius: 3px;
 }
+
+/* Tabla de logros (piloto en 2.1): cada fila se gradúa con una casilla por
+   columna (Hecha / Con ayuda / Todavía no). Las celdas van vacías en el
+   Markdown y la casilla se dibuja aquí, igual que en las listas. Las columnas
+   de casillas son estrechas para que la tabla quepa en el móvil. */
+.md-typeset .logros table:not([class]) {
+  font-size: .7rem;
+}
+
+.md-typeset .logros table:not([class]) th,
+.md-typeset .logros table:not([class]) td {
+  padding: .5em .7em;
+  vertical-align: middle;
+}
+
+.md-typeset .logros table:not([class]) th:not(:first-child) {
+  min-width: 0;
+  width: 5.5em;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.md-typeset .logros table:not([class]) th:nth-child(2) {
+  width: 7.5em;
+}
+
+/* En el móvil, columnas de casillas más estrechas para dejar sitio al
+   texto de cada logro. */
+@media screen and (max-width: 30em) {
+  .md-typeset .logros table:not([class]) {
+    font-size: .65rem;
+  }
+
+  .md-typeset .logros table:not([class]) th,
+  .md-typeset .logros table:not([class]) td {
+    padding: .5em .35em;
+  }
+
+  .md-typeset .logros table:not([class]) th:first-child,
+  .md-typeset .logros table:not([class]) td:first-child {
+    padding-left: .6em;
+  }
+
+  .md-typeset .logros table:not([class]) th:not(:first-child) {
+    width: 4.2em;
+  }
+
+  .md-typeset .logros table:not([class]) th:nth-child(2) {
+    width: 5.6em;
+  }
+}
+
+.md-typeset .logros table:not([class]) td:not(:first-child) {
+  text-align: center;
+  line-height: 0;
+}
+
+.md-typeset .logros table:not([class]) td:not(:first-child)::before {
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  box-sizing: border-box;
+  border: 2px solid var(--md-echidna-orange);
+  border-radius: 3px;
+}
+
+/* Aclaración bajo la tabla («Con ayuda: …»). */
+.md-typeset .logros + p > em:only-child {
+  font-size: .9em;
+}
