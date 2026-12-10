@@ -96,20 +96,26 @@ Ahora te toca a ti: crea un proyecto propio en el que el LED se encienda y se ap
 
 <div class="logros" markdown="1">
 
-* Hacer parpadear el LED rojo.
-* Cambiar la velocidad del parpadeo (Mejóralo 1).
-* Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
-* Simular el LED en la pantalla con mensajes (Mejóralo 3).
+| He conseguido | Hecha | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Hacer parpadear el LED rojo. | | | |
+| Cambiar la velocidad del parpadeo (Mejóralo 1). | | | |
+| Cambiar el tiempo encendido y apagado por separado (Mejóralo 2). | | | |
+| Simular el LED en la pantalla con mensajes (Mejóralo 3). | | | |
 
 </div>
+
+*Con ayuda: has abierto la pista de la guía o te ha ayudado el docente.*
 
 ### 3.3 Qué he aprendido
 
 <div class="logros" markdown="1">
 
-* Sé crear un programa en EchidnaML y ejecutarlo con la bandera verde.
-* Sé explicar qué pasa si quito el bloque `por siempre`.
-* Sé cambiar el programa para que parpadee otro LED o cambie el ritmo.
+| Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Crear un programa en EchidnaML y ejecutarlo con la bandera verde. | | | |
+| Explicar qué pasa si quito el bloque `por siempre`. | | | |
+| Cambiar el programa para que parpadee otro LED o cambie el ritmo. | | | |
 
 </div>
 
