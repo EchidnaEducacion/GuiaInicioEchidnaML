@@ -315,13 +315,17 @@ Respuestas:
 
 <div class="logros">
 
-- Hacer parpadear el LED rojo.
-- Cambiar la velocidad del parpadeo (Mejóralo 1).
-- Cambiar el tiempo encendido y apagado por separado (Mejóralo 2).
-- Simular el LED en la pantalla con mensajes (Mejóralo 3).
-- Crear un proyecto propio con un LED que parpadea a su ritmo (Crea).
+| He conseguido | Hecha | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Hacer parpadear el LED rojo. | | | |
+| Cambiar la velocidad del parpadeo (Mejóralo&nbsp;1). | | | |
+| Cambiar el tiempo encendido y apagado por separado (Mejóralo&nbsp;2). | | | |
+| Simular el LED en la pantalla con mensajes (Mejóralo&nbsp;3). | | | |
+| Crear un proyecto propio con un LED que parpadea a su ritmo (Crea). | | | |
 
 </div>
+
+<p class="nota-logros"><em>Con ayuda: has abierto la pista de la guía o te ha ayudado el docente.</em></p>
 
 <!--
 Rúbrica orientativa:
@@ -338,9 +342,11 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- Sé crear un programa en EchidnaML y ejecutarlo con la bandera verde.
-- Sé explicar qué pasa si quito el bloque `por siempre`.
-- Sé cambiar el programa para que parpadee otro LED o cambie el ritmo.
+| Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Crear un programa en EchidnaML y ejecutarlo con la bandera verde. | | | |
+| Explicar qué pasa si quito el bloque `por siempre`. | | | |
+| Cambiar el programa para que parpadee otro LED o cambie el ritmo. | | | |
 
 </div>
 
@@ -348,7 +354,7 @@ Rúbrica orientativa:
 Son los objetivos de «Qué vamos a aprender» redactados como algo que el
 alumnado puede demostrar, no como una sensación. Va después de «Comprueba
 lo que sabes» para que la autoevaluación se apoye en las preguntas. El
-alumnado marca los que cree haber conseguido.
+alumnado gradúa cada uno: lo sabe explicar o hacer, con ayuda o todavía no.
 -->
 
 ---
