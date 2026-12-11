@@ -86,7 +86,7 @@ suena.
 Para hacer sonar el zumbador usamos el bloque `encender zumbador`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_zumbador.png" alt="Bloque encender zumbador">
+<img class="img-bloque" src="../assets/images/bloque-zumbador.svg" alt="Bloque encender zumbador">
 </div>
 
 En el bloque elegimos si queremos **encender** o **apagar** el zumbador.
@@ -121,7 +121,7 @@ Pulsa la **bandera verde** para ejecutarlo y mantén pulsado **SL**.
 </div>
 <div class="centro">
 
-![Bloques programación zumbador](../assets/images/Ejemplo_pulsador-zumbador.png)
+![Bloques programación zumbador](../assets/images/programa-pulsador-sonido.svg)
 
 </div>
 </div>

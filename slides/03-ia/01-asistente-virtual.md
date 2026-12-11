@@ -74,7 +74,7 @@ Para que entienda frases que nunca ha visto, crearemos con **LearningML** un **m
 Para usar el modelo en nuestro programa usamos el bloque `clasificar texto`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_clasificar_texto.png" alt="Bloque clasificar texto">
+<img class="img-bloque" src="../assets/images/bloque-clasificar-texto.svg" alt="Bloque clasificar texto">
 </div>
 
 Le damos un **texto** y nos devuelve la **clase** que el modelo considera más probable; en nuestro caso, **Enciende** o **Apaga**.

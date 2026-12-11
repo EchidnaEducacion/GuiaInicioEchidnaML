@@ -28,7 +28,7 @@ Usaremos el **LED RGB** de la placa y el **teclado** del ordenador para escribir
 
 Para usar el modelo en nuestro programa usamos el bloque `clasificar texto`:
 
-![Bloque clasificar texto](../assets/images/Bloque_clasificar_texto.png "Bloque clasificar texto"){ .img-bloque }
+![Bloque clasificar texto](../assets/images/bloque-clasificar-texto.svg "Bloque clasificar texto"){ .img-bloque }
 
 Le damos un **texto** y nos devuelve la **clase** que el modelo considera más probable; en nuestro caso, **Enciende** o **Apaga**.
 

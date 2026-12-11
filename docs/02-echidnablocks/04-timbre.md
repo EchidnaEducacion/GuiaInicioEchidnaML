@@ -25,7 +25,7 @@ Vamos a programar un timbre eléctrico: el **zumbador** emitirá un tono sonoro 
 
 Para hacer sonar el zumbador usamos el bloque `encender zumbador`:
 
-![Bloque encender zumbador](../assets/images/Bloque_zumbador.png "Bloque encender zumbador"){ .img-bloque }
+![Bloque encender zumbador](../assets/images/bloque-zumbador.svg "Bloque encender zumbador"){ .img-bloque }
 
 En el bloque puedes elegir si quieres **encender** o **apagar** el zumbador. El volumen se ajusta con el potenciómetro **Volume** de la placa.
 
@@ -35,7 +35,7 @@ En el bloque puedes elegir si quieres **encender** o **apagar** el zumbador. El 
 
 Construye este programa, que hace sonar el zumbador con el pulsador SL.
 
-![Bloques programación zumbador](../assets/images/Ejemplo_pulsador-zumbador.png "Bloques programación zumbador")
+![Bloques programación zumbador](../assets/images/programa-pulsador-sonido.svg "Bloques programación zumbador")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 

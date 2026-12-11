@@ -120,7 +120,7 @@ Pulsa la **bandera verde** y calienta el sensor con el dedo.
 </div>
 <div class="centro">
 
-![Bloques programación Termómetro de colores](../assets/images/Ejemplo_temperatura_RGB.png)
+![Bloques programación Termómetro de colores](../assets/images/programa-termometro-rgb.svg)
 
 </div>
 </div>
@@ -321,7 +321,7 @@ acelerómetro (más o menos de −1 a 1), (valor + 1) × 127.
 </div>
 <div class="centro">
 
-![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png)
+![Bloques programación recorrer todos los colores](../assets/images/programa-rgb-anidado.svg)
 
 </div>
 </div>

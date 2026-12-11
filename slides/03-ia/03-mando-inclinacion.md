@@ -74,7 +74,7 @@ Para saber hacia dónde inclinamos la placa, crearemos con **LearningML** un **m
 Para usar el modelo en nuestro programa usamos el bloque `clasificar números`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_clasificar_numeros.png" alt="Bloque clasificar números">
+<img class="img-bloque" src="../assets/images/bloque-clasificar-numeros.svg" alt="Bloque clasificar números">
 </div>
 
 Le damos un **conjunto de números separados por comas** y nos devuelve la **clase** más probable; en nuestro caso, **Derecha** o **Izquierda**.

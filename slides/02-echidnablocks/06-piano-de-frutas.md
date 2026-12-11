@@ -97,7 +97,7 @@ testigo de la parte inferior. El conector común da 5V.
 Para leer una entrada MkMk usamos el bloque `leer MK MK`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_MkMk.png" alt="Bloque leer MK MK">
+<img class="img-bloque" src="../assets/images/bloque-mkmk.svg" alt="Bloque leer MK MK">
 </div>
 
 - Puedes elegir la entrada: **A0**, **A1**, **A2**, **A3**, **A6**, **A7**, **D2** o **D3**.
@@ -140,7 +140,7 @@ Pulsa la **bandera verde**, ponte la pulsera y toca la fruta.
 </div>
 <div class="centro">
 
-![Bloques programación MkMk](../assets/images/Ejemplo_MkMk_piano.png)
+![Bloques programación MkMk](../assets/images/programa-mkmk-piano-1.svg)
 
 </div>
 </div>
@@ -248,7 +248,7 @@ Haz que tu piano suene también con **objetos que conducen peor**: cambia el **u
 </div>
 <div class="centro">
 
-![Bloques programación ajustar la sensibilidad](../assets/images/Ejemplo_MkMk_sensibilidad.png)
+![Bloques programación ajustar la sensibilidad](../assets/images/programa-mkmk-piano-2.svg)
 
 </div>
 </div>

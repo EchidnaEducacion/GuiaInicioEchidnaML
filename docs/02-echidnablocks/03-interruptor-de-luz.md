@@ -33,7 +33,7 @@ Vamos a programar un sistema de encendido y apagado manual con dos botones:
 
 Para leer el estado de los pulsadores usamos el bloque `¿botón SL pulsado?`:
 
-![Bloque ¿botón pulsado?](../assets/images/Bloque_pulsador.png "Bloque ¿botón pulsado?"){ .img-bloque }
+![Bloque ¿botón pulsado?](../assets/images/bloque-pulsador.svg "Bloque ¿botón pulsado?"){ .img-bloque }
 
 En el bloque puedes elegir el pulsador **SL** o **SR**. Devuelve **verdadero** (1) si está pulsado y **falso** (0) si no lo está.
 
@@ -43,7 +43,7 @@ En el bloque puedes elegir el pulsador **SL** o **SR**. Devuelve **verdadero** (
 
 Construye este programa, que enciende y apaga el LED rojo con los dos pulsadores.
 
-![Bloques programación pulsadores](../assets/images/Ejemplo_encender_apagar_led_pulsadores.png "Bloques programación pulsadores")
+![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led.svg "Bloques programación pulsadores")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
 
@@ -76,7 +76,7 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 
         Esta última mejora es más compleja, así que te dejamos una posible solución:
 
-        ![Bloques programación pulsador con memoria](../assets/images/Ejemplo_pulsador_memoria.png "Bloques programación pulsador con memoria")
+        ![Bloques programación pulsador con memoria](../assets/images/programa-pulsador-memoria.svg "Bloques programación pulsador con memoria")
 
         La clave es la variable **`estadoLED`**, que recuerda si el LED está apagado (`0`) o encendido (`1`). Cada vez que pulsamos **SL**, el programa cambia el LED al estado contrario y actualiza la variable. El bloque **`esperar hasta que no ¿botón SL pulsado?`** hace que el programa espere a que soltemos el pulsador; sin él, mientras lo mantenemos pulsado el LED se encendería y apagaría muchas veces seguidas.
 

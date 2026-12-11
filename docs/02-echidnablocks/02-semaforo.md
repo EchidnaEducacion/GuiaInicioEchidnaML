@@ -28,7 +28,7 @@ Vamos a realizar un semáforo en el que el LED verde se enciende durante 5 segun
 
 Para encender y apagar los LED usamos el bloque `encender LED`:
 
-![Bloque encender LED](../assets/images/Bloque_LED.png "Bloque encender LED"){ .img-bloque }
+![Bloque encender LED](../assets/images/bloque-led.svg "Bloque encender LED"){ .img-bloque }
 
 En el bloque puedes elegir si quieres **encender** o **apagar** el LED y **qué LED**: verde, naranja o rojo.
 
@@ -38,7 +38,7 @@ En el bloque puedes elegir si quieres **encender** o **apagar** el LED y **qué 
 
 La programación se basa en una secuencia cíclica donde cada LED permanece encendido durante un tiempo específico y luego pasa al siguiente estado de forma automática.
 
-![Bloques programación semáforo](../assets/images/Semaforo.png "Bloques programación semáforo")
+![Bloques programación semáforo](../assets/images/programa-semaforo.svg "Bloques programación semáforo")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
 

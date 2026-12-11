@@ -26,7 +26,7 @@ Vamos a construir un **vúmetro** o **semáforo de ruido**, que muestra con los 
 
 Para leer el micrófono usamos el bloque `leer micrófono`:
 
-![Bloque leer micrófono](../assets/images/Bloque_microfono.png "Bloque leer micrófono"){ .img-bloque }
+![Bloque leer micrófono](../assets/images/bloque-microfono.svg "Bloque leer micrófono"){ .img-bloque }
 
 Si marcas la casilla que hay junto al bloque, verás en el escenario el valor que mide en cada momento.
 
@@ -36,7 +36,7 @@ Si marcas la casilla que hay junto al bloque, verás en el escenario el valor qu
 
 Construye este programa, que enciende más o menos LED según el ruido que haya.
 
-![Bloques programación Vúmetro](../assets/images/Ejemplo_vumetro.png "Bloques programación Vúmetro")
+![Bloques programación Vúmetro](../assets/images/programa-vumetro.svg "Bloques programación Vúmetro")
 
 Es probable que veas que los LED **parpadean** aunque el ruido sea constante. Esto ocurre porque la señal del sonido cambia muy deprisa: el micrófono capta las vibraciones de la onda sonora y cada lectura da un valor distinto. En la primera propuesta de Mejóralo aprenderás a solucionarlo.
 

@@ -89,7 +89,7 @@ La placa tiene tres LED: verde, naranja y rojo.
 Para encender y apagar los LED usamos el bloque `encender LED`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_LED.png" alt="Bloque encender LED">
+<img class="img-bloque" src="../assets/images/bloque-led.svg" alt="Bloque encender LED">
 </div>
 
 En el bloque elegimos:
@@ -127,7 +127,7 @@ Pulsa la **bandera verde** para ejecutarlo.
 </div>
 <div class="centro">
 
-![Bloques programación Hola Mundo](../assets/images/HolaMundo.png)
+![Bloques programación Hola Mundo](../assets/images/programa-hola-mundo.svg)
 
 </div>
 </div>

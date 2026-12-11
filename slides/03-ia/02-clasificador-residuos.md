@@ -84,7 +84,7 @@ da el USB y la placa se reinicia o los servos tiemblan.
 Para usar el modelo en nuestro programa usamos el bloque `clasificar imagen`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_clasificar_imagen.png" alt="Bloque clasificar imagen">
+<img class="img-bloque" src="../assets/images/bloque-clasificar-imagen.svg" alt="Bloque clasificar imagen">
 </div>
 
 Le damos una **imagen** (la de la cámara, con el bloque `imagen de vídeo`) y nos devuelve la **clase** más probable: **azul** o **amarillo**.
@@ -191,7 +191,7 @@ Construimos el programa y vemos cómo funciona
 
 <div class="centro">
 
-![h:500px Bloques programación Clasificador de residuos](../assets/images/Ejemplo_modelo_imagenes.png)
+![h:500px Bloques programación Clasificador de residuos](../assets/images/programa-modelo-imagen.svg)
 
 </div>
 

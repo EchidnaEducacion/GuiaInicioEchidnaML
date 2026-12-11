@@ -80,7 +80,7 @@ pasillo…).
 Para leer el sensor de luz usamos el bloque `leer sensor luz`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_sensor_luz.png" alt="Bloque leer sensor luz">
+<img class="img-bloque" src="../assets/images/bloque-sensor-luz.svg" alt="Bloque leer sensor luz">
 </div>
 
 - Da valores entre **0** (no hay luz) y **1023** (mucha luz).
@@ -116,7 +116,7 @@ Pulsa la **bandera verde** para ejecutarlo y tapa el sensor con la mano.
 </div>
 <div class="centro">
 
-![Bloques programación interruptor crepuscular](../assets/images/Ejemplo_sensor_luz.png)
+![Bloques programación interruptor crepuscular](../assets/images/programa-sensor-luz.svg)
 
 </div>
 </div>

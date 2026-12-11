@@ -82,7 +82,7 @@ soltamos el botón?
 Para leer el estado de los pulsadores usamos el bloque `¿botón SL pulsado?`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_pulsador.png" alt="Bloque ¿botón pulsado?">
+<img class="img-bloque" src="../assets/images/bloque-pulsador.svg" alt="Bloque ¿botón pulsado?">
 </div>
 
 En el bloque elegimos el pulsador **SL** o **SR**. Devuelve:
@@ -120,7 +120,7 @@ Pulsa la **bandera verde** para ejecutarlo y prueba los dos pulsadores.
 </div>
 <div class="centro">
 
-![Bloques programación pulsadores](../assets/images/Ejemplo_encender_apagar_led_pulsadores.png)
+![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led.svg)
 
 </div>
 </div>
@@ -233,7 +233,7 @@ primer proyecto con una variable.
 </div>
 <div class="centro">
 
-![Bloques programación pulsador con memoria](../assets/images/Ejemplo_pulsador_memoria.png)
+![Bloques programación pulsador con memoria](../assets/images/programa-pulsador-memoria.svg)
 
 </div>
 </div>

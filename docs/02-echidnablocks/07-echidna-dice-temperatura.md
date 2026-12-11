@@ -29,7 +29,7 @@ Vamos a convertir a nuestro echidna en un **hombre del tiempo**: cada vez que pu
 
 Para leer la temperatura usamos el bloque `leer temperatura`, que convierte ese voltaje directamente a grados Celsius (°C):
 
-![Bloque leer temperatura](../assets/images/Bloque_temperatura.png "Bloque leer temperatura"){ .img-bloque }
+![Bloque leer temperatura](../assets/images/bloque-temperatura.svg "Bloque leer temperatura"){ .img-bloque }
 
 Si marcas la casilla que hay junto al bloque, verás la temperatura en el escenario.
 
@@ -39,7 +39,7 @@ Si marcas la casilla que hay junto al bloque, verás la temperatura en el escena
 
 Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este programa, que hace que el echidna diga la temperatura del aula.
 
-![Bloques programación El echidna dice la temperatura](../assets/images/Ejemplo_temperatura.png "Bloques programación El echidna dice la temperatura")
+![Bloques programación El echidna dice la temperatura](../assets/images/programa-dice-temperatura.svg "Bloques programación El echidna dice la temperatura")
 
 Dentro de un bloque `unir` solo caben dos partes: para juntar tres, usamos un `unir` dentro de otro.
 

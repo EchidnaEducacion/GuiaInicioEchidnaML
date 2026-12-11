@@ -29,7 +29,7 @@ Presta atención al conectar los cables: Vcc, GND y señal se indican con los co
 
 Para usar el modelo en nuestro programa usamos el bloque `clasificar imagen`:
 
-![Bloque clasificar imagen](../assets/images/Bloque_clasificar_imagen.png "Bloque clasificar imagen"){ .img-bloque }
+![Bloque clasificar imagen](../assets/images/bloque-clasificar-imagen.svg "Bloque clasificar imagen"){ .img-bloque }
 
 Le damos una **imagen** (en nuestro caso, la de la cámara, con el bloque `imagen de vídeo`) y nos devuelve la **clase** más probable: **azul** o **amarillo**.
 
@@ -76,7 +76,7 @@ Si el modelo se equivoca, volvemos a **2.1 Entrenar**: añadimos más imágenes 
 
 Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el programa:
 
-![Bloques programación Clasificador de residuos](../assets/images/Ejemplo_modelo_imagenes.png "Bloques programación Clasificador de residuos")
+![Bloques programación Clasificador de residuos](../assets/images/programa-modelo-imagen.svg "Bloques programación Clasificador de residuos")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 

@@ -26,7 +26,7 @@ Vamos a convertir la pantalla de EchidnaML en un **Telesketch**, la pizarra mág
 
 Para leer el joystick usamos el bloque `leer joystick`, en el que puedes elegir el eje **x** o el eje **y**:
 
-![Bloque leer joystick](../assets/images/Bloque_joystick.png "Bloque leer joystick"){ .img-bloque }
+![Bloque leer joystick](../assets/images/bloque-joystick.svg "Bloque leer joystick"){ .img-bloque }
 
 <div class="img-text-row" markdown="1">
 ![Valores del joystick](../assets/images/valores_joystick.png "Valores del joystick"){ width="300" }
@@ -42,7 +42,7 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 
 Construye este programa, que mueve el lápiz a izquierda y derecha con el eje **X** de la palanca del joystick.
 
-![Bloques programación Telesketch con el eje X](../assets/images/Ejemplo_Telesketch_eje_x.png "Bloques programación Telesketch con el eje X"){ width="300" }
+![Bloques programación Telesketch con el eje X](../assets/images/programa-telesketch-guia-inicio.svg "Bloques programación Telesketch con el eje X"){ width="300" }
 
 Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 900 y 100 actúan como umbrales.
 

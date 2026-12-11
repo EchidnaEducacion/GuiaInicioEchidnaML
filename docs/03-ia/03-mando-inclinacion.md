@@ -27,7 +27,7 @@ Usaremos el **acelerómetro** de la placa, que mide su inclinación, y el pulsad
 
 Para usar el modelo en nuestro programa usamos el bloque `clasificar números`:
 
-![Bloque clasificar números](../assets/images/Bloque_clasificar_numeros.png "Bloque clasificar números"){ .img-bloque }
+![Bloque clasificar números](../assets/images/bloque-clasificar-numeros.svg "Bloque clasificar números"){ .img-bloque }
 
 Le damos un **conjunto de números separados por comas** y nos devuelve la **clase** más probable; en nuestro caso, **Derecha** o **Izquierda**.
 

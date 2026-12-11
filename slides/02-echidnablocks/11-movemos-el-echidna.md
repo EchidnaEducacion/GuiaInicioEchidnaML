@@ -88,7 +88,7 @@ gravedad.
 Para leer el acelerómetro usamos el bloque `leer acelerómetro`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_acelerometro.png" alt="Bloque leer acelerómetro">
+<img class="img-bloque" src="../assets/images/bloque-acelerometro.svg" alt="Bloque leer acelerómetro">
 </div>
 
 - En **reposo**: alrededor de **0** en X e Y, y de **1** en Z.
@@ -129,7 +129,7 @@ En el **Echidna**, un programa que empieza con la **bandera verde** y mueve el e
 </div>
 <div class="centro">
 
-![height:380px Bloques programación Movemos el echidna con el eje X](../assets/images/Ejemplo_acelerometro_eje_x.png)
+![height:380px Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg)
 
 </div>
 </div>
@@ -235,7 +235,7 @@ Para que pueda saltar mientras camina, usa un **segundo programa** que también 
 </div>
 <div class="centro">
 
-![height:380px Bloques programación Movemos el echidna con salto](../assets/images/Ejemplo_acelerometro.png)
+![height:380px Bloques programación Movemos el echidna con salto](../assets/images/programa-movemos-el-echidna.svg)
 
 </div>
 </div>

@@ -34,7 +34,7 @@ Para controlar el LED RGB usamos el bloque `LED R G B`, en el que damos a cada c
 
 Construye este programa, que cambia el color del LED RGB según la temperatura.
 
-![Bloques programación Termómetro de colores](../assets/images/Ejemplo_temperatura_RGB.png "Bloques programación Termómetro de colores")
+![Bloques programación Termómetro de colores](../assets/images/programa-termometro-rgb.svg "Bloques programación Termómetro de colores")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, abre la explicación y compara.
 
@@ -79,7 +79,7 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
     * **Mezclador de colores:** elige un sensor para cada color del LED RGB (rojo, verde y azul) y mira cómo cambia la mezcla. **Pista:** escala el valor de cada sensor al rango 0–255, como en «Color gradual» (la luz, por ejemplo, va de 0 a 1023).
     * **Todos los colores:** el LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul. **Pista:** empieza con un solo color: crea una variable `R`, dale el valor `0` y, dentro de un `repetir 255`, súmale `1` y ponla en el rojo de `LED R G B`. Para recorrer los demás colores, mete un `repetir` dentro de otro. En este ejemplo del manual, tres `repetir` anidados van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB:
 
-        ![Bloques programación recorrer todos los colores](../assets/images/Ejemplo_RGB_anidados.png "Bloques programación recorrer todos los colores")
+        ![Bloques programación recorrer todos los colores](../assets/images/programa-rgb-anidado.svg "Bloques programación recorrer todos los colores")
 
 ## 3. Reflexionamos
 

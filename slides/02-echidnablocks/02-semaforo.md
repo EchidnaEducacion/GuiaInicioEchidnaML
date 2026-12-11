@@ -93,7 +93,7 @@ las luces de un semáforo de verdad y cuánto dura cada una.
 Para encender y apagar los LED usamos el bloque `encender LED`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_LED.png" alt="Bloque encender LED">
+<img class="img-bloque" src="../assets/images/bloque-led.svg" alt="Bloque encender LED">
 </div>
 
 En el bloque elegimos:
@@ -131,7 +131,7 @@ Pulsa la **bandera verde** para ejecutarlo.
 </div>
 <div class="centro">
 
-![Bloques programación semáforo](../assets/images/Semaforo.png)
+![Bloques programación semáforo](../assets/images/programa-semaforo.svg)
 
 </div>
 </div>
@@ -241,7 +241,7 @@ de empezar si hay muchas placas sonando en el aula.
 </div>
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_zumbador.png" alt="Bloque encender zumbador">
+<img class="img-bloque" src="../assets/images/bloque-zumbador.svg" alt="Bloque encender zumbador">
 </div>
 
 ---

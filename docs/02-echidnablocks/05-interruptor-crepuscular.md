@@ -26,7 +26,7 @@ Vamos a programar un sistema automático similar al de las farolas de la calle: 
 
 Para leer el sensor de luz usamos el bloque `leer sensor luz`:
 
-![Bloque leer sensor luz](../assets/images/Bloque_sensor_luz.png "Bloque leer sensor luz"){ .img-bloque }
+![Bloque leer sensor luz](../assets/images/bloque-sensor-luz.svg "Bloque leer sensor luz"){ .img-bloque }
 
 Nos da valores entre **0** (no hay luz) y **1023** (mucha luz). Si marcas la casilla que hay junto al bloque, verás en el escenario el valor que mide en cada momento.
 
@@ -36,7 +36,7 @@ Nos da valores entre **0** (no hay luz) y **1023** (mucha luz). Si marcas la cas
 
 Construye este programa, que enciende el LED verde cuando hay poca luz.
 
-![Bloques programación interruptor crepuscular](../assets/images/Ejemplo_sensor_luz.png "Bloques programación interruptor crepuscular")
+![Bloques programación interruptor crepuscular](../assets/images/programa-sensor-luz.svg "Bloques programación interruptor crepuscular")
 
 El valor 200 actúa como el **umbral** que define cuándo debe encenderse o apagarse la luz.
 

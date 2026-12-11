@@ -26,7 +26,7 @@ En este primer proyecto haremos que el **LED rojo** de la placa EchidnaBlack2 se
 
 Para encender y apagar los LED usamos el bloque `encender LED`:
 
-![Bloque encender LED](../assets/images/Bloque_LED.png "Bloque encender LED"){ .img-bloque }
+![Bloque encender LED](../assets/images/bloque-led.svg "Bloque encender LED"){ .img-bloque }
 
 En el bloque puedes elegir si quieres **encender** o **apagar** el LED y **qué LED**: verde, naranja o rojo.
 
@@ -40,7 +40,7 @@ Construye el siguiente código arrastrando los bloques a tu área de trabajo:
 
 === "Programa"
 
-    ![Bloques programación Hola Mundo](../assets/images/HolaMundo.png "Bloques programación Hola Mundo")
+    ![Bloques programación Hola Mundo](../assets/images/programa-hola-mundo.svg "Bloques programación Hola Mundo")
 
 === "Paso a paso"
 

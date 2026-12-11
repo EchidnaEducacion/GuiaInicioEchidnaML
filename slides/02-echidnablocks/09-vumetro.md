@@ -81,7 +81,7 @@ de música, aplicaciones de grabación, karaokes…).
 Para leer el micrófono usamos el bloque `leer micrófono`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_microfono.png" alt="Bloque leer micrófono">
+<img class="img-bloque" src="../assets/images/bloque-microfono.svg" alt="Bloque leer micrófono">
 </div>
 
 - Da valores entre **0** y **1023**.
@@ -117,7 +117,7 @@ Pulsa la **bandera verde** y prueba en silencio, hablando y dando una palmada.
 </div>
 <div class="centro">
 
-![Bloques programación Vúmetro](../assets/images/Ejemplo_vumetro.png)
+![Bloques programación Vúmetro](../assets/images/programa-vumetro.svg)
 
 </div>
 </div>
@@ -196,7 +196,7 @@ Usa esa media en los condicionales.
 </div>
 <div class="centro">
 
-![height:480px Programa del vúmetro con media](../assets/images/Ejemplo_Vumetro-media.png)
+![height:480px Programa del vúmetro con media](../assets/images/programa-vumetro-media-sonido.svg)
 
 </div>
 </div>

@@ -26,7 +26,7 @@ Vamos a convertir la placa en un **mando de videojuego**: al **inclinar la placa
 
 Para leer el acelerómetro usamos el bloque `leer acelerómetro`, en el que puedes elegir el eje **x**, **y** o **z**:
 
-![Bloque leer acelerómetro](../assets/images/Bloque_acelerometro.png "Bloque leer acelerómetro"){ .img-bloque }
+![Bloque leer acelerómetro](../assets/images/bloque-acelerometro.svg "Bloque leer acelerómetro"){ .img-bloque }
 
 Estos son los valores que nos da:
 
@@ -40,7 +40,7 @@ Estos son los valores que nos da:
 
 Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este programa, que mueve el echidna a izquierda y derecha al inclinar la placa.
 
-![Bloques programación Movemos el echidna con el eje X](../assets/images/Ejemplo_acelerometro_eje_x.png "Bloques programación Movemos el echidna con el eje X"){ width="400" }
+![Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg "Bloques programación Movemos el echidna con el eje X"){ width="400" }
 
 Con la placa plana, el eje x da valores cercanos a 0. Los valores 0,5 y -0,5 actúan como umbrales.
 
@@ -82,7 +82,7 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
         Para saltar, el echidna sube 50 pasos (10 veces 5) y vuelve a bajar. Este es el programa completo, con los dos hilos:
 
-        ![Bloques programación Movemos el echidna con salto](../assets/images/Ejemplo_acelerometro.png "Bloques programación Movemos el echidna con salto")
+        ![Bloques programación Movemos el echidna con salto](../assets/images/programa-movemos-el-echidna.svg "Bloques programación Movemos el echidna con salto")
 
 ### 2.3 Crea
 

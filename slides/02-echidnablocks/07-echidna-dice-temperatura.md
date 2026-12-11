@@ -89,7 +89,7 @@ aula? Apuntad las estimaciones y comparadlas con lo que diga el echidna.
 Para leer la temperatura usamos el bloque `leer temperatura`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_temperatura.png" alt="Bloque leer temperatura">
+<img class="img-bloque" src="../assets/images/bloque-temperatura.svg" alt="Bloque leer temperatura">
 </div>
 
 - Convierte el voltaje del sensor directamente a **grados Celsius** (°C).
@@ -119,7 +119,7 @@ Usa el personaje **Echidna** del escenario y construye este programa:
 
 <div class="centro">
 
-![w:1100 Bloques programación El echidna dice la temperatura](../assets/images/Ejemplo_temperatura.png)
+![w:1100 Bloques programación El echidna dice la temperatura](../assets/images/programa-dice-temperatura.svg)
 
 </div>
 

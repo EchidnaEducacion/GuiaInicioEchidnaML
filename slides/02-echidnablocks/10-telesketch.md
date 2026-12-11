@@ -79,7 +79,7 @@ dibuja una diagonal con dos ruedas? ¿Y con nuestro joystick?
 Para leer el joystick usamos el bloque `leer joystick`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_joystick.png" alt="Bloque leer joystick">
+<img class="img-bloque" src="../assets/images/bloque-joystick.svg" alt="Bloque leer joystick">
 </div>
 
 - Puedes elegir el eje **x** (horizontal) o el eje **y** (vertical).
@@ -142,7 +142,7 @@ Si la palanca está desplazada a un lado, el objeto **apunta** en esa dirección
 </div>
 <div class="centro">
 
-![Bloques programación Telesketch con el eje X](../assets/images/Ejemplo_Telesketch_eje_x.png)
+![Bloques programación Telesketch con el eje X](../assets/images/programa-telesketch-guia-inicio.svg)
 
 </div>
 </div>
