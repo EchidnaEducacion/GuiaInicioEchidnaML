@@ -184,8 +184,10 @@ alumnado que empiezan con la placa.
       95 mm (bloques) de alto; en las diapositivas, `tema-echidna.css`
       amplía los bloques y hace que los programas ocupen el hueco
       disponible.
-    - **Excepción**: `Bloque_LED_RGB_naranja.png` sigue en PNG hasta que
-      exista en Rgraficos.
+    - **Solo lo compartido**: Rgraficos guarda los recursos que usan
+      varios repositorios. Lo que solo usa esta guía (por ejemplo, los
+      bloques sueltos de las Ayudas de las diapositivas, `AyudaHolaMundo.png`
+      y `AyudaTimbre.png`) se queda aquí.
 - **Pseudocódigo** (`SI ... / SI NO ...` y `-->`): siempre en bloque de
   código con ``` ``` ```, 4 espacios por nivel.
 - Los marcadores provisionales en mayúsculas (`IMAGEN LUPA ...`,
