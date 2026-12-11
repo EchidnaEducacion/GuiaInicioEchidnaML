@@ -84,7 +84,7 @@ R, G y B vienen del inglés: Red, Green y Blue.
 Para controlar el LED RGB usamos el bloque `LED R G B`:
 
 <div class="centro">
-<img class="img-bloque" src="../assets/images/Bloque_LED_RGB_naranja.png" alt="Bloque LED R G B con el naranja Echidna">
+<img class="img-bloque" src="../assets/images/bloque-led-rgb-naranja.svg" alt="Bloque LED R G B con el naranja Echidna">
 </div>
 
 - Cada color va de **0** (apagado) a **255** (máxima intensidad).

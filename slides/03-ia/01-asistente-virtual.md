@@ -188,7 +188,7 @@ Pulsa la **bandera verde** para ejecutarlo.
 </div>
 <div class="centro">
 
-![Bloques programación Asistente virtual](../assets/images/modelo_texto_EchidnaBlocks.png)
+![Bloques programación Asistente virtual](../assets/images/programa-modelo-texto.svg)
 
 </div>
 </div>

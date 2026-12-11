@@ -71,11 +71,11 @@ Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el progr
 
 El primero lee continuamente el **acelerómetro** y guarda los ejes X e Y en las variables `acelX` y `acelY`. También guarda en `Confianza` y `Sentido` la confianza y la clase que da el modelo, para verlas en el escenario mientras inclinamos la placa:
 
-![Lectura del acelerómetro](../assets/images/LMLModeloNumeros-ValoresAcel.png "Lectura del acelerómetro")
+![Lectura del acelerómetro](../assets/images/programa-modelo-numeros-1.svg "Lectura del acelerómetro")
 
 El segundo mueve el echidna según la clase:
 
-![Bloques programación Mando de inclinación](../assets/images/NumerosEchidnaBlocks.png "Bloques programación Mando de inclinación")
+![Bloques programación Mando de inclinación](../assets/images/programa-modelo-numeros-2.svg "Bloques programación Mando de inclinación")
 
 El modelo clasifica los dos valores del acelerómetro a la vez: el bloque `unir` los junta separados por una coma.
 

@@ -75,7 +75,7 @@ Si el modelo se equivoca o la confianza es baja, volvemos a **2.1 Entrenar**: re
 
 Cuando el modelo funcione bien, abrimos **EchidnaBlocks** y construimos el programa con los bloques de LearningML y los de la placa:
 
-![Bloques programación Asistente virtual](../assets/images/modelo_texto_EchidnaBlocks.png "Bloques programación Asistente virtual")
+![Bloques programación Asistente virtual](../assets/images/programa-modelo-texto.svg "Bloques programación Asistente virtual")
 
 **Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
 

@@ -185,7 +185,7 @@ También guarda la confianza y la clase en `Confianza` y `Sentido`, para verlas 
 </div>
 <div class="centro">
 
-![Lectura del acelerómetro](../assets/images/LMLModeloNumeros-ValoresAcel.png)
+![Lectura del acelerómetro](../assets/images/programa-modelo-numeros-1.svg)
 
 </div>
 </div>
@@ -196,7 +196,7 @@ También guarda la confianza y la clase en `Confianza` y `Sentido`, para verlas 
 
 <div class="centro">
 
-![h:480px Bloques programación Mando de inclinación](../assets/images/NumerosEchidnaBlocks.png)
+![h:480px Bloques programación Mando de inclinación](../assets/images/programa-modelo-numeros-2.svg)
 
 </div>
 
