@@ -196,7 +196,7 @@ También guarda la confianza y la clase en `Confianza` y `Sentido`, para verlas 
 
 <div class="centro">
 
-![h:480px Bloques programación Mando de inclinación](../assets/images/programa-modelo-numeros-2.svg)
+![Bloques programación Mando de inclinación](../assets/images/programa-modelo-numeros-2.svg)
 
 </div>
 

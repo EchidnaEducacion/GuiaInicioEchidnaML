@@ -217,8 +217,8 @@ Sustituye el LED verde por el **LED RGB** para que ilumine más:
 </div>
 
 <div class="centro" style="display: flex; justify-content: center; gap: 32px;">
-<img src="../assets/images/bloque-led-rgb-blanco.svg" alt="Bloque LED R G B a 255 255 255" style="zoom: 1.1;">
-<img src="../assets/images/bloque-led-rgb-apagado.svg" alt="Bloque LED R G B a 0 0 0" style="zoom: 1.1;">
+<img src="../assets/images/bloque-led-rgb-blanco.svg" alt="Bloque LED R G B a 255 255 255" style="zoom: 1.47;">
+<img src="../assets/images/bloque-led-rgb-apagado.svg" alt="Bloque LED R G B a 0 0 0" style="zoom: 1.47;">
 </div>
 
 <!--
