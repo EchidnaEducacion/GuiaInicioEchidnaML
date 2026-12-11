@@ -47,7 +47,7 @@ Dentro de un bloque `unir` solo caben dos partes: para juntar tres, usamos un `u
 
 ??? explicacion "Ver cómo funciona"
 
-    El programa empieza al pulsar la tecla **t**: el echidna dice durante 2 segundos una frase formada con el bloque `unir`, que junta tres partes: el texto "Hola, ahora hace una temperatura de ", el valor del sensor y el símbolo "ºC".
+    El programa empieza al pulsar la tecla **t**: el echidna dice durante 2 segundos una frase formada con el bloque `unir`, que junta tres partes: el texto "Hola, hace una temperatura de ", el valor del sensor y el símbolo "ºC".
 
     ```
     CUANDO se pulsa la tecla t:

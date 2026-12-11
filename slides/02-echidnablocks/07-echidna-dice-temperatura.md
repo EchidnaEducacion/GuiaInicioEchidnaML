@@ -126,7 +126,7 @@ Usa el personaje **Echidna** del escenario y construye este programa:
 Pulsa la tecla **t** para ejecutarlo.
 
 <!--
-El texto «Hola, ahora hace una temperatura de » lleva un espacio al
+El texto «Hola, hace una temperatura de » lleva un espacio al
 final; sin él, el número sale pegado a «de».
 -->
 
