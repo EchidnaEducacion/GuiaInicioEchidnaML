@@ -113,12 +113,10 @@ alumnado que empiezan con la placa.
   presenta **un único bloque**, el del componente que introduce el proyecto
   (en Timbre, el zumbador y no los pulsadores): una frase con el nombre
   del bloque entre comillas invertidas, su imagen
-  `![Bloque ...](../assets/images/Bloque_*.png "Bloque ..."){ .img-bloque }`
-  y sus opciones o valores. Imagen y explicación salen del apartado
-  «BLOQUE DE PROGRAMACIÓN» del manual. Todas las `Bloque_*.png` están
-  recortadas y a la misma escala (la x del texto mide 12 px) para que
-  `.img-bloque` las muestre con el texto del mismo tamaño; respeta esa
-  escala al añadir una nueva.
+  `![Bloque ...](../assets/images/bloque-*.svg "Bloque ..."){ .img-bloque }`
+  y sus opciones o valores. La explicación sale del apartado «BLOQUE DE
+  PROGRAMACIÓN» del manual y la imagen, de Rgraficos (ver «Programas y
+  bloques de EchidnaML»).
 - **Estructura por secciones**: `1. Introducción` (`docs/01-introduccion.md`),
   `2. Proyectos con EchidnaBlocks` (`docs/02-echidnablocks/`),
   `3. Proyectos con IA` (`docs/03-ia/`, proyectos con LearningML) y
@@ -163,6 +161,31 @@ alumnado que empiezan con la placa.
   `=== "Programa"` con la captura y `=== "Paso a paso"` con el GIF, con el
   contenido sangrado 4 espacios; en el PDF las pestañas no se ven y solo
   sale la captura.
+- **Programas y bloques de EchidnaML**: no son capturas de pantalla. Son
+  SVG generados en el repositorio Rgraficos
+  (<https://github.com/EchidnaEducacion/Rgraficos>, en local
+  `../Rgraficos`) a partir de los `.sb3`: `programa-*.svg` (un programa) y
+  `bloque-*.svg` (un bloque suelto), todos a escala 1:1 con EchidnaML, con
+  el texto convertido en trazos y fondo transparente. No se editan ni se
+  recortan aquí: si falta uno o está mal, se corrige en Rgraficos y se
+  vuelve a copiar con su script (`scripts/sustituir-imagenes.mjs`, con la
+  correspondencia en `sustituciones/guia-inicio.tsv`).
+    - **Variantes**: 2.10 Telesketch y 2.11 Movemos el echidna usan la
+      variante de la guía (`programa-*-guia-inicio.svg`, el ejemplo solo con
+      el eje X), distinta del ejemplo de EchidnaML.
+    - **Programas con dos hilos**: una sola imagen con los dos.
+    - **Tamaño**: como están todos a la misma escala, el texto de los
+      bloques mide igual en todas las imágenes. No les pongas
+      `{ width="N" }` en la guía ni `w:`/`height:` en las diapositivas
+      salvo que haga falta (por ejemplo, un programa muy ancho). En la web
+      se ven a su tamaño (`.img-bloque` sin reducir); en el PDF,
+      `scripts/build_pdf.py` los dibuja a 0,211 mm por unidad y solo
+      reduce los que no caben en 170 mm de ancho y 130 mm (programas) o
+      95 mm (bloques) de alto; en las diapositivas, `tema-echidna.css`
+      amplía los bloques y hace que los programas ocupen el hueco
+      disponible.
+    - **Excepción**: `Bloque_LED_RGB_naranja.png` sigue en PNG hasta que
+      exista en Rgraficos.
 - **Pseudocódigo** (`SI ... / SI NO ...` y `-->`): siempre en bloque de
   código con ``` ``` ```, 4 espacios por nivel.
 - Los marcadores provisionales en mayúsculas (`IMAGEN LUPA ...`,
