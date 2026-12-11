@@ -117,6 +117,13 @@
   border-radius: 0;
 }
 
+/* Los bloques en SVG de Rgraficos están a escala 1:1 con EchidnaML (las PNG
+   antiguas eran 4/3 más grandes): sin reducir, su texto mide lo mismo que
+   el de los programas. */
+.md-typeset img.img-bloque[src$=".svg"] {
+  zoom: 1;
+}
+
 /* Imagen de cabecera de cada proyecto (600x300): decorativa, no debe
    ocupar la primera pantalla entera. */
 .md-typeset img.img-cabecera {

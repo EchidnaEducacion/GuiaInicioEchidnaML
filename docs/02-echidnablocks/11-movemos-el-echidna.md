@@ -40,7 +40,7 @@ Estos son los valores que nos da:
 
 Usaremos el personaje de **Echidna** que aparece en el escenario. Construye este programa, que mueve el echidna a izquierda y derecha al inclinar la placa.
 
-![Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg "Bloques programación Movemos el echidna con el eje X"){ width="400" }
+![Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg "Bloques programación Movemos el echidna con el eje X")
 
 Con la placa plana, el eje x da valores cercanos a 0. Los valores 0,5 y -0,5 actúan como umbrales.
 

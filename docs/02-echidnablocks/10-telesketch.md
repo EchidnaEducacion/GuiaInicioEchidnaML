@@ -42,7 +42,7 @@ En **reposo**, el joystick da valores alrededor de **512** en los dos ejes. En e
 
 Construye este programa, que mueve el lápiz a izquierda y derecha con el eje **X** de la palanca del joystick.
 
-![Bloques programación Telesketch con el eje X](../assets/images/programa-telesketch-guia-inicio.svg "Bloques programación Telesketch con el eje X"){ width="300" }
+![Bloques programación Telesketch con el eje X](../assets/images/programa-telesketch-guia-inicio.svg "Bloques programación Telesketch con el eje X")
 
 Con la palanca en reposo, el joystick da valores alrededor de 512. Los valores 900 y 100 actúan como umbrales.
 

@@ -304,6 +304,18 @@ section.subseccion p { font-size: 34px; color: var(--suave); }
    todos los bloques se vea del mismo tamaño al proyectar. */
 img.img-bloque { zoom: 1.6; }
 
+/* Bloques y programas en SVG de Rgraficos (escala 1:1 con EchidnaML): los
+   bloques, 4/3 más grandes que las PNG antiguas para que midan igual; los
+   programas sin tamaño propio ocupan todo el hueco disponible. */
+img.img-bloque[src$=".svg"] { zoom: 2.13; }
+
+.dos-columnas img[src*="programa-"]:not([style]),
+.centro img[src*="programa-"]:not([style]) {
+  width: 100%;
+  height: 470px;
+  object-fit: contain;
+}
+
 /* Recuadro de Pista en Mejóralo. */
 .pista {
   border-left: 8px solid var(--echidna-orange);

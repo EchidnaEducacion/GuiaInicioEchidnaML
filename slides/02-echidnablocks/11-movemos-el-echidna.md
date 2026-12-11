@@ -129,7 +129,7 @@ En el **Echidna**, un programa que empieza con la **bandera verde** y mueve el e
 </div>
 <div class="centro">
 
-![height:380px Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg)
+![Bloques programación Movemos el echidna con el eje X](../assets/images/programa-movemos-el-echidna-guia-inicio.svg)
 
 </div>
 </div>
@@ -235,7 +235,7 @@ Para que pueda saltar mientras camina, usa un **segundo programa** que también 
 </div>
 <div class="centro">
 
-![height:380px Bloques programación Movemos el echidna con salto](../assets/images/programa-movemos-el-echidna.svg)
+![Bloques programación Movemos el echidna con salto](../assets/images/programa-movemos-el-echidna.svg)
 
 </div>
 </div>

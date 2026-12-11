@@ -16,8 +16,9 @@ páginas quedan un nivel más abajo. Así el índice y los marcadores del PDF
 reflejan la estructura real del recurso.
 """
 
+import re
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin, urlparse
 
 from lxml import html as lxml_html
 from weasyprint import CSS, HTML
@@ -36,6 +37,25 @@ PRINT_CSS_PATH = Path(__file__).resolve().parent / "print.css"
 OUTPUT_PATH = SITE_DIR / "proyectos-inicio-echidnaml.pdf"
 
 MAX_TOC_DEPTH = 1
+
+# Programas y bloques en SVG de Rgraficos (programa-*.svg, bloque-*.svg): todos
+# están a la misma escala (1 unidad = 1 unidad de bloque de EchidnaML), así que
+# se dibujan a MM_POR_UNIDAD para que el texto de los bloques mida lo mismo en
+# todo el PDF (0,211 mm es lo que daban los bloques PNG antiguos a 160 dpi).
+# Solo se reducen los que no caben en ANCHO_MAX_MM x el alto máximo: 130 mm
+# para los programas (con 95 mm, la mitad salían reducidos y con el texto
+# pequeño) y 95 mm, como el resto de imágenes, para los bloques.
+MM_POR_UNIDAD = 0.211
+ANCHO_MAX_MM = 170
+ALTO_MAX_MM = {"programa": 130, "bloque": 95}
+PROGRAMA_O_BLOQUE = re.compile(r"^(programa|bloque)-[a-z0-9-]+\.svg$")
+
+
+def tamano_svg(ruta):
+    cabecera = ruta.read_text(encoding="utf-8")[:1000]
+    ancho = re.search(r'<svg[^>]* width="([\d.]+)"', cabecera)
+    alto = re.search(r'<svg[^>]* height="([\d.]+)"', cabecera)
+    return float(ancho.group(1)), float(alto.group(1))
 
 
 def shift_headings(article, shift):
@@ -77,6 +97,15 @@ def render_page(depth, md_path, url_to_id):
         # `width` de <img> y usa el tamaño nativo de la imagen. Lo pasamos a
         # estilo en línea para que el PDF mida lo mismo que la web.
         img.set("style", f"width: {img.get('width')}px; height: auto;")
+
+    for img in article.xpath(".//img[@src]"):
+        ruta = Path(unquote(urlparse(img.get("src")).path))
+        if not PROGRAMA_O_BLOQUE.match(ruta.name):
+            continue
+        ancho, alto = tamano_svg(ruta)
+        alto_max = ALTO_MAX_MM[ruta.name.split("-", 1)[0]]
+        escala = min(MM_POR_UNIDAD, ANCHO_MAX_MM / ancho, alto_max / alto)
+        img.set("style", f"width: {ancho * escala:.1f}mm; height: auto; max-height: none;")
 
     for img in article.xpath(".//p/img[contains(concat(' ', @class, ' '), ' img-bloque ')]"):
         # La frase que presenta un bloque, su imagen y la explicación que la
