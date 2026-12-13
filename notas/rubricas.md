@@ -62,7 +62,38 @@ gradúa en tres columnas: **Sé explicarlo / hacerlo**, **Con ayuda** y **Todav�
 - **Solo lo que se ve en el proyecto.** Bloques entre comillas invertidas y términos clave en
   **negrita**, como en el 1.1. Sin emojis.
 
+### Cómo se relacionan las tres partes
+
+Objetivos, «Comprueba lo que sabes» y «Qué he aprendido» son tres momentos del mismo recorrido:
+lo que se va a aprender, la comprobación y la vuelta a lo aprendido.
+
+- **Objetivos (1.1): qué se aprende.** Son el punto de partida. Las otras dos partes se miden
+  contra ellos.
+- **Comprueba lo que sabes (3.1; 4.1 en IA): cómo se comprueba.** Cuatro preguntas sobre el
+  proyecto, con su «Compruébalo» para que el alumnado vea la respuesta en la placa o en el
+  programa. No van una por objetivo ni en su orden, pero entre todas las preguntas y el
+  «Compruébalo» tienen que cubrir todos los objetivos.
+- **Qué he aprendido: la vuelta a los objetivos.** Una fila por objetivo, en el orden del 1.1,
+  que se pueda comprobar con al menos una pregunta o con el «Compruébalo». La fila nombra el
+  objetivo, no la respuesta de la pregunta.
+
+Por eso, en cada proyecto:
+
+- **Cada objetivo tiene una fila** y **cada fila, al menos una pregunta** que la compruebe (o el
+  «Compruébalo»).
+- **Una fila sin pregunta** es una duda: o se cambia una pregunta o se indica de dónde sale
+  (Compruébalo, Mejóralo).
+- **Una pregunta sin objetivo** también es una duda: o falta un objetivo en el 1.1 o la pregunta
+  no hace falta.
+
 ### Ejemplo: 2.1 Hola Mundo
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué ocurre si quitamos el bloque `por siempre`?
+* P2. ¿Y si quitamos el último bloque `esperar`?
+* P3. ¿Qué cambiarías para que parpadee el LED **verde**?
+* P4. ¿Qué es una **programación cíclica**?
 
 | Objetivo del 1.1 | Fila de «Qué he aprendido» |
 |---|---|
@@ -77,8 +108,8 @@ se comprueba con las preguntas 1 y 4.
 
 ## Propuesta por proyecto
 
-En cada proyecto: finalidad, objetivos del 1.1 (literales), filas actuales, propuesta con la
-pregunta que la comprueba (P1… son las preguntas de «Comprueba lo que sabes») y dudas.
+En cada proyecto: finalidad, objetivos del 1.1 (literales), preguntas de «Comprueba lo que
+sabes» (literales, P1…), filas actuales, propuesta con la pregunta que la comprueba y dudas.
 
 ### 2.2 Semáforo
 
@@ -90,6 +121,13 @@ ciclo sin parar.
 * A diseñar **secuencias temporizadas** (eventos que ocurren en un orden y tiempo exactos).
 * A controlar múltiples componentes digitales (LED) de forma coordinada.
 * A estructurar un ciclo de estados infinito (**programación cíclica**).
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Cuánto dura un ciclo completo del semáforo?
+* P2. ¿Qué ocurre si quitamos el bloque `apagar LED verde`?
+* P3. ¿Qué cambiarías para que el rojo dure el **doble**?
+* P4. ¿Qué es una **secuencia temporizada**?
 
 **Ahora:**
 
@@ -126,6 +164,13 @@ ciclo sin parar.
 * A utilizar **condicionales anidados** (`si ... si no` y dentro otro `si`).
 * A controlar el estado de un actuador (LED) mediante eventos físicos (pulsaciones).
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. En este proyecto, ¿cuál es la **entrada** y cuál la **salida**?
+* P2. ¿Qué devuelve `¿botón SR pulsado?` si no pulsamos el botón?
+* P3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
+* P4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
+
 **Ahora:**
 
 * Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
@@ -160,6 +205,13 @@ ciclo sin parar.
 * A usar el condicional **`si ... si no`** para que el zumbador suene solo mientras el pulsador
   está presionado.
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué ocurre si quitamos el bloque `apagar zumbador` del `si no`?
+* P2. ¿Cómo bajamos el **volumen** del zumbador?
+* P3. ¿Qué cambiarías para que el timbre funcione con el pulsador **SR**?
+* P4. ¿En qué se diferencia este timbre del **interruptor de luz** (2.3)?
+
 **Ahora:**
 
 * Sé hacer que el zumbador suene con un pulsador y cambiar qué pulsador lo activa.
@@ -191,6 +243,13 @@ cuando hay luz.
 * A usar un **operador de comparación** (`<`) para que el condicional `si ... si no` decida a
   partir de la lectura de un sensor.
 * A trabajar con **umbrales numéricos** para definir estados (día/noche).
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué valor da el sensor con **mucha luz**? ¿Y a **oscuras**?
+* P2. ¿Qué pasa si subimos el umbral a `800`?
+* P3. ¿Qué ocurre si cambiamos `<` por `>`?
+* P4. ¿Qué es un **umbral**?
 
 **Ahora:**
 
@@ -225,6 +284,13 @@ tocarla, directamente o con un objeto conductor.
 * A entender cómo funciona un **circuito cerrado** a través de nuestro propio cuerpo.
 * A reproducir notas musicales y sonidos desde el software.
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Por qué hay que llevar la **pulsera** conectada a MkMk I/O?
+* P2. ¿Qué objetos funcionan como tecla? ¿Cuáles no?
+* P3. ¿Qué pasa si mantienes el dedo sobre la fruta?
+* P4. ¿Qué ocurre si cambiamos la nota `60` por `72`?
+
 **Ahora:**
 
 * Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
@@ -257,6 +323,13 @@ el sensor de la placa.
 * A iniciar un programa al **pulsar una tecla** del ordenador.
 * A **unir textos** y valores de un sensor para construir una frase.
 * A hacer que un personaje **diga** mensajes en un bocadillo.
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿En qué unidad da la temperatura el bloque `leer temperatura`?
+* P2. ¿Por qué usamos un `unir` dentro de otro?
+* P3. ¿Qué pasa si quitamos el espacio del final de «…temperatura de »?
+* P4. ¿Qué cambiarías para que el programa empiece con la **bandera verde**?
 
 **Ahora:**
 
@@ -293,6 +366,13 @@ agradable y rojo si hace calor.
 * A usar un condicional `si ... si no` **dentro de otro** para distinguir tres zonas de
   temperatura.
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué valores pondrías en `LED R G B` para encender el LED en **rojo**?
+* P2. ¿De qué color se enciende con **22 °C**? ¿Y con **30 °C**?
+* P3. ¿Por qué hay un `si ... si no` dentro de otro?
+* P4. ¿Qué pasa si pones los tres colores a `255`? ¿Y a `0`?
+
 **Ahora:**
 
 * Sé poner los valores de `LED R G B` para conseguir rojo, blanco o apagado.
@@ -327,6 +407,13 @@ el naranja; con mucho ruido, los tres.
   ruido).
 * A entender por qué algunas señales, como el sonido, **cambian constantemente**.
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué LED se encienden si el micrófono da **35**? ¿Y **50**?
+* P2. ¿Por qué los LED **parpadean** aunque el ruido sea constante?
+* P3. ¿Cómo se calcula la **media** de 10 lecturas?
+* P4. ¿Qué pasa si subimos los umbrales a `200` y `500`?
+
 **Ahora:**
 
 * Sé leer la intensidad del sonido con el micrófono y explicar cómo se calcula la media de
@@ -360,6 +447,13 @@ de dos ruedas.
 * A combinar varios condicionales `si` con **umbrales** (`>` y `<`) para detectar hacia dónde
   movemos la palanca.
 * A mover un objeto por el escenario usando **direcciones** y **coordenadas**.
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué valores da el joystick en **reposo**?
+* P2. ¿Qué valor da el eje **x** con la palanca a la **izquierda**?
+* P3. ¿Por qué usamos los umbrales **900** y **100**, y no 512?
+* P4. ¿Qué pasa si quitamos el bloque `bajar lápiz`?
 
 **Ahora:**
 
@@ -400,6 +494,13 @@ al levantarla de golpe, salta.
 * A animar un personaje cambiando de **disfraz**.
 * A ejecutar dos programas a la vez usando **dos hilos** de ejecución (en el Mejóralo 3).
 
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué valor da el eje **x** con la placa plana?
+* P2. ¿Qué pasa si inclinas la placa **muy poco**?
+* P3. ¿Qué pasa si quitamos el bloque `siguiente disfraz`?
+* P4. ¿Qué cambiarías para que el echidna camine **más deprisa**?
+
 **Ahora:**
 
 * Sé explicar qué pasa si inclino poco la placa y por qué.
@@ -439,6 +540,13 @@ modelo de texto entrenado en LearningML.
 * A usar la **confianza** del modelo para decidir si nos fiamos de su respuesta.
 * A usar el modelo en EchidnaBlocks para controlar la placa.
 
+**Comprueba lo que sabes (4.1):**
+
+* P1. ¿Qué es una **clase**? ¿Y un **ejemplo**?
+* P2. ¿Por qué probamos el modelo con frases que **no** están en los ejemplos?
+* P3. ¿Qué hacemos si el modelo se equivoca o la confianza es baja?
+* P4. Escribes «Ya es de día» y el modelo la clasifica como **Apaga** con un **55 %** de confianza. ¿Qué hace el programa?
+
 **Ahora:**
 
 * Sé entrenar en LearningML un modelo que clasifica frases en **Enciende** y **Apaga**.
@@ -470,6 +578,13 @@ amarillo o al azul, encienda el LED RGB de ese color y abra la tapa con un servo
 * A preparar buenas **imágenes de entrenamiento** para cada **clase**.
 * A usar la **cámara** (webcam) en EchidnaBlocks para clasificar lo que ve.
 * A mover un **servomotor de posición** a un ángulo concreto.
+
+**Comprueba lo que sabes (4.1):**
+
+* P1. ¿Por qué conviene añadir **muchas imágenes distintas** a cada clase?
+* P2. Enseñas tu **mano** a la cámara y pulsas espacio. ¿Qué ocurre?
+* P3. ¿Por qué probamos el modelo con residuos que **no** usamos al entrenar?
+* P4. ¿Qué ángulo cierra las tapas? ¿Y cuál las abre?
 
 **Ahora:**
 
@@ -503,6 +618,13 @@ entrenado con los valores del acelerómetro.
 * A introducir ejemplos con **varias columnas** (en nuestro caso, los ejes X e Y del
   acelerómetro).
 * A usar el modelo en EchidnaBlocks para controlar un personaje.
+
+**Comprueba lo que sabes (4.1):**
+
+* P1. ¿Por qué el modelo tiene **2 columnas**?
+* P2. ¿Qué valores da el eje X al inclinar la placa a la **izquierda**? ¿Y a la **derecha**?
+* P3. Inclinas la placa a la **derecha** y mantienes pulsado **SL** durante **2&nbsp;segundos**. ¿Cuántos pasos se mueve el echidna?
+* P4. ¿Qué diferencia hay con **2.11 Movemos el echidna**, que también usa el acelerómetro?
 
 **Ahora:**
 
