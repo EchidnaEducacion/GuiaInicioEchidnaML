@@ -7,6 +7,8 @@ Borrador para revisar. No forma parte de la guía ni se publica.
 - Piloto publicado en 2.1 Hola Mundo (guía y diapositivas): tablas en «He conseguido» y «Qué he
   aprendido».
 - 2.3 Interruptor de luz rehecho y aplicado en la guía y las diapositivas (13/12/2026).
+- Nuevo orden (13/12/2026): 2.5 El echidna dice la temperatura, 2.6 Interruptor crepuscular,
+  2.7 Piano de frutas.
 - **Vamos por aquí:** revisar aquí las filas de «Qué he aprendido» de 2.2 a 3.3. Sin aplicar.
 - Después: ver «Al aplicar», al final.
 
@@ -21,12 +23,13 @@ en «Decisión» antes de aplicar.
   guía (13/12/2026); quedan pendientes en su apartado. Decisión: aplicada.
 - **2.4 Timbre.** La fila 3 sustituye a «qué pasa si quito `apagar zumbador`», como en el Hola
   Mundo: ¿de acuerdo con la nueva redacción? Decisión: pendiente.
-- **2.5 Interruptor crepuscular.** Ninguna pregunta pide explicar el sistema automático: ¿basta
+- **2.5 El echidna dice la temperatura.** La fila «decir en un bocadillo» es sencilla y casi
+  está dentro de la de unir textos: ¿se mantiene o se juntan? Además, su Crea usa el sensor de
+  luz y compara con `>`, que ahora llegan en el 2.6. Decisión: pendiente.
+- **2.6 Interruptor crepuscular.** Ninguna pregunta pide explicar el sistema automático: ¿basta
   con el Compruébalo (tapar el sensor)? Decisión: pendiente.
-- **2.6 Piano de frutas.** El objetivo del circuito cerrado dice «entender» y la fila lo
+- **2.7 Piano de frutas.** El objetivo del circuito cerrado dice «entender» y la fila lo
   concreta en «explicar»: ¿de acuerdo? Decisión: pendiente.
-- **2.7 El echidna dice la temperatura.** La fila «decir en un bocadillo» es sencilla y casi
-  está dentro de la de unir textos: ¿se mantiene o se juntan? Decisión: pendiente.
 - **2.8 Termómetro de colores.** Las filas de mezclar e intensidad se apoyan en la misma
   pregunta (P4) y ninguna pide un color mezclado: ¿se cambia alguna pregunta? Decisión:
   pendiente.
@@ -268,103 +271,7 @@ evocación.
 - La fila 3 sustituye a «qué pasa si quito `apagar zumbador`» (respuesta de P1), el mismo caso
   que el contraejemplo del Hola Mundo.
 
-### 2.5 Interruptor crepuscular
-
-**Finalidad:** como una farola: el LED verde se enciende solo cuando baja la luz y se apaga
-cuando hay luz.
-
-#### Cómo está
-
-**Objetivos (1.1):**
-
-* A programar un **sistema automático** que reaccione al entorno.
-* A utilizar el **sensor de luz (LDR)** para medir la iluminación ambiental.
-* A usar un **operador de comparación** (`<`) para que el condicional `si ... si no` decida a
-  partir de la lectura de un sensor.
-* A trabajar con **umbrales numéricos** para definir estados (día/noche).
-
-**Comprueba lo que sabes (3.1):**
-
-* P1. ¿Qué valor da el sensor con **mucha luz**? ¿Y a **oscuras**?
-* P2. ¿Qué pasa si subimos el umbral a `800`?
-* P3. ¿Qué ocurre si cambiamos `<` por `>`?
-* P4. ¿Qué es un **umbral**?
-
-**Qué he aprendido (3.3):**
-
-* Sé explicar por qué el LED se enciende solo, sin tocar la placa.
-* Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
-* Sé explicar qué pasa si cambio `<` por `>` en la condición.
-* Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
-
-#### Nueva propuesta
-
-**Objetivos (1.1):** sin cambios.
-
-**Comprueba lo que sabes (3.1):** sin cambios.
-
-**Qué he aprendido (3.3):**
-
-| Fila | Se comprueba con |
-|---|---|
-| A explicar qué hace que un **sistema automático** funcione solo, sin tocar la placa. | Compruébalo |
-| A leer el **sensor de luz** y decir qué valores da con mucha luz y a oscuras. | P1 |
-| A usar `<` para que el `si ... si no` compare la lectura del sensor con un número, y explicar qué decide. | P3 |
-| A elegir un **umbral** que separe el día de la noche y ajustarlo a la oscuridad que quiera. | P2, P4 |
-
-**Dudas:**
-
-- Fila 1: ninguna pregunta pide explicarlo. ¿Basta con el Compruébalo (tapar el sensor)?
-
-### 2.6 Piano de frutas
-
-**Finalidad:** convertir la entrada MkMk A0 en una tecla táctil que hace sonar una nota al
-tocarla, directamente o con un objeto conductor.
-
-#### Cómo está
-
-**Objetivos (1.1):**
-
-* A detectar la conductividad eléctrica de objetos cotidianos usando el **modo Makey Makey
-  (MkMk)**.
-* A conectar cables de cocodrilo en los conectores externos de la placa.
-* A entender cómo funciona un **circuito cerrado** a través de nuestro propio cuerpo.
-* A reproducir notas musicales y sonidos desde el software.
-
-**Comprueba lo que sabes (3.1):**
-
-* P1. ¿Por qué hay que llevar la **pulsera** conectada a MkMk I/O?
-* P2. ¿Qué objetos funcionan como tecla? ¿Cuáles no?
-* P3. ¿Qué pasa si mantienes el dedo sobre la fruta?
-* P4. ¿Qué ocurre si cambiamos la nota `60` por `72`?
-
-**Qué he aprendido (3.3):**
-
-* Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
-* Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
-* Sé explicar por qué no suena si me quito la pulsera.
-* Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
-
-#### Nueva propuesta
-
-**Objetivos (1.1):** sin cambios.
-
-**Comprueba lo que sabes (3.1):** sin cambios.
-
-**Qué he aprendido (3.3):**
-
-| Fila | Se comprueba con |
-|---|---|
-| A comprobar qué objetos **conducen** y sirven como tecla en **modo MkMk**, y explicar por qué. | P2 |
-| A conectar la pulsera y una fruta a la placa con los cables de cocodrilo. | Compruébalo |
-| A explicar el **circuito cerrado** que se forma a través del cuerpo y para qué sirve la pulsera. | P1 |
-| A hacer sonar una nota desde el programa y cambiarla, por ejemplo una octava más aguda. | P3, P4 |
-
-**Dudas:**
-
-- Fila 3: el 1.1 dice «entender»; la fila lo concreta en «explicar».
-
-### 2.7 El echidna dice la temperatura
+### 2.5 El echidna dice la temperatura
 
 **Finalidad:** al pulsar la tecla **t**, el echidna dice en un bocadillo la temperatura que mide
 el sensor de la placa.
@@ -412,6 +319,107 @@ el sensor de la placa.
 
 - La fila 4 es sencilla y casi está dentro de la 3. ¿Se mantiene por ser un objetivo o se
   junta con la 3?
+- **Crea (pendiente, por el cambio de orden del 13/12/2026)**: el proyecto pasa de 2.7 a 2.5,
+  antes del Interruptor crepuscular. El reto pide frases «a partir de los sensores de la placa
+  (temperatura y luz)» y la idea «Reportero del aula» usa el sensor de luz, que ahora llega
+  en el 2.6. La idea «Récord del día» compara con `>`, que también se presenta en el 2.6.
+  ¿Se cambian o se anotan como excepción? Decisión: pendiente.
+
+### 2.6 Interruptor crepuscular
+
+**Finalidad:** como una farola: el LED verde se enciende solo cuando baja la luz y se apaga
+cuando hay luz.
+
+#### Cómo está
+
+**Objetivos (1.1):**
+
+* A programar un **sistema automático** que reaccione al entorno.
+* A utilizar el **sensor de luz (LDR)** para medir la iluminación ambiental.
+* A usar un **operador de comparación** (`<`) para que el condicional `si ... si no` decida a
+  partir de la lectura de un sensor.
+* A trabajar con **umbrales numéricos** para definir estados (día/noche).
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Qué valor da el sensor con **mucha luz**? ¿Y a **oscuras**?
+* P2. ¿Qué pasa si subimos el umbral a `800`?
+* P3. ¿Qué ocurre si cambiamos `<` por `>`?
+* P4. ¿Qué es un **umbral**?
+
+**Qué he aprendido (3.3):**
+
+* Sé explicar por qué el LED se enciende solo, sin tocar la placa.
+* Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
+* Sé explicar qué pasa si cambio `<` por `>` en la condición.
+* Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
+
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
+
+| Fila | Se comprueba con |
+|---|---|
+| A explicar qué hace que un **sistema automático** funcione solo, sin tocar la placa. | Compruébalo |
+| A leer el **sensor de luz** y decir qué valores da con mucha luz y a oscuras. | P1 |
+| A usar `<` para que el `si ... si no` compare la lectura del sensor con un número, y explicar qué decide. | P3 |
+| A elegir un **umbral** que separe el día de la noche y ajustarlo a la oscuridad que quiera. | P2, P4 |
+
+**Dudas:**
+
+- Fila 1: ninguna pregunta pide explicarlo. ¿Basta con el Compruébalo (tapar el sensor)?
+
+### 2.7 Piano de frutas
+
+**Finalidad:** convertir la entrada MkMk A0 en una tecla táctil que hace sonar una nota al
+tocarla, directamente o con un objeto conductor.
+
+#### Cómo está
+
+**Objetivos (1.1):**
+
+* A detectar la conductividad eléctrica de objetos cotidianos usando el **modo Makey Makey
+  (MkMk)**.
+* A conectar cables de cocodrilo en los conectores externos de la placa.
+* A entender cómo funciona un **circuito cerrado** a través de nuestro propio cuerpo.
+* A reproducir notas musicales y sonidos desde el software.
+
+**Comprueba lo que sabes (3.1):**
+
+* P1. ¿Por qué hay que llevar la **pulsera** conectada a MkMk I/O?
+* P2. ¿Qué objetos funcionan como tecla? ¿Cuáles no?
+* P3. ¿Qué pasa si mantienes el dedo sobre la fruta?
+* P4. ¿Qué ocurre si cambiamos la nota `60` por `72`?
+
+**Qué he aprendido (3.3):**
+
+* Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
+* Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
+* Sé explicar por qué no suena si me quito la pulsera.
+* Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
+
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
+
+| Fila | Se comprueba con |
+|---|---|
+| A comprobar qué objetos **conducen** y sirven como tecla en **modo MkMk**, y explicar por qué. | P2 |
+| A conectar la pulsera y una fruta a la placa con los cables de cocodrilo. | Compruébalo |
+| A explicar el **circuito cerrado** que se forma a través del cuerpo y para qué sirve la pulsera. | P1 |
+| A hacer sonar una nota desde el programa y cambiarla, por ejemplo una octava más aguda. | P3, P4 |
+
+**Dudas:**
+
+- Fila 3: el 1.1 dice «entender»; la fila lo concreta en «explicar».
 
 ### 2.8 Termómetro de colores
 

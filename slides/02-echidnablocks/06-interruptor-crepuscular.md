@@ -2,7 +2,7 @@
 marp: true
 theme: echidna
 paginate: true
-footer: "2.5 Interruptor crepuscular · Proyectos de inicio con EchidnaML"
+footer: "2.6 Interruptor crepuscular · Proyectos de inicio con EchidnaML"
 ---
 
 <!-- _class: portada -->
@@ -11,16 +11,17 @@ footer: "2.5 Interruptor crepuscular · Proyectos de inicio con EchidnaML"
 
 Proyectos de inicio con EchidnaML
 
-# 2.5 Interruptor crepuscular
+# 2.6 Interruptor crepuscular
 
 ![Interruptor crepuscular](../assets/images/Interruptor_crepuscular.png)
 
-<div class="descarga"><a href="05-interruptor-crepuscular.pdf">Descargar en PDF</a></div>
+<div class="descarga"><a href="06-interruptor-crepuscular.pdf">Descargar en PDF</a></div>
 
 <!--
-Notas del docente: primer proyecto con un sensor analógico. Hasta ahora
-las entradas (pulsadores) solo daban verdadero o falso; el sensor de luz
-da un número, y el programa decide comparándolo con un umbral.
+Notas del docente: primer proyecto que decide comparando el número de un
+sensor con un umbral. En 2.5 el sensor de temperatura solo se mostraba;
+aquí el sensor de luz da un número de 0 a 1023 y el programa lo compara
+con un umbral para encender o apagar el LED.
 -->
 
 ---
@@ -377,7 +378,7 @@ guía.
 
 Ya sabes hacer que la placa reaccione a la luz.
 
-Siguiente proyecto: **2.6 Piano de frutas**
+Siguiente proyecto: **2.7 Piano de frutas**
 
 ---
 

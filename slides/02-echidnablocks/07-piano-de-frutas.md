@@ -2,7 +2,7 @@
 marp: true
 theme: echidna
 paginate: true
-footer: "2.6 Piano de frutas · Proyectos de inicio con EchidnaML"
+footer: "2.7 Piano de frutas · Proyectos de inicio con EchidnaML"
 ---
 
 <!-- _class: portada -->
@@ -11,11 +11,11 @@ footer: "2.6 Piano de frutas · Proyectos de inicio con EchidnaML"
 
 Proyectos de inicio con EchidnaML
 
-# 2.6 Piano de frutas
+# 2.7 Piano de frutas
 
 ![Piano de frutas](../assets/images/MkMk.png)
 
-<div class="descarga"><a href="06-piano-de-frutas.pdf">Descargar en PDF</a></div>
+<div class="descarga"><a href="07-piano-de-frutas.pdf">Descargar en PDF</a></div>
 
 <!--
 Notas del docente: primer proyecto con el modo Makey Makey (MkMk). Los
@@ -415,7 +415,7 @@ guía.
 
 Ya sabes convertir objetos cotidianos en teclas.
 
-Siguiente proyecto: **2.7 El echidna dice la temperatura**
+Siguiente proyecto: **2.8 Termómetro de colores**
 
 ---
 

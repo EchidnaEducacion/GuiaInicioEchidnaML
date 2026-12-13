@@ -2,7 +2,7 @@
 marp: true
 theme: echidna
 paginate: true
-footer: "2.7 El echidna dice la temperatura · Proyectos de inicio con EchidnaML"
+footer: "2.5 El echidna dice la temperatura · Proyectos de inicio con EchidnaML"
 ---
 
 <!-- _class: portada -->
@@ -11,17 +11,20 @@ footer: "2.7 El echidna dice la temperatura · Proyectos de inicio con EchidnaML
 
 Proyectos de inicio con EchidnaML
 
-# 2.7 El echidna dice la temperatura
+# 2.5 El echidna dice la temperatura
 
 ![El echidna dice la temperatura](../assets/images/Temperatura.png)
 
-<div class="descarga"><a href="07-echidna-dice-temperatura.pdf">Descargar en PDF</a></div>
+<div class="descarga"><a href="05-echidna-dice-temperatura.pdf">Descargar en PDF</a></div>
 
 <!--
 Notas del docente: la placa y el escenario trabajan juntos. El sensor
 mide la temperatura y el personaje de EchidnaML la dice en un bocadillo.
-Es el primer proyecto que empieza con una tecla del ordenador y no con
-la bandera verde, y el primero que construye frases con `unir`.
+Es el primer proyecto con un sensor analógico: da un número, no
+verdadero o falso, y aquí solo se muestra; compararlo con un umbral
+llega en 2.6 Interruptor crepuscular. También es el primer proyecto que
+empieza con una tecla del ordenador y no con la bandera verde, y el
+primero que construye frases con `unir`.
 -->
 
 ---
@@ -215,6 +218,11 @@ Haz que se muestre uno u otro según si la temperatura está **por debajo o por 
 
 Para probarlo, calienta el sensor tocándolo suavemente con el dedo.
 
+<!--
+Reto avanzado: usa un `si` con un operador de comparación (`<` o `>`),
+que se presenta en 2.6 Interruptor crepuscular.
+-->
+
 ---
 
 ## Mejóralo 3: Ayuda
@@ -385,7 +393,7 @@ guía.
 
 Ya sabes hacer que un personaje diga lo que mide la placa.
 
-Siguiente proyecto: **2.8 Termómetro de colores**
+Siguiente proyecto: **2.6 Interruptor crepuscular**
 
 ---
 

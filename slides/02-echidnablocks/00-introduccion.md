@@ -252,13 +252,13 @@ Qué vamos a hacer y cómo
 2. Semáforo
 3. Interruptor de luz
 4. Timbre
-5. Interruptor crepuscular
-6. Piano de frutas
+5. El echidna dice la temperatura
+6. Interruptor crepuscular
 
 </div>
 <div>
 
-7. El echidna dice la temperatura
+7. Piano de frutas
 8. Termómetro de colores
 9. Vúmetro
 10. Telesketch

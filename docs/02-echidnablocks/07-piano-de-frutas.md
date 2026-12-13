@@ -1,4 +1,4 @@
-# 2.6 Piano de frutas
+# 2.7 Piano de frutas
 
 ![Imagen cabecera Piano de frutas](../assets/images/MkMk.png "Imagen cabecera Piano de frutas"){ .img-cabecera }
 

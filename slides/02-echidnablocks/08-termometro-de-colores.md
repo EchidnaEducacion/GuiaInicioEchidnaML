@@ -292,7 +292,7 @@ Mezclador y la de Todos los colores (siguiente diapositiva). Las ideas
 son un punto de partida, no una obligación; vale cualquier proyecto con
 el LED RGB.
 
-«Lámpara de noche» junta el umbral de luz de 2.5 con los pulsadores de
+«Lámpara de noche» junta el umbral de luz de 2.6 con los pulsadores de
 2.3. En «¿Sube o baja?», una variable guarda la lectura anterior y se
 compara con la nueva cada pocos segundos; para probarlo, calentar el
 sensor con el dedo. El sensor da decimales y oscila un poco: conviene

@@ -379,7 +379,7 @@ guía.
 
 Ya sabes hacer sonar la placa al pulsar un botón.
 
-Siguiente proyecto: **2.5 Interruptor crepuscular**
+Siguiente proyecto: **2.5 El echidna dice la temperatura**
 
 ---
 
