@@ -15,8 +15,7 @@ Vamos a programar un sistema de encendido y apagado manual con dos botones:
 * A diferenciar claramente entre una **Entrada (Input)** y una **Salida (Output)** en robótica:
     * **Entrada (SR y SL):** Detecta la orden del usuario.
     * **Salida (LED rojo):** Produce la respuesta (luz).
-* A tomar decisiones en el programa mediante el bloque condicional **`si ... si no`**: si se cumple la condición se ejecuta una parte del programa y, si no, la otra.
-* A utilizar **condicionales anidados** (`si ... si no` y dentro otro `si`).
+* A tomar decisiones en el programa mediante el bloque condicional **`si`**: si se cumple la condición, se ejecuta lo que hay dentro; si no, el programa sigue sin hacerlo.
 * A controlar el estado de un actuador (LED) mediante eventos físicos (pulsaciones).
 
 ### 1.2 Qué vamos a usar
@@ -43,24 +42,25 @@ En el bloque puedes elegir el pulsador **SL** o **SR**. Devuelve **verdadero** (
 
 Construye este programa, que enciende y apaga el LED rojo con los dos pulsadores.
 
-![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led.svg "Bloques programación pulsadores")
+![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led-si.svg "Bloques programación pulsadores")
 
-**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa: al pulsar SR, al pulsar SL y al pulsar **los dos a la vez**. Después pruébalo, lee cómo funciona y compara.
 
 **Cómo funciona**:
 
-El programa comprueba si el pulsador derecho está presionado; en ese caso, enciende el LED rojo. Si no lo está y presionamos el pulsador izquierdo, el LED se apaga.
+El programa comprueba los dos pulsadores, uno detrás de otro, y vuelve a empezar: si el pulsador derecho está presionado, enciende el LED rojo; si el pulsador izquierdo está presionado, lo apaga. Si no pulsamos ninguno, no se cumple ninguna condición y el LED se queda como estaba.
 
 El programa revisa continuamente:
 
 ```
 SI el pulsador derecho (SR) está presionado:
-    --> Enciende el LED rojo inmediatamente.
+    --> Enciende el LED rojo.
 
-SI NO (es decir, si SR no está presionado el programa comprueba la segunda condición):
-    SI el pulsador izquierdo (SL) está presionado:
-        --> Apaga el LED rojo.
+SI el pulsador izquierdo (SL) está presionado:
+    --> Apaga el LED rojo.
 ```
+
+¿Y si pulsamos los dos a la vez? Los dos `si` se comprueban siempre, uno detrás de otro: el primero enciende el LED y el segundo lo apaga, en cada vuelta. Por eso el LED no se queda encendido ni apagado. En el Mejóralo 3 lo arreglamos.
 
 ### 2.2 Mejóralo
 
@@ -70,7 +70,21 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
     * Al pulsar **SR**: LED rojo encendido y LED verde apagado.
     * Al pulsar **SL**: LED rojo apagado y LED verde encendido.
 2. **LED virtual en pantalla:** Crea un objeto en EchidnaML que cambie de disfraz (encendido/apagado) al mismo tiempo que cambia el LED físico de la placa.
-3. **Pulsador con memoria (conmutador):** Programa un solo pulsador (por ejemplo, **SL**) para que funcione como el interruptor de la luz de tu habitación: la primera vez que lo pulsas enciende el LED, y al volverlo a pulsar lo apaga.
+3. **¿Quién manda?:** Si pulsas SR y SL a la vez, el programa enciende y apaga el LED sin parar. Haz que, cuando pulses los dos, mande uno de ellos.
+
+    ??? pista "Ver pista"
+
+        Usa un bloque `si ... si no`: pregunta primero por el pulsador que debe mandar y pon la pregunta por el otro dentro del `si no`. Así, el segundo pulsador solo se comprueba si el primero no está pulsado.
+
+    ??? ayuda "Ver ayuda"
+
+        En esta solución manda SR: si está pulsado, el LED se enciende y el programa ya no mira SL.
+
+        ![Bloques programación pulsadores con prioridad](../assets/images/programa-encender-apagar-led.svg "Bloques programación pulsadores con prioridad")
+
+        En las máquinas, el botón de paro siempre manda sobre el de marcha. ¿Qué cambiarías para que mande SL?
+
+4. **Pulsador con memoria (conmutador):** Programa un solo pulsador (por ejemplo, **SL**) para que funcione como el interruptor de la luz de tu habitación: la primera vez que lo pulsas enciende el LED, y al volverlo a pulsar lo apaga.
 
     ??? ayuda "Ver ayuda"
 
@@ -82,7 +96,7 @@ Prueba a realizar algunas de las siguientes modificaciones al proyecto:
 
 ### 2.3 Crea
 
-Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL decidan qué hacen los LED, con `si ... si no`.
+Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL decidan qué hacen los LED, con `si`.
 
 ??? ideas "Ver ideas"
 
@@ -95,7 +109,7 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL dec
 
 1. En este proyecto, ¿cuál es la **entrada** y cuál la **salida**?
 2. ¿Qué devuelve `¿botón SR pulsado?` si no pulsamos el botón?
-3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
+3. ¿Qué ocurre si pulsamos **SR y SL a la vez**? ¿Por qué?
 4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
 
 !!! comprueba "Compruébalo"
@@ -106,22 +120,28 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL dec
 
 <div class="logros" markdown="1">
 
-* Encender y apagar el LED con los pulsadores.
-* Hacer que el LED verde funcione al revés que el rojo (Mejóralo 1).
-* Simular el LED en la pantalla con mensajes (Mejóralo 2).
-* Encender y apagar el LED con un solo pulsador (Mejóralo 3).
+| He conseguido | Hecha | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Encender y apagar el LED con los pulsadores. | | | |
+| Hacer que el LED verde funcione al revés que el rojo (Mejóralo 1). | | | |
+| Simular el LED en la pantalla con mensajes (Mejóralo 2). | | | |
+| Decidir qué pulsador manda si pulso los dos a la vez (Mejóralo 3). | | | |
+| Encender y apagar el LED con un solo pulsador (Mejóralo 4). | | | |
 
 </div>
+
+*Con ayuda: has abierto la pista de la guía o te ha ayudado el docente.*
 
 ### 3.3 Qué he aprendido
 
 <div class="logros" markdown="1">
 
-* Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
-* Sé señalar cuál es la entrada y cuál la salida en este proyecto.
-* Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
-* Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
-* Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
+| Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| A leer una **entrada digital**: decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar. | | | |
+| A distinguir la **entrada** y la **salida** de un proyecto. | | | |
+| A explicar qué hace cada `si` y qué pasa si pulso SR y SL a la vez. | | | |
+| A controlar el LED con pulsaciones y explicar por qué se queda como estaba al soltar el pulsador. | | | |
 
 </div>
 
@@ -129,5 +149,5 @@ Ahora te toca a ti: crea un proyecto propio en el que los pulsadores SR y SL dec
 
     1. Entradas: los pulsadores SR y SL. Salida: el LED rojo.
     2. Falso (0).
-    3. Se enciende el LED: el programa comprueba primero SR, y SL solo se mira si SR no está pulsado.
-    4. Nada: se queda como estaba, porque el programa solo cambia el LED cuando hay una pulsación.
+    3. El LED se enciende y se apaga sin parar: en cada vuelta, el primer `si` lo enciende y el segundo lo apaga, porque los dos se comprueban siempre. En el Mejóralo 3 lo arreglamos.
+    4. Nada: se queda como estaba. Si no pulsamos ninguno, no se cumple ningún `si` y el programa no cambia el LED.

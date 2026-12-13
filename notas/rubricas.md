@@ -6,6 +6,7 @@ Borrador para revisar. No forma parte de la guía ni se publica.
 
 - Piloto publicado en 2.1 Hola Mundo (guía y diapositivas): tablas en «He conseguido» y «Qué he
   aprendido».
+- 2.3 Interruptor de luz rehecho y aplicado en la guía (13/12/2026); diapositivas pendientes.
 - **Vamos por aquí:** revisar aquí las filas de «Qué he aprendido» de 2.2 a 3.3. Sin aplicar.
 - Después: ver «Al aplicar», al final.
 
@@ -16,8 +17,8 @@ en «Decisión» antes de aplicar.
 
 - **2.2 Semáforo.** La fila de la programación cíclica no tiene pregunta propia: se propone
   ampliar la P1 («¿Qué pasa al terminar?»). Decisión: pendiente.
-- **2.3 Interruptor de luz.** Los objetivos 3 y 4 se solapan (condicional y condicional
-  anidado). Decisión: se mantienen las cinco filas; la 3 y la 4 se comprueban con la P3.
+- **2.3 Interruptor de luz.** Rehecho con un ejemplo sin condicional anidado y aplicado en la
+  guía (13/12/2026); quedan pendientes en su apartado. Decisión: aplicada.
 - **2.4 Timbre.** La fila 3 sustituye a «qué pasa si quito `apagar zumbador`», como en el Hola
   Mundo: ¿de acuerdo con la nueva redacción? Decisión: pendiente.
 - **2.5 Interruptor crepuscular.** Ninguna pregunta pide explicar el sistema automático: ¿basta
@@ -173,6 +174,12 @@ ciclo sin parar.
 
 **Finalidad:** encender el LED rojo con el pulsador SR y apagarlo con SL.
 
+**Aplicado en la guía (13/12/2026)**, con un ejemplo nuevo: dos `si` independientes, sin
+condicional anidado (ver AGENTS.md, «Progresión entre proyectos»). El error de pulsar SR y SL a
+la vez se usa en la predicción («Explícalo tú») y el Mejóralo 3 («¿Quién manda?») lo resuelve
+con un `si` dentro del `si no`. El pulsador con memoria pasa a ser el Mejóralo 4. Diapositivas
+sin aplicar: se adaptan cuando el autor dé el visto bueno a la guía.
+
 #### Cómo está
 
 **Objetivos (1.1):**
@@ -180,51 +187,42 @@ ciclo sin parar.
 * A leer **entradas digitales** (saber si un botón está presionado o no).
 * A diferenciar claramente entre una **Entrada (Input)** y una **Salida (Output)** en robótica
   (SR y SL entrada, LED rojo salida).
-* A tomar decisiones en el programa mediante el bloque condicional **`si ... si no`**: si se
-  cumple la condición se ejecuta una parte del programa y, si no, la otra.
-* A utilizar **condicionales anidados** (`si ... si no` y dentro otro `si`).
+* A tomar decisiones en el programa mediante el bloque condicional **`si`**: si se cumple la
+  condición, se ejecuta lo que hay dentro; si no, el programa sigue sin hacerlo.
 * A controlar el estado de un actuador (LED) mediante eventos físicos (pulsaciones).
 
 **Comprueba lo que sabes (3.1):**
 
 * P1. En este proyecto, ¿cuál es la **entrada** y cuál la **salida**?
 * P2. ¿Qué devuelve `¿botón SR pulsado?` si no pulsamos el botón?
-* P3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
+* P3. ¿Qué ocurre si pulsamos **SR y SL a la vez**? ¿Por qué?
 * P4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
 
-**Qué he aprendido (3.3):**
-
-* Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
-* Sé señalar cuál es la entrada y cuál la salida en este proyecto.
-* Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
-* Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
-* Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
-
-#### Nueva propuesta
-
-**Objetivos (1.1):** sin cambios.
-
-**Comprueba lo que sabes (3.1):** sin cambios.
-
-**Qué he aprendido (3.3):**
+**Qué he aprendido (3.3):** ya en tabla, como en el 2.1.
 
 | Fila | Se comprueba con |
 |---|---|
 | A leer una **entrada digital**: decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar. | P2 |
 | A distinguir la **entrada** y la **salida** de un proyecto. | P1 |
-| A explicar qué parte del `si ... si no` se ejecuta al pulsar SR y al pulsar SL. | P3 |
-| A explicar para qué sirve el `si` dentro del `si no` y qué pasa al pulsar SR y SL a la vez. | P3 |
+| A explicar qué hace cada `si` y qué pasa si pulso SR y SL a la vez. | P3 |
 | A controlar el LED con pulsaciones y explicar por qué se queda como estaba al soltar el pulsador. | P4 |
 
-**Dudas:**
+La P3 ya no descubre el error (se predice y se explica en «Replica el ejemplo»): queda como
+evocación.
 
-- Los objetivos 3 y 4 se solapan (condicional y condicional anidado). Se mantienen las cinco
-  filas, una por objetivo: la 3, qué hace cada parte al pulsar SR y al pulsar SL; la 4, para qué
-  sirve el `si` de dentro, con los dos pulsadores a la vez. Juntarlas obligaría a juntar también
-  los objetivos en el 1.1.
-- La fila 3 solo tenía el Compruébalo, que deja ver qué hace el LED pero no pide explicar qué
-  parte se ejecuta. Pasa a la P3: su respuesta («comprueba primero SR, y SL solo se mira si SR no
-  está pulsado») es justo eso.
+#### Pendiente
+
+- **Probar en la placa** qué se ve al pulsar SR y SL a la vez (parpadeo, encendido a medias o
+  apagado), por si hay que concretar «Cómo funciona», la respuesta 3 y el Mejóralo 3.
+- **Mejóralo 4 (pulsador con memoria)**: comprobar si su Ayuda usa `si ... si no`. Si lo usa,
+  vale, porque es un reto avanzado.
+- **Idea «Alarma» del Crea**: necesita recordar el estado (una variable) o un anidado. Ya era
+  así antes. ¿Se mantiene?
+- **Telesketch (2.10)**: su objetivo «combinar varios condicionales `si`» ya no es del todo
+  nuevo. Se puede remitir al 2.3.
+- **Libro** (`libroEchidna/capitulos/itinerario.md`, 5.3): los condicionales anidados pasan al
+  2.8 y al 2.9.
+- **Diapositivas del 2.3**: cuando el autor dé el visto bueno a la guía.
 
 ### 2.4 Timbre
 

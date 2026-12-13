@@ -24,7 +24,7 @@ alumnado que empiezan con la placa.
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
+  a más difícil; el 2.3 tiene cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
   `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
 - **Progresión entre proyectos**: cada proyecto se apoya en los anteriores
@@ -37,14 +37,19 @@ alumnado que empiezan con la placa.
     - **Un concepto computacional nuevo cada vez**, de lo simple a lo
       complejo, y sin que un concepto aparezca antes que lo que necesita.
       Orden actual: secuencia y bucle `por siempre` (2.1), secuencia
-      temporizada (2.2), condicional con una entrada (2.3), `si ... si no`
-      (2.4), operador de comparación y umbral (2.5), evento de tecla y
+      temporizada (2.2), condicional `si` con una entrada (2.3), `si ... si
+      no` (2.4), operador de comparación y umbral (2.5), evento de tecla y
       `unir` textos (2.7), `si ... si no` dentro de otro (2.8 y 2.9), varios
       `si` con umbrales y coordenadas (2.10), y dos hilos (2.11, Mejóralo 3).
       Las variables aparecen en los Mejóralo (2.3, 2.9). En IA: clasificar
       textos, imágenes y números (3.1 a 3.3).
-    - **Pendiente**: el 2.3 presenta el condicional anidado junto al primer
-      condicional, en contra de la segunda regla. Está en revisión.
+    - **Lo que se adelanta, en un Mejóralo avanzado.** El ejemplo del 2.3
+      usa dos `si` independientes; al pulsar SR y SL a la vez, el LED se
+      enciende y se apaga en cada vuelta. Ese error se usa en la
+      predicción («Explícalo tú») y el Mejóralo 3 («¿Quién manda?») lo
+      resuelve con un `si` dentro del `si no`, antes de que el `si ... si
+      no` se presente en el 2.4. Por eso el 2.3 tiene cuatro Mejóralo: el
+      pulsador con memoria pasa a ser el 4.
 - **Mejóralo y Crea**: el criterio para repartir los retos es
     - **Mejóralo**: hace mejor **lo mismo** que se ha construido (el mismo
       timbre, el mismo Telesketch); no es otra idea. El reto 3 es para el
@@ -83,7 +88,10 @@ alumnado que empiezan con la placa.
     - **2.2, 2.3 y 3.1** (rutina nueva, condicional, paradigma de IA):
       visible, con `**Explícalo tú:** antes de probarlo, di con tus
       palabras qué crees que hará el programa. Después pruébalo, lee cómo
-      funciona y compara.` delante.
+      funciona y compara.` delante. Excepción en el 2.3: tras «qué hará el
+      programa» se añade «: al pulsar SR, al pulsar SL y al pulsar **los dos
+      a la vez**», para que se prediga el error, y «Cómo funciona» termina
+      explicando ese caso.
     - **Desde 2.4, y en 3.2 y 3.3** (la estructura ya se ha visto): bajo
       el título, una frase corta con lo que hay que construir
       («Construye este programa, que …»); la captura; visible, **solo lo
@@ -205,7 +213,11 @@ alumnado que empiezan con la placa.
     - **Solo lo compartido**: Rgraficos guarda los recursos que usan
       varios repositorios. Lo que solo usa esta guía (por ejemplo, los
       bloques sueltos de las Ayudas de las diapositivas, `AyudaHolaMundo.png`
-      y `AyudaTimbre.png`) se queda aquí.
+      y `AyudaTimbre.png`) se queda aquí. Los programas que solo usa la
+      guía se generan a partir del `.sb3` con
+      <https://echidna.es/sb3-a-imagenes/> y se guardan directamente en
+      `docs/assets/images/`, sin pasar por Rgraficos (por ejemplo,
+      `programa-encender-apagar-led-si.svg`, el ejemplo del 2.3).
 - **Pseudocódigo** (`SI ... / SI NO ...` y `-->`): siempre en bloque de
   código con ``` ``` ```, 4 espacios por nivel.
 - Los marcadores provisionales en mayúsculas (`IMAGEN LUPA ...`,
