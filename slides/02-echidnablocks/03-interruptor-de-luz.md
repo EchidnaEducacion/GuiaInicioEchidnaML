@@ -159,7 +159,7 @@ Errores típicos:
 
 ---
 
-## ¿Y si pulsamos los dos a la vez?
+## ¿Qué pasa cuando pulsamos los dos pulsadores a la vez?
 
 Los dos `si` se comprueban **siempre**, uno detrás de otro:
 
