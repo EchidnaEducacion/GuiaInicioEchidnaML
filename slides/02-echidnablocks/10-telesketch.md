@@ -149,7 +149,8 @@ Si la palanca está desplazada a un lado, el objeto **apunta** en esa dirección
 
 <!--
 El ejemplo solo controla el eje X: completar el eje Y es el Mejóralo 1.
-Borrar el dibujo y volver al centro es el Mejóralo 2.
+Empezar en el centro con la pizarra limpia es el Mejóralo 2 (condiciones
+iniciales); borrar el dibujo y volver al centro con SR, el Mejóralo 3.
 -->
 
 ---
@@ -185,7 +186,7 @@ Errores típicos:
 
 ## **2.2** Mejóralo
 
-Tres retos, de menos a más difícil
+Cuatro retos, de menos a más difícil
 
 ---
 
@@ -210,9 +211,17 @@ direcciones (0 arriba y 180 abajo).
 
 ---
 
-## Mejóralo 2: Borra la pizarra
+## Mejóralo 2: Condiciones iniciales
 
-Haz que al **presionar el joystick** (pulsador **SR**) se **borre el dibujo** y el lápiz **vuelva al centro** del escenario.
+Cada vez que pulsas la **bandera verde**, el lápiz empieza donde se quedó y el dibujo anterior sigue en el escenario.
+
+Haz que, al empezar, el lápiz **vaya al centro** (`x: 0`, `y: 0`), se **borre el dibujo** y se fijen el **grosor** y el **color** del lápiz.
+
+<!--
+Son las condiciones iniciales del programa: lo que se prepara al
+empezar para que funcione siempre igual, sin depender de cómo quedó la
+vez anterior.
+-->
 
 ---
 
@@ -220,13 +229,35 @@ Haz que al **presionar el joystick** (pulsador **SR**) se **borre el dibujo** y 
 
 <div class="pista">
 
-**Pista:** dentro del `por siempre`, añade un `si ¿botón SR pulsado? entonces` con `borrar todo` e `ir a x: 0 y: 0`.
+**Pista:** antes de `bajar lápiz`, añade `ir a x: 0 y: 0`, `borrar todo`, `fijar tamaño de lápiz a` y `fijar color de lápiz a`. Pon `borrar todo` después de `ir a`: así se borra también la línea que dibuja el lápiz al volver al centro.
+
+</div>
+
+<!--
+Si `borrar todo` va antes de `ir a`, queda una línea desde donde se quedó
+el lápiz hasta el centro, porque el lápiz sigue bajado de la vez
+anterior.
+-->
+
+---
+
+## Mejóralo 3: Borra la pizarra
+
+Haz que al **presionar el joystick** (pulsador **SR**) se **borre el dibujo** y el lápiz **vuelva al centro** del escenario.
+
+---
+
+## Mejóralo 3: Pista
+
+<div class="pista">
+
+**Pista:** dentro del `por siempre`, añade un `si ¿botón SR pulsado? entonces` con `ir a x: 0 y: 0` y `borrar todo`, como en el Mejóralo 2.
 
 </div>
 
 ---
 
-## Mejóralo 3: Levanta el lápiz
+## Mejóralo 4: Levanta el lápiz
 
 Haz que, mientras mantengas pulsado **SL**, el lápiz **se levante** y puedas moverte **sin dibujar**, para empezar otro trazo en otro sitio.
 
@@ -234,7 +265,7 @@ Al soltarlo, vuelve a bajar.
 
 ---
 
-## Mejóralo 3: Pista
+## Mejóralo 4: Pista
 
 <div class="pista">
 
@@ -276,7 +307,7 @@ punto de partida, no una obligación; vale cualquier proyecto en el que
 el joystick controle algo con umbrales.
 
 «Sigue mejorando el Telesketch»:
-- Colores: SR y SL ya se usan en los Mejóralo 2 y 3, así que el
+- Colores: SR y SL ya se usan en los Mejóralo 3 y 4, así que el
   alumnado elige con qué cambia el color (una tecla del teclado, por
   ejemplo). Con `fijar color de lápiz a` y el mismo color en
   `LED R G B`; para encontrar los valores, el selector de colores de
@@ -284,7 +315,7 @@ el joystick controle algo con umbrales.
   cuente las pulsaciones.
 - Borrar agitando: usa el acelerómetro, que se presenta en 2.11. Con un
   movimiento brusco, `leer acelerómetro` eje `z` pasa de 1,5 (el mismo
-  umbral que en 2.11); después, `borrar todo` e `ir a x: 0 y: 0`.
+  umbral que en 2.11); después, `ir a x: 0 y: 0` y `borrar todo`.
 
 «Laberinto» necesita el bloque `¿tocando …?` (o `¿tocando el color …?`),
 que aparece en el Mejóralo 3 de 2.11.
@@ -350,8 +381,9 @@ Respuestas:
 
 - Dibujar líneas horizontales moviendo el joystick.
 - Dibujar en las cuatro direcciones con el eje Y (Mejóralo 1).
-- Borrar el dibujo presionando el joystick (Mejóralo 2).
-- Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 3).
+- Empezar siempre en el centro, con el dibujo borrado y el grosor y el color de lápiz que elijo (Mejóralo 2).
+- Borrar el dibujo presionando el joystick (Mejóralo 3).
+- Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 4).
 - Crear un proyecto propio que se controla con el joystick (Crea).
 
 </div>
@@ -361,7 +393,7 @@ Rúbrica orientativa:
 - En proceso: necesita ayuda para construir los condicionales o
   configurar el lápiz.
 - Conseguido: el Telesketch funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 y crea un proyecto propio.
+- Avanzado: además, resuelve los retos 3 y 4 y crea un proyecto propio.
 -->
 
 ---
