@@ -24,7 +24,7 @@ alumnado que empiezan con la placa.
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil; el 2.3 tiene cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
+  a más difícil; el 2.3 y el 2.10 tienen cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
   `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
 - **Progresión entre proyectos**: cada proyecto se apoya en los anteriores

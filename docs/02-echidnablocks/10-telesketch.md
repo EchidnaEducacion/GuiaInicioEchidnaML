@@ -72,8 +72,14 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
         Copia los dos `si` del eje X y cambia el eje a `y`. Hacia arriba, el lápiz apunta en dirección `0`, y hacia abajo, en dirección `180`.
 
-2. **Borra la pizarra:** Haz que al presionar el joystick (pulsador **SR**) se borre el dibujo y el lápiz vuelva al centro del escenario.
-3. **Levanta el lápiz:** Haz que, mientras mantengas pulsado **SL**, el lápiz se levante y puedas moverte sin dibujar, para empezar otro trazo en otro sitio. Al soltarlo, vuelve a bajar.
+2. **Condiciones iniciales:** Cada vez que pulsas la bandera verde, el lápiz empieza donde se quedó y el dibujo anterior sigue en el escenario. Haz que, al empezar, el lápiz vaya al centro del escenario (`x: 0`, `y: 0`), se borre el dibujo y se fijen el grosor y el color del lápiz.
+
+    ??? pista "Ver pista"
+
+        Antes del bloque `bajar lápiz`, añade `ir a x: 0 y: 0`, `borrar todo`, `fijar tamaño de lápiz a` y `fijar color de lápiz a`. Pon `borrar todo` después de `ir a`: así se borra también la línea que dibuja el lápiz al volver al centro.
+
+3. **Borra la pizarra:** Haz que al presionar el joystick (pulsador **SR**) se borre el dibujo y el lápiz vuelva al centro del escenario.
+4. **Levanta el lápiz:** Haz que, mientras mantengas pulsado **SL**, el lápiz se levante y puedas moverte sin dibujar, para empezar otro trazo en otro sitio. Al soltarlo, vuelve a bajar.
 
     ??? pista "Ver pista"
 
@@ -107,8 +113,9 @@ Ahora te toca a ti: crea un proyecto propio en el que el **joystick** controle a
 
 * Dibujar líneas horizontales moviendo el joystick.
 * Dibujar en las cuatro direcciones con el eje Y (Mejóralo 1).
-* Borrar el dibujo presionando el joystick (Mejóralo 2).
-* Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 3).
+* Empezar siempre en el centro, con el dibujo borrado y el grosor y el color de lápiz que elijo (Mejóralo 2).
+* Borrar el dibujo presionando el joystick (Mejóralo 3).
+* Levantar el lápiz con SL para moverme sin dibujar (Mejóralo 4).
 
 </div>
 
