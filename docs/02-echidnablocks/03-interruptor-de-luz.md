@@ -60,7 +60,9 @@ SI el pulsador izquierdo (SL) está presionado:
     --> Apaga el LED rojo.
 ```
 
-¿Y si pulsamos los dos a la vez? Los dos `si` se comprueban siempre, uno detrás de otro: el primero enciende el LED y el segundo lo apaga, en cada vuelta. Por eso el LED no se queda encendido ni apagado. En el Mejóralo 3 lo arreglamos.
+??? explicacion "¿Qué pasa cuando pulsamos los dos pulsadores a la vez?"
+
+    Los dos `si` se comprueban siempre, uno detrás de otro: el primero enciende el LED y el segundo lo apaga, en cada vuelta. Por eso el LED no se queda encendido ni apagado. En el Mejóralo 3 lo arreglamos.
 
 ### 2.2 Mejóralo
 
