@@ -14,9 +14,8 @@ Borrador para revisar. No forma parte de la guía ni se publica.
 Resumen de las dudas de cada proyecto (el detalle está en su apartado). Apunta la decisión
 en «Decisión» antes de aplicar.
 
-- **2.2 Semáforo.** La fila de la programación cíclica no tiene pregunta propia y repite el
-  objetivo del Hola Mundo: ¿se mantiene como repaso o se cambia la P1 para que la apoye?
-  Decisión: pendiente.
+- **2.2 Semáforo.** La fila de la programación cíclica no tiene pregunta propia: se propone
+  ampliar la P1 («¿Qué pasa al terminar?»). Decisión: pendiente.
 - **2.3 Interruptor de luz.** Los objetivos 3 y 4 se solapan (condicional y condicional
   anidado): ¿se juntan en una fila y quedan cuatro? Decisión: pendiente.
 - **2.4 Timbre.** La fila 3 sustituye a «qué pasa si quito `apagar zumbador`», como en el Hola
@@ -108,13 +107,19 @@ se comprueba con las preguntas 1 y 4.
 
 ## Propuesta por proyecto
 
-En cada proyecto: finalidad, objetivos del 1.1 (literales), preguntas de «Comprueba lo que
-sabes» (literales, P1…), filas actuales, propuesta con la pregunta que la comprueba y dudas.
+En cada proyecto, la finalidad y dos bloques:
+
+- **Cómo está:** lo que hay ahora en la guía, literal: objetivos del 1.1, preguntas de
+  «Comprueba lo que sabes» (P1…) y filas de «Qué he aprendido».
+- **Nueva propuesta:** solo lo que cambia en cada parte; las filas, con la pregunta que las
+  comprueba. Después, las dudas.
 
 ### 2.2 Semáforo
 
 **Finalidad:** un semáforo que enciende el verde 5 s, el naranja 2 s y el rojo 5 s, y repite el
 ciclo sin parar.
+
+#### Cómo está
 
 **Objetivos (1.1):**
 
@@ -129,30 +134,46 @@ ciclo sin parar.
 * P3. ¿Qué cambiarías para que el rojo dure el **doble**?
 * P4. ¿Qué es una **secuencia temporizada**?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé calcular cuánto dura un ciclo del semáforo y cambiar el tiempo de una fase.
 * Sé explicar qué pasa si falta un bloque `apagar LED` en la secuencia.
 * Sé explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** cambia la P1.
+
+* P1. ¿Cuánto dura un ciclo completo del semáforo? ¿Qué pasa al terminar?
+  *(Respuesta: 12 segundos, 5 + 2 + 5. Al apagarse el rojo vuelve a empezar por el verde,
+  porque los bloques están dentro de `por siempre`.)*
+* P2, P3 y P4: sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
 | A programar una **secuencia temporizada**: calcular cuánto dura un ciclo y cambiar el tiempo de una fase. | P1, P3, P4 |
 | A coordinar varios LED para que en cada fase solo esté encendido el que toca. | P2 |
-| A explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo (**programación cíclica**). | Compruébalo (sin pregunta) |
+| A explicar por qué el semáforo vuelve a empezar solo al terminar el ciclo (**programación cíclica**). | P1 |
 
 **Dudas:**
 
 - La fila 2 deja de ser «qué pasa si falta `apagar LED`» (respuesta de P2) y pasa al objetivo
   (coordinar).
-- La fila 3 no tiene pregunta propia y repite el objetivo del Hola Mundo. ¿Se mantiene como
-  repaso o se cambia la P1 para que la apoye?
+- La fila 3 no tenía pregunta: por eso cambia la P1. Otras salidas, descartadas: cambiar la P4
+  (rompe la pauta de la pregunta de definición y la más obvia, «qué pasa si quitamos el `por
+  siempre`», repite la P1 del Hola Mundo) o dejar la fila con «(Compruébalo)», que el criterio
+  admite pero aquí no basta: el Compruébalo deja ver que el ciclo se repite, no pide explicar
+  por qué.
 
 ### 2.3 Interruptor de luz
 
 **Finalidad:** encender el LED rojo con el pulsador SR y apagarlo con SL.
+
+#### Cómo está
 
 **Objetivos (1.1):**
 
@@ -171,7 +192,7 @@ ciclo sin parar.
 * P3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
 * P4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
 * Sé señalar cuál es la entrada y cuál la salida en este proyecto.
@@ -179,7 +200,13 @@ ciclo sin parar.
 * Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
 * Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -198,6 +225,8 @@ ciclo sin parar.
 
 **Finalidad:** un timbre: el zumbador suena solo mientras se mantiene pulsado SL.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A controlar un actuador de sonido (**zumbador**) mediante un botón de entrada.
@@ -212,13 +241,19 @@ ciclo sin parar.
 * P3. ¿Qué cambiarías para que el timbre funcione con el pulsador **SR**?
 * P4. ¿En qué se diferencia este timbre del **interruptor de luz** (2.3)?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé hacer que el zumbador suene con un pulsador y cambiar qué pulsador lo activa.
 * Sé explicar en qué se diferencia el timbre del interruptor de luz al soltar el botón.
 * Sé explicar qué pasa si quito `apagar zumbador` del `si no`.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -236,6 +271,8 @@ ciclo sin parar.
 **Finalidad:** como una farola: el LED verde se enciende solo cuando baja la luz y se apaga
 cuando hay luz.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A programar un **sistema automático** que reaccione al entorno.
@@ -251,14 +288,20 @@ cuando hay luz.
 * P3. ¿Qué ocurre si cambiamos `<` por `>`?
 * P4. ¿Qué es un **umbral**?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé explicar por qué el LED se enciende solo, sin tocar la placa.
 * Sé decir qué valores da el sensor de luz con mucha luz y a oscuras.
 * Sé explicar qué pasa si cambio `<` por `>` en la condición.
 * Sé ajustar el umbral para que el LED se encienda con la oscuridad que yo quiera.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -276,6 +319,8 @@ cuando hay luz.
 **Finalidad:** convertir la entrada MkMk A0 en una tecla táctil que hace sonar una nota al
 tocarla, directamente o con un objeto conductor.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A detectar la conductividad eléctrica de objetos cotidianos usando el **modo Makey Makey
@@ -291,14 +336,20 @@ tocarla, directamente o con un objeto conductor.
 * P3. ¿Qué pasa si mantienes el dedo sobre la fruta?
 * P4. ¿Qué ocurre si cambiamos la nota `60` por `72`?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé decir qué objetos sirven como tecla y cuáles no, y por qué.
 * Sé conectar la pulsera y una fruta a la placa con los cables de cocodrilo.
 * Sé explicar por qué no suena si me quito la pulsera.
 * Sé cambiar la nota de una fruta y hacer que suene una octava más aguda.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -316,6 +367,8 @@ tocarla, directamente o con un objeto conductor.
 **Finalidad:** al pulsar la tecla **t**, el echidna dice en un bocadillo la temperatura que mide
 el sensor de la placa.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A utilizar el **sensor de temperatura** para medir la temperatura ambiente en **grados
@@ -331,14 +384,20 @@ el sensor de la placa.
 * P3. ¿Qué pasa si quitamos el espacio del final de «…temperatura de »?
 * P4. ¿Qué cambiarías para que el programa empiece con la **bandera verde**?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé leer la temperatura con el sensor y decir en qué unidad la da.
 * Sé cambiar la tecla o el evento que pone en marcha el programa.
 * Sé explicar por qué hace falta un `unir` dentro de otro para construir la frase.
 * Sé hacer que el echidna diga una frase con el valor de un sensor.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -357,6 +416,8 @@ el sensor de la placa.
 **Finalidad:** el LED RGB cambia de color según la temperatura: azul si hace frío, verde si es
 agradable y rojo si hace calor.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul) para
@@ -373,14 +434,20 @@ agradable y rojo si hace calor.
 * P3. ¿Por qué hay un `si ... si no` dentro de otro?
 * P4. ¿Qué pasa si pones los tres colores a `255`? ¿Y a `0`?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé poner los valores de `LED R G B` para conseguir rojo, blanco o apagado.
 * Sé ajustar la intensidad de un color con valores entre 0 y 255.
 * Sé decir de qué color se enciende el LED con una temperatura dada.
 * Sé explicar por qué hace falta un `si ... si no` dentro de otro para tres zonas.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -399,6 +466,8 @@ agradable y rojo si hace calor.
 **Finalidad:** un semáforo de ruido: con silencio, solo el LED verde; con algo de ruido, también
 el naranja; con mucho ruido, los tres.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A utilizar el **micrófono** para medir la **intensidad del sonido**.
@@ -414,7 +483,7 @@ el naranja; con mucho ruido, los tres.
 * P3. ¿Cómo se calcula la **media** de 10 lecturas?
 * P4. ¿Qué pasa si subimos los umbrales a `200` y `500`?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé leer la intensidad del sonido con el micrófono y explicar cómo se calcula la media de
   varias lecturas.
@@ -422,7 +491,13 @@ el naranja; con mucho ruido, los tres.
 * Sé cambiar los umbrales para que el vúmetro sea más o menos sensible.
 * Sé explicar por qué los LED parpadean aunque el ruido sea constante.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -438,6 +513,8 @@ arranque y se nombra el objetivo.
 
 **Finalidad:** dibujar en el escenario con el lápiz moviendo el joystick, como la pizarra mágica
 de dos ruedas.
+
+#### Cómo está
 
 **Objetivos (1.1):**
 
@@ -455,7 +532,7 @@ de dos ruedas.
 * P3. ¿Por qué usamos los umbrales **900** y **100**, y no 512?
 * P4. ¿Qué pasa si quitamos el bloque `bajar lápiz`?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé decir qué eje cambia al mover la palanca a izquierda y derecha, y cuál arriba y abajo.
 * Sé decir qué valores da el joystick en reposo y en los extremos.
@@ -463,7 +540,13 @@ de dos ruedas.
 * Sé explicar por qué usamos los umbrales 900 y 100, y no 512.
 * Sé mover el objeto en las cuatro direcciones con la palanca.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -485,6 +568,8 @@ de dos ruedas.
 **Finalidad:** usar la placa como mando: al inclinarla, el echidna se mueve en esa dirección, y
 al levantarla de golpe, salta.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A utilizar el **acelerómetro** para detectar la **inclinación** y los **movimientos bruscos**
@@ -501,7 +586,7 @@ al levantarla de golpe, salta.
 * P3. ¿Qué pasa si quitamos el bloque `siguiente disfraz`?
 * P4. ¿Qué cambiarías para que el echidna camine **más deprisa**?
 
-**Ahora:**
+**Qué he aprendido (3.3):**
 
 * Sé explicar qué pasa si inclino poco la placa y por qué.
 * Sé decir qué valor da el eje x con la placa plana.
@@ -509,7 +594,13 @@ al levantarla de golpe, salta.
 * Sé explicar qué pasa si quito `siguiente disfraz`.
 * Sé explicar qué es un hilo y por qué usamos dos para saltar (Mejóralo 3).
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (3.1):** sin cambios.
+
+**Qué he aprendido (3.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -532,6 +623,8 @@ al levantarla de golpe, salta.
 **Finalidad:** un asistente que enciende o apaga el LED RGB según lo que le escribimos, con un
 modelo de texto entrenado en LearningML.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A crear un **modelo de machine learning** que clasifica **textos**.
@@ -547,7 +640,7 @@ modelo de texto entrenado en LearningML.
 * P3. ¿Qué hacemos si el modelo se equivoca o la confianza es baja?
 * P4. Escribes «Ya es de día» y el modelo la clasifica como **Apaga** con un **55 %** de confianza. ¿Qué hace el programa?
 
-**Ahora:**
+**Qué he aprendido (4.3):**
 
 * Sé entrenar en LearningML un modelo que clasifica frases en **Enciende** y **Apaga**.
 * Sé explicar qué es una **clase** y qué es un **ejemplo** con este proyecto.
@@ -555,7 +648,13 @@ modelo de texto entrenado en LearningML.
 * Sé explicar qué hace el programa cuando la **confianza** no pasa de 60.
 * Sé usar el bloque `clasificar texto` para encender y apagar el LED RGB.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (4.1):** sin cambios.
+
+**Qué he aprendido (4.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -572,6 +671,8 @@ modelo de texto entrenado en LearningML.
 **Finalidad:** enseñar un residuo a la cámara para que el sistema decida si va al contenedor
 amarillo o al azul, encienda el LED RGB de ese color y abra la tapa con un servo.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A crear un **modelo de machine learning** que clasifica **imágenes**.
@@ -586,14 +687,20 @@ amarillo o al azul, encienda el LED RGB de ese color y abra la tapa con un servo
 * P3. ¿Por qué probamos el modelo con residuos que **no** usamos al entrenar?
 * P4. ¿Qué ángulo cierra las tapas? ¿Y cuál las abre?
 
-**Ahora:**
+**Qué he aprendido (4.3):**
 
 * Sé entrenar un modelo que clasifica imágenes de residuos en sus clases.
 * Sé explicar por qué cada clase necesita muchas imágenes distintas.
 * Sé usar `imagen de vídeo` y `clasificar imagen` para clasificar lo que ve la cámara.
 * Sé mover el servo al ángulo que abre las tapas y al que las cierra.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (4.1):** sin cambios.
+
+**Qué he aprendido (4.3):**
 
 | Fila | Se comprueba con |
 |---|---|
@@ -611,6 +718,8 @@ amarillo o al azul, encienda el LED RGB de ese color y abra la tapa con un servo
 **Finalidad:** mover el echidna inclinando la placa y pulsando SL, con un modelo de números
 entrenado con los valores del acelerómetro.
 
+#### Cómo está
+
 **Objetivos (1.1):**
 
 * A crear un **modelo de machine learning** que clasifica **números**.
@@ -626,14 +735,20 @@ entrenado con los valores del acelerómetro.
 * P3. Inclinas la placa a la **derecha** y mantienes pulsado **SL** durante **2&nbsp;segundos**. ¿Cuántos pasos se mueve el echidna?
 * P4. ¿Qué diferencia hay con **2.11 Movemos el echidna**, que también usa el acelerómetro?
 
-**Ahora:**
+**Qué he aprendido (4.3):**
 
 * Sé entrenar un modelo que reconoce hacia dónde inclino la placa.
 * Sé recoger ejemplos del acelerómetro para cada clase.
 * Sé explicar por qué cada ejemplo tiene dos columnas y cómo las junta el bloque `unir`.
 * Sé explicar en qué se diferencia este mando del programa de 2.11, que usa umbrales.
 
-**Propuesta:**
+#### Nueva propuesta
+
+**Objetivos (1.1):** sin cambios.
+
+**Comprueba lo que sabes (4.1):** sin cambios.
+
+**Qué he aprendido (4.3):**
 
 | Fila | Se comprueba con |
 |---|---|
