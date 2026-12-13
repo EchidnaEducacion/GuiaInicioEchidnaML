@@ -52,8 +52,7 @@ soltamos el botón?
 
 - A leer **entradas digitales**: saber si un botón está pulsado o no.
 - A diferenciar una **entrada** (SR y SL: detectan la orden) de una **salida** (LED rojo: produce la respuesta).
-- A tomar decisiones con el bloque condicional **`si ... si no`**.
-- A usar **condicionales anidados**: un `si` dentro de otro.
+- A tomar decisiones con el bloque condicional **`si`**: si se cumple la condición, se ejecuta lo que hay dentro.
 - A controlar un actuador (el LED) con eventos físicos (pulsaciones).
 
 ---
@@ -115,12 +114,14 @@ Construimos el programa y vemos cómo funciona
 
 Construye este programa arrastrando los bloques al área de trabajo.
 
-Pulsa la **bandera verde** para ejecutarlo y prueba los dos pulsadores.
+Antes de probarlo, piensa qué pasará al pulsar SR, al pulsar SL y al pulsar **los dos a la vez**.
+
+Pulsa la **bandera verde** para ejecutarlo y prueba los tres casos.
 
 </div>
 <div class="centro">
 
-![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led.svg)
+![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led-si.svg)
 
 </div>
 </div>
@@ -135,24 +136,43 @@ Pulsa la **bandera verde** para ejecutarlo y prueba los dos pulsadores.
 SI el pulsador derecho (SR) está pulsado:
     --> Enciende el LED rojo.
 
-SI NO:
-    SI el pulsador izquierdo (SL) está pulsado:
-        --> Apaga el LED rojo.
+SI el pulsador izquierdo (SL) está pulsado:
+    --> Apaga el LED rojo.
 ```
 
-Si no pulsamos ninguno, no hace nada: el LED se queda como estaba.
+Si no pulsamos ninguno, no se cumple ninguna condición: el LED se queda como estaba.
 
 <!--
 Antes de enseñar esta diapositiva, pide a la clase que diga con sus
-palabras qué cree que hará el programa; después, pruébalo y compáralo con
-la explicación.
+palabras qué cree que hará el programa al pulsar SR, al pulsar SL y al
+pulsar los dos a la vez; después, pruébalo y compáralo con la
+explicación. Lo normal es que fallen el tercer caso: es el momento de
+aprendizaje de la siguiente diapositiva.
 
 Errores típicos:
 - SR y SL cambiados en los bloques `¿botón pulsado?`.
-- El segundo `si` fuera del hueco `si no`: funciona casi igual, pero ya
-  no es un condicional anidado.
+- El segundo `si` dentro del primero: SL solo se comprueba con SR
+  pulsado, y el LED ya no se apaga con SL.
 - Falta el `por siempre`: el programa mira los pulsadores una sola vez,
   al pulsar la bandera, y luego no responde.
+-->
+
+---
+
+## ¿Y si pulsamos los dos a la vez?
+
+Los dos `si` se comprueban **siempre**, uno detrás de otro:
+
+- el primero **enciende** el LED,
+- el segundo lo **apaga**,
+- y vuelta a empezar.
+
+Por eso el LED no se queda encendido ni apagado. En el **Mejóralo 3** lo arreglamos.
+
+<!--
+Pide que comparen con lo que predijeron. El error no es de la placa: el
+programa hace exactamente lo que le hemos dicho. Para que mande uno de
+los dos pulsadores hace falta otra estructura (Mejóralo 3).
 -->
 
 ---
@@ -161,7 +181,7 @@ Errores típicos:
 
 ## **2.2** Mejóralo
 
-Tres retos, de menos a más difícil
+Cuatro retos, de menos a más difícil
 
 ---
 
@@ -205,7 +225,60 @@ Crea un **objeto** en EchidnaML que cambie de **disfraz** (encendido y apagado) 
 
 ---
 
-## Mejóralo 3: Pulsador con memoria
+## Mejóralo 3: ¿Quién manda?
+
+Si pulsas **SR y SL a la vez**, el programa enciende y apaga el LED sin parar.
+
+Haz que, cuando pulses los dos, **mande uno de ellos**.
+
+<!--
+Reto avanzado: usa el `si ... si no`, que se presenta en el 2.4, y un
+`si` dentro del `si no` (condicional anidado). No es un objetivo del
+proyecto: es para quien vaya más rápido.
+-->
+
+---
+
+## Mejóralo 3: Pista
+
+<div class="pista">
+
+**Pista:** usa un bloque `si ... si no`: pregunta primero por el pulsador que debe mandar y pon la pregunta por el otro dentro del `si no`. Así, el segundo pulsador solo se comprueba si el primero no está pulsado.
+
+</div>
+
+---
+
+## Mejóralo 3: Ayuda
+
+<div class="dos-columnas">
+<div>
+
+<div class="pista">
+
+**Ayuda:** en esta solución manda **SR**: si está pulsado, el programa ya no mira SL.
+
+¿Qué cambiarías para que mande **SL**?
+
+</div>
+
+</div>
+<div class="centro">
+
+![Bloques programación pulsadores con prioridad](../assets/images/programa-encender-apagar-led.svg)
+
+</div>
+</div>
+
+<!--
+En las máquinas, el botón de paro siempre manda sobre el de marcha: por
+eso tiene sentido que mande SL. Para que mande SL, se pregunta primero
+por SL (apagar) y la pregunta por SR va dentro del `si no`.
+-->
+
+---
+
+## Mejóralo 4: Pulsador con memoria
 
 Programa **un solo pulsador** (por ejemplo, **SL**) para que funcione como el interruptor de la luz de tu habitación:
 
@@ -219,7 +292,7 @@ primer proyecto con una variable.
 
 ---
 
-## Mejóralo 3: Ayuda
+## Mejóralo 4: Ayuda
 
 <div class="dos-columnas">
 <div>
@@ -256,7 +329,7 @@ Tu propio proyecto con lo que has aprendido
 
 ## Crea: el reto
 
-Crea un proyecto propio en el que **los pulsadores SR y SL decidan qué hacen los LED**, con `si ... si no`.
+Crea un proyecto propio en el que **los pulsadores SR y SL decidan qué hacen los LED**, con `si`.
 
 Algunas ideas, por si te sirven:
 
@@ -311,40 +384,50 @@ Comprueba lo que has conseguido
 
 1. En este proyecto, ¿cuál es la **entrada** y cuál la **salida**?
 2. ¿Qué devuelve `¿botón SR pulsado?` si no pulsamos el botón?
-3. ¿Qué ocurre si pulsamos **SR y SL a la vez**?
+3. ¿Qué ocurre si pulsamos **SR y SL a la vez**? ¿Por qué?
 4. ¿Qué le pasa al LED cuando **soltamos** el pulsador?
 
 <!--
 Respuestas:
 1. Entradas: los pulsadores SR y SL. Salida: el LED rojo.
 2. Falso (0).
-3. Se enciende el LED: el programa comprueba primero SR, y SL solo se
-   mira si SR no está pulsado.
-4. Nada: se queda como estaba, porque el programa solo cambia el LED
-   cuando hay una pulsación.
+3. El LED se enciende y se apaga sin parar: en cada vuelta, el primer
+   `si` lo enciende y el segundo lo apaga, porque los dos se comprueban
+   siempre. En el Mejóralo 3 lo arreglamos.
+4. Nada: se queda como estaba. Si no pulsamos ninguno, no se cumple
+   ningún `si` y el programa no cambia el LED.
+
+La 3 ya se vio al predecir en «Replica el ejemplo»: aquí se recupera de
+memoria y se explica.
 -->
 
 ---
 
 ## He conseguido…
 
-<div class="logros">
+<div class="logros compacta">
 
-- Encender y apagar el LED con los pulsadores.
-- Hacer que el LED verde funcione al revés que el rojo (Mejóralo 1).
-- Simular el LED en la pantalla con mensajes (Mejóralo 2).
-- Encender y apagar el LED con un solo pulsador (Mejóralo 3).
-- Crear un proyecto propio en el que los pulsadores controlan los LED (Crea).
+| He conseguido | Hecha | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| Encender y apagar el LED con los pulsadores. | | | |
+| Hacer que el LED verde funcione al revés que el rojo (Mejóralo&nbsp;1). | | | |
+| Simular el LED en la pantalla con mensajes (Mejóralo&nbsp;2). | | | |
+| Decidir qué pulsador manda si pulso los dos a la vez (Mejóralo&nbsp;3). | | | |
+| Encender y apagar el LED con un solo pulsador (Mejóralo&nbsp;4). | | | |
+| Crear un proyecto propio en el que los pulsadores controlan los LED (Crea). | | | |
 
 </div>
+
+<p class="nota-logros"><em>Con ayuda: has abierto la pista de la guía o te ha ayudado el docente.</em></p>
 
 <!--
 Rúbrica orientativa:
 - En proceso: necesita ayuda para construir el programa o confunde los
-  pulsadores o la estructura `si ... si no`.
+  pulsadores o el bloque `si`.
 - Conseguido: el programa funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3, explica para qué sirven la
-  variable y el `esperar hasta que` y crea un proyecto propio.
+- Avanzado: además, resuelve los retos 3 y 4, explica quién manda con el
+  `si ... si no` y para qué sirven la variable y el `esperar hasta que`,
+  y crea un proyecto propio.
 -->
 
 ---
@@ -353,11 +436,12 @@ Rúbrica orientativa:
 
 <div class="logros">
 
-- Sé decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar.
-- Sé señalar cuál es la entrada y cuál la salida en este proyecto.
-- Sé explicar qué hace el programa al pulsar SR y al pulsar SL.
-- Sé explicar por qué se enciende el LED si pulso SR y SL a la vez.
-- Sé explicar por qué el LED se queda como estaba al soltar el pulsador.
+| Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
+|---|:-:|:-:|:-:|
+| A leer una **entrada digital**: decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar. | | | |
+| A distinguir la **entrada** y la **salida** de un proyecto. | | | |
+| A explicar qué hace cada `si` y qué pasa si pulso SR y SL a la vez. | | | |
+| A controlar el LED con pulsaciones y explicar por qué se queda como estaba al soltar el pulsador. | | | |
 
 </div>
 
@@ -365,7 +449,7 @@ Rúbrica orientativa:
 Son los objetivos de «Qué vamos a aprender» redactados como algo que el
 alumnado puede demostrar, no como una sensación. Va después de «Comprueba
 lo que sabes» para que la autoevaluación se apoye en las preguntas. El
-alumnado marca los que cree haber conseguido.
+alumnado gradúa cada uno: lo sabe explicar o hacer, con ayuda o todavía no.
 -->
 
 ---
@@ -374,8 +458,8 @@ alumnado marca los que cree haber conseguido.
 
 1. Entradas: los pulsadores SR y SL. Salida: el LED rojo.
 2. Falso (0).
-3. Se enciende el LED: el programa comprueba primero SR, y SL solo se mira si SR no está pulsado.
-4. Nada: se queda como estaba, porque el programa solo cambia el LED cuando hay una pulsación.
+3. El LED se enciende y se apaga sin parar: en cada vuelta, el primer `si` lo enciende y el segundo lo apaga, porque los dos se comprueban siempre. En el Mejóralo 3 lo arreglamos.
+4. Nada: se queda como estaba. Si no pulsamos ninguno, no se cumple ningún `si` y el programa no cambia el LED.
 
 <!--
 Las mismas respuestas que en la guía («Ver respuestas de 3.1»). Antes de

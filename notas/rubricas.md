@@ -6,7 +6,7 @@ Borrador para revisar. No forma parte de la guía ni se publica.
 
 - Piloto publicado en 2.1 Hola Mundo (guía y diapositivas): tablas en «He conseguido» y «Qué he
   aprendido».
-- 2.3 Interruptor de luz rehecho y aplicado en la guía (13/12/2026); diapositivas pendientes.
+- 2.3 Interruptor de luz rehecho y aplicado en la guía y las diapositivas (13/12/2026).
 - **Vamos por aquí:** revisar aquí las filas de «Qué he aprendido» de 2.2 a 3.3. Sin aplicar.
 - Después: ver «Al aplicar», al final.
 
@@ -178,7 +178,7 @@ ciclo sin parar.
 condicional anidado (ver AGENTS.md, «Progresión entre proyectos»). El error de pulsar SR y SL a
 la vez se usa en la predicción («Explícalo tú») y el Mejóralo 3 («¿Quién manda?») lo resuelve
 con un `si` dentro del `si no`. El pulsador con memoria pasa a ser el Mejóralo 4. Diapositivas
-sin aplicar: se adaptan cuando el autor dé el visto bueno a la guía.
+aplicadas tras el visto bueno del autor a la guía (13/12/2026).
 
 #### Cómo está
 
@@ -222,7 +222,6 @@ evocación.
   nuevo. Se puede remitir al 2.3.
 - **Libro** (`libroEchidna/capitulos/itinerario.md`, 5.3): los condicionales anidados pasan al
   2.8 y al 2.9.
-- **Diapositivas del 2.3**: cuando el autor dé el visto bueno a la guía.
 
 ### 2.4 Timbre
 

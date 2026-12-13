@@ -379,6 +379,13 @@ img.img-bloque[src$=".svg"] { zoom: 2.13; }
   border-radius: 4px;
 }
 
+/* Tabla de logros con muchas filas (2.3, cuatro Mejóralo y el Crea):
+   letra y relleno menores para que quepa con su aclaración. */
+.logros.compacta table { font-size: .68em; }
+
+.logros.compacta th,
+.logros.compacta td { padding: .15em .6em; }
+
 /* Aclaración bajo la tabla («Con ayuda: …»). */
 .nota-logros { font-size: .7em; margin-top: .3em; }
 

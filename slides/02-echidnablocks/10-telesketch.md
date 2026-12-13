@@ -246,7 +246,7 @@ Al soltarlo, vuelve a bajar.
 Para ir más allá: que una pulsación suba el lápiz y otra lo baje. Hace
 falta una variable que recuerde si el lápiz está subido y
 `esperar hasta que no ¿botón SL pulsado?`, como en el pulsador con
-memoria (Mejóralo 3 de 2.3).
+memoria (Mejóralo 4 de 2.3).
 -->
 
 ---
