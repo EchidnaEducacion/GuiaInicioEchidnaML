@@ -17,10 +17,13 @@ presentaría a la vez el pulsador y el zumbador.
 - **Ejemplo**: dos `si` independientes (SR enciende, SL apaga), sin `si no`.
 - **1.1**: el objetivo del condicional pasa a ser el bloque `si`. Se quita el de los
   condicionales anidados. Quedan cuatro objetivos.
-- **SR y SL a la vez**: con dos `si`, el LED se enciende y se apaga en cada vuelta. La P3 lo
-  pregunta y el **Mejóralo 3** («¿Quién manda?») lo resuelve con el `si` dentro del `si no`,
+- **SR y SL a la vez**: con dos `si`, el LED se enciende y se apaga en cada vuelta. **El error
+  se usa en la predicción**: «Explícalo tú» pide predecir qué pasará al pulsar los dos, y
+  «Cómo funciona» lo explica para comparar. La P3 lo recupera como evocación y el **Mejóralo 3** («¿Quién manda?») lo resuelve con el `si` dentro del `si no`,
   como mejora y no como objetivo. El reto 3 puede usar bloques que aún no se han visto
   (AGENTS.md, «Mejóralo y Crea»).
+- **«Explícalo tú»**: añade los tres casos (SR, SL y los dos a la vez). **Excepción a la frase
+  fija** de AGENTS.md: anotarla al aplicar.
 - **Mejóralo**: el pulsador con memoria pasa a ser el 4. **Excepción: cuatro Mejóralo**, de
   momento.
 - **Crea**: «con `si ... si no`» pasa a «con `si`».
@@ -40,7 +43,7 @@ presentaría a la vez el pulsador y el zumbador.
 ## Por hacer o comprobar
 
 - **Probar en la placa** qué se ve al pulsar SR y SL a la vez con los dos `si` (parpadeo,
-  encendido a medias o apagado), y ajustar la respuesta 3 y el Mejóralo 3.
+  encendido a medias o apagado), y ajustar «Cómo funciona», la respuesta 3 y el Mejóralo 3.
 - **Programa nuevo en Rgraficos**: `programa-encender-apagar-led-si.svg` (nombre provisional),
   con dos `si` independientes dentro de `por siempre`. La imagen actual,
   `programa-encender-apagar-led.svg` (el anidado, en el que manda SR), pasa a ser la Ayuda
@@ -101,7 +104,7 @@ Construye este programa, que enciende y apaga el LED rojo con los dos pulsadores
 
 ![Bloques programación pulsadores](../assets/images/programa-encender-apagar-led-si.svg "Bloques programación pulsadores")
 
-**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa. Después pruébalo, lee cómo funciona y compara.
+**Explícalo tú:** antes de probarlo, di con tus palabras qué crees que hará el programa: al pulsar SR, al pulsar SL y al pulsar **los dos a la vez**. Después pruébalo, lee cómo funciona y compara.
 
 **Cómo funciona**:
 
@@ -116,6 +119,8 @@ SI el pulsador derecho (SR) está presionado:
 SI el pulsador izquierdo (SL) está presionado:
     --> Apaga el LED rojo.
 ```
+
+¿Y si pulsamos los dos a la vez? Los dos `si` se comprueban siempre, uno detrás de otro: el primero enciende el LED y el segundo lo apaga, en cada vuelta. Por eso el LED no se queda encendido ni apagado. *(Por comprobar en la placa: qué se ve exactamente.)* En el Mejóralo 3 lo arreglamos.
 
 ### 2.2 Mejóralo
 
