@@ -27,6 +27,24 @@ alumnado que empiezan con la placa.
   a más difícil) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
   `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
+- **Progresión entre proyectos**: cada proyecto se apoya en los anteriores
+  y añade poco cada vez. Al añadir, reordenar o cambiar un proyecto,
+  comprueba las dos reglas:
+    - **Un componente nuevo por proyecto.** El resto ya se ha usado antes:
+      el 2.3 presenta los pulsadores con el LED, que ya se conoce, y el 2.4
+      el zumbador con un pulsador. Por eso no se puede adelantar el Timbre
+      al Interruptor de luz: presentaría pulsador y zumbador a la vez.
+    - **Un concepto computacional nuevo cada vez**, de lo simple a lo
+      complejo, y sin que un concepto aparezca antes que lo que necesita.
+      Orden actual: secuencia y bucle `por siempre` (2.1), secuencia
+      temporizada (2.2), condicional con una entrada (2.3), `si ... si no`
+      (2.4), operador de comparación y umbral (2.5), evento de tecla y
+      `unir` textos (2.7), `si ... si no` dentro de otro (2.8 y 2.9), varios
+      `si` con umbrales y coordenadas (2.10), y dos hilos (2.11, Mejóralo 3).
+      Las variables aparecen en los Mejóralo (2.3, 2.9). En IA: clasificar
+      textos, imágenes y números (3.1 a 3.3).
+    - **Pendiente**: el 2.3 presenta el condicional anidado junto al primer
+      condicional, en contra de la segunda regla. Está en revisión.
 - **Mejóralo y Crea**: el criterio para repartir los retos es
     - **Mejóralo**: hace mejor **lo mismo** que se ha construido (el mismo
       timbre, el mismo Telesketch); no es otra idea. El reto 3 es para el
