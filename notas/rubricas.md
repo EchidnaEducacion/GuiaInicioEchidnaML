@@ -17,7 +17,7 @@ en «Decisión» antes de aplicar.
 - **2.2 Semáforo.** La fila de la programación cíclica no tiene pregunta propia: se propone
   ampliar la P1 («¿Qué pasa al terminar?»). Decisión: pendiente.
 - **2.3 Interruptor de luz.** Los objetivos 3 y 4 se solapan (condicional y condicional
-  anidado): ¿se juntan en una fila y quedan cuatro? Decisión: pendiente.
+  anidado). Decisión: se mantienen las cinco filas; la 3 y la 4 se comprueban con la P3.
 - **2.4 Timbre.** La fila 3 sustituye a «qué pasa si quito `apagar zumbador`», como en el Hola
   Mundo: ¿de acuerdo con la nueva redacción? Decisión: pendiente.
 - **2.5 Interruptor crepuscular.** Ninguna pregunta pide explicar el sistema automático: ¿basta
@@ -212,14 +212,19 @@ ciclo sin parar.
 |---|---|
 | A leer una **entrada digital**: decir qué valor da `¿botón SR pulsado?` con el botón pulsado y sin pulsar. | P2 |
 | A distinguir la **entrada** y la **salida** de un proyecto. | P1 |
-| A explicar qué parte del `si ... si no` se ejecuta al pulsar SR y al pulsar SL. | Compruébalo |
+| A explicar qué parte del `si ... si no` se ejecuta al pulsar SR y al pulsar SL. | P3 |
 | A explicar para qué sirve el `si` dentro del `si no` y qué pasa al pulsar SR y SL a la vez. | P3 |
 | A controlar el LED con pulsaciones y explicar por qué se queda como estaba al soltar el pulsador. | P4 |
 
 **Dudas:**
 
-- Los objetivos 3 y 4 se solapan (condicional y condicional anidado). ¿Se juntan en una fila y
-  quedan cuatro?
+- Los objetivos 3 y 4 se solapan (condicional y condicional anidado). Se mantienen las cinco
+  filas, una por objetivo: la 3, qué hace cada parte al pulsar SR y al pulsar SL; la 4, para qué
+  sirve el `si` de dentro, con los dos pulsadores a la vez. Juntarlas obligaría a juntar también
+  los objetivos en el 1.1.
+- La fila 3 solo tenía el Compruébalo, que deja ver qué hace el LED pero no pide explicar qué
+  parte se ejecuta. Pasa a la P3: su respuesta («comprueba primero SR, y SL solo se mira si SR no
+  está pulsado») es justo eso.
 
 ### 2.4 Timbre
 
