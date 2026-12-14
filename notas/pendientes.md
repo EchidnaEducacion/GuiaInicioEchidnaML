@@ -43,6 +43,7 @@ candidatos para llevar la variable a los ejemplos de la temperatura (2.5) y del 
 `libroEchidna/notas/itinerario-notas.md`, «Variables: candidatos».
 
 Propuesta del autor: en Movemos el echidna, un Mejóralo con una variable que cambie la
-velocidad según la inclinación.
+velocidad según la inclinación. **Aplicada** (14/12/2026): Mejóralo 4, «Más inclinación, más
+velocidad», en la guía y las diapositivas.
 
-Decisión: pendiente.
+Decisión: pendiente en lo demás.
