@@ -165,6 +165,67 @@ Solo como recordatorio: el libro se cambia allí (`libroEchidna`, capítulo 5,
   de LED RGB.
 - Las notas del 5.3.
 
+## Análisis del 2.8b en la progresión (14/12/2026)
+
+Revisión de `docs/02-echidnablocks/08b-lampara-de-ambiente.md` (borrador local) con el libro.
+Conclusión: el cambio tiene sentido y mejora la progresión, pero el ejemplo trae demasiado
+nuevo a la vez por los dos hilos.
+
+### Hardware: mejora
+
+- **Etapa 5 (salida analógica sola):** el LED RGB tiene ahora un proyecto propio, como la
+  temperatura (2.5) para las entradas analógicas: primero se conoce el componente y después se
+  usa para decidir. El termómetro juntaba las etapas 5 y 6.
+- **Etapa 6 (entrada analógica que controla una salida analógica):** sale del ejemplo, pero no
+  se pierde: está en el «Mezclador de colores» del Crea y, en pantalla, en el Mejóralo 4 de
+  Movemos el echidna (velocidad proporcional a la inclinación). Responde a la duda 4.
+- Las dos vueltas atrás del itinerario (piano de frutas y vúmetro) no cambian.
+
+### Conceptos: mejora, con un problema
+
+El `repetir` y las variables forman una escalera completa:
+
+| | Se asoma en una mejora | Llega al ejemplo | Se vuelve a usar |
+|---|---|---|---|
+| `repetir` | 2.2, Mejóralo 1 (pista) | 2.8b | 2.11, Mejóralo 3 (el salto, 10 veces 5) |
+| Variables | 2.3, Mejóralo 4 (`estadoLED`) | 2.8b | 2.9 (media, interruptor de palmada); 2.11, Mejóralo 4 (`velocidad`) |
+
+Es el patrón de las mejoras que adelantan lo que el ejemplo trae después.
+
+**El problema: los dos hilos del ejemplo.**
+
+- **Carga:** el ejemplo junta el componente nuevo, la mezcla de colores, el `repetir`, la
+  variable y el paralelismo. Más que el termómetro, que era lo que se quería evitar.
+- **Orden:** el paralelismo llega al final del itinerario y en mejoras (vúmetro; Movemos el
+  echidna, Mejóralo 3). Las diapositivas del 2.11 dicen «Es el primer proyecto con dos hilos
+  de ejecución»: dejaría de ser cierto.
+- **No hace falta:** con un solo programa funciona igual (dentro del `repetir`, `sumar 1 a R`
+  y `LED R G B` con `R`). Los dos hilos vienen del programa de «Todos los colores», que es el
+  Mejóralo 4.
+- Si se quitan, cambian la pregunta 3 de «Comprueba lo que sabes» (por ejemplo, «¿Qué pasaría
+  si quitamos `sumar 1 a R`?»), la línea de los dos hilos de «Qué vamos a aprender» y la fila
+  de los dos programas de «Qué he aprendido».
+
+### Otras observaciones
+
+- **Sin `esperar`:** en Scratch, cada vuelta de un bucle espera a que se redibuje la pantalla
+  (unas 30 por segundo), así que 255 vueltas tardan unos 8 segundos. Si EchidnaBlocks funciona
+  igual, no hace falta `esperar`, y no se da el error del Hola Mundo que se proponía en el
+  ejemplo. Comprobarlo en la placa.
+- **`repetir` dentro de `por siempre`:** son dos bucles anidados en el ejemplo. Asumible (el
+  `por siempre` se conoce desde el 2.1). Opción más sencilla: que la lámpara se encienda poco a
+  poco una sola vez y que el `por siempre` llegue con el Mejóralo 1 (la luz respira).
+- **Crea:** cuatro ideas. «Panel de control» trae otro evento (`al hacer clic en este
+  objeto`); como es una idea abierta, no carga el ejemplo.
+
+### Propuesta
+
+1. Quitar los dos hilos del ejemplo: un solo programa; los hilos, solo en el Mejóralo 4.
+2. Probar en la placa cuánto tarda el recorrido sin `esperar`.
+3. Opcional: el ejemplo sin `por siempre`.
+
+Decisión del autor: lo piensa.
+
 ## Dudas abiertas
 
 1. **El título:** ¿«Lámpara de ambiente»?
