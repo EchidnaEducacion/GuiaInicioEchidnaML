@@ -313,10 +313,14 @@ FORMA DE TRABAJAR
 
 ## Dudas abiertas
 
-1. **El título:** ¿«Lámpara de ambiente»?
-2. **El color del ejemplo:** ¿verde?
-3. **El `repetir`:** ¿se presenta antes, en el Mejóralo 1 del Semáforo?
-4. **Un sensor:** ¿alguna mejora usa un sensor, para no perder la etapa «entrada analógica
-   que controla una salida analógica»?
+1. ~~**El título:** ¿«Lámpara de ambiente»?~~ Resuelta: «Lámpara de ambiente».
+2. ~~**El color del ejemplo:** ¿verde?~~ Resuelta: rojo.
+3. **El `repetir`:** ¿se presenta antes, en el Mejóralo 1 del Semáforo? (Hoy su pista ya
+   sugiere un bloque que repite.) Sin decidir.
+4. ~~**Un sensor:**~~ Resuelta en el análisis: la etapa está en el «Mezclador de colores» del
+   Crea y en el Mejóralo 4 de Movemos el echidna.
 
-Decisión: pendiente.
+Decisión: aplicada (14/12/2026). El 2.8 Lámpara de ambiente sustituye al Termómetro de colores
+en la guía y las diapositivas; copia del termómetro en `notas/termometro-colores.md` y
+`notas/termometro-colores-diapositivas.md`. Queda fuera de este repositorio: la tarjeta y la
+miniatura del 2.8 en `EchidnaEducacion.github.io` y el libro.

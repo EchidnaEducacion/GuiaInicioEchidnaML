@@ -42,6 +42,9 @@ Mando de inclinación (3.3: `acelX`, `acelY`). El libro tiene
 candidatos para llevar la variable a los ejemplos de la temperatura (2.5) y del vúmetro (2.9):
 `libroEchidna/notas/itinerario-notas.md`, «Variables: candidatos».
 
+**Actualizado (14/12/2026):** el 2.8 Lámpara de ambiente es ahora el primer ejemplo de
+EchidnaBlocks con una variable (`R`), junto con el `repetir` y los dos hilos.
+
 Propuesta del autor: en Movemos el echidna, un Mejóralo con una variable que cambie la
 velocidad según la inclinación. **Aplicada** (14/12/2026): Mejóralo 4, «Más inclinación, más
 velocidad», en la guía y las diapositivas.
