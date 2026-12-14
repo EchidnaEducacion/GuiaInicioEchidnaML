@@ -24,7 +24,7 @@ alumnado que empiezan con la placa.
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil; el 2.3 y el 2.10 tienen cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
+  a más difícil; el 2.3, el 2.10 y el 2.11 tienen cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
   `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
 - **Progresión entre proyectos**: cada proyecto se apoya en los anteriores
@@ -43,7 +43,7 @@ alumnado que empiezan con la placa.
       sonido desde el ordenador (2.7), `si ... si no` dentro de otro (2.8 y
       2.9), varios
       `si` con umbrales y coordenadas (2.10), y dos hilos (2.11, Mejóralo 3).
-      Las variables aparecen en los Mejóralo (2.3, 2.9). En IA: clasificar
+      Las variables aparecen en los Mejóralo (2.3, 2.9, 2.11). En IA: clasificar
       textos, imágenes y números (3.1 a 3.3).
     - **Lo que se adelanta, en un Mejóralo avanzado.** El ejemplo del 2.3
       usa dos `si` independientes; al pulsar SR y SL a la vez, el LED se
