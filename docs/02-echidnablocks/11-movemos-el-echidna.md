@@ -84,6 +84,12 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
         ![Bloques programación Movemos el echidna con salto](../assets/images/programa-movemos-el-echidna.svg "Bloques programación Movemos el echidna con salto")
 
+4. **Más inclinación, más velocidad:** Haz que el echidna camine más deprisa cuanto más inclines la placa, y más despacio si la inclinas poco.
+
+    ??? pista "Ver pista"
+
+        Crea una variable `velocidad` y, dentro del `por siempre`, guarda en ella `leer acelerómetro x` multiplicado por `20`. Después usa `sumar a x` con la variable `velocidad`. ¿Siguen haciendo falta los dos `si`? ¿Qué pasa con la placa plana?
+
 ### 2.3 Crea
 
 Ahora te toca a ti: crea un proyecto propio en el que el **acelerómetro** detecte la inclinación o los movimientos de la placa.
@@ -116,6 +122,7 @@ Ahora te toca a ti: crea un proyecto propio en el que el **acelerómetro** detec
 * Moverlo también arriba y abajo con el eje Y (Mejóralo 1).
 * Que no se salga de la pantalla (Mejóralo 2).
 * Hacerlo saltar con un segundo hilo (Mejóralo 3).
+* Que camine más deprisa cuanto más inclino la placa (Mejóralo 4).
 
 </div>
 
