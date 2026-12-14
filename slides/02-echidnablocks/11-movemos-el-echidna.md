@@ -19,9 +19,9 @@ Proyectos de inicio con EchidnaML
 
 <!--
 Notas del docente: último proyecto con EchidnaBlocks. Se presenta el
-acelerómetro y la placa pasa a ser un mando de videojuego. Es el primer
-proyecto con dos hilos de ejecución que funcionan a la vez (en el
-Mejóralo 3).
+acelerómetro y la placa pasa a ser un mando de videojuego. Los dos hilos
+de ejecución, que llegaron en 2.8 Lámpara de ambiente, vuelven en el
+Mejóralo 3.
 -->
 
 ---
@@ -241,8 +241,8 @@ Para que pueda saltar mientras camina, usa un **segundo programa** que también 
 </div>
 
 <!--
-Es el primer proyecto con dos hilos de ejecución. Si todo estuviera en
-un solo `por siempre`, durante el salto el echidna no podría moverse
+Como en 2.8 Lámpara de ambiente, el programa tiene dos hilos de
+ejecución. Si todo estuviera en un solo `por siempre`, durante el salto el echidna no podría moverse
 hacia los lados.
 
 Aviso: al levantar la placa de golpe, sujetarla bien y con cuidado del

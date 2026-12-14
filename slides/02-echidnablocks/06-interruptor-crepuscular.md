@@ -255,8 +255,8 @@ a la luz con el sensor y un umbral.
 
 «Medidor de luz» necesita condicionales uno dentro de otro para
 distinguir cuatro niveles (ningún LED, uno, dos o los tres), con tres
-umbrales; los condicionales anidados para varias zonas se ven en 2.8
-Termómetro de colores.
+umbrales; los condicionales anidados para varias zonas se ven en 2.9
+Vúmetro.
 -->
 
 ---

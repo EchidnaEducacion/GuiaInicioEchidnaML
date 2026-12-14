@@ -206,7 +206,7 @@ Haz que el **LED RGB** se ilumine de un **color distinto** cada vez que toques u
 
 <!--
 Es la primera vez que se usa el LED RGB con valores; se presenta en
-2.8 Termómetro de colores. Cada color va de 0 (apagado) a 255 (máxima
+2.8 Lámpara de ambiente. Cada color va de 0 (apagado) a 255 (máxima
 intensidad).
 -->
 
@@ -415,7 +415,7 @@ guía.
 
 Ya sabes convertir objetos cotidianos en teclas.
 
-Siguiente proyecto: **2.8 Termómetro de colores**
+Siguiente proyecto: **2.8 Lámpara de ambiente**
 
 ---
 

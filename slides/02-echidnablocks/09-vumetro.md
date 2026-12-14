@@ -19,8 +19,9 @@ Proyectos de inicio con EchidnaML
 
 <!--
 Notas del docente: se presenta el micrófono, un sensor cuya lectura
-cambia muy deprisa. Repite la estructura del Termómetro de colores (un
-`si ... si no` dentro de otro para tres niveles), ahora con los tres LED.
+cambia muy deprisa. Es el primer ejemplo con un `si ... si no` dentro
+de otro, para tres niveles con los tres LED; ya se adelantó en el
+Mejóralo 3 de 2.3 Interruptor de luz.
 Es útil en el aula como semáforo de ruido.
 -->
 

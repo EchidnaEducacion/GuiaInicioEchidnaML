@@ -259,7 +259,7 @@ Qué vamos a hacer y cómo
 <div>
 
 7. Piano de frutas
-8. Termómetro de colores
+8. Lámpara de ambiente
 9. Vúmetro
 10. Telesketch
 11. Movemos el echidna
