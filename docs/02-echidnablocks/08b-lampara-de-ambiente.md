@@ -13,7 +13,7 @@ Y vamos a entender cómo se forman los colores en una pantalla: cada **píxel** 
 * A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul) con valores de 0 a 255.
 * A usar el bloque **`repetir`** para hacer algo un número de veces.
 * A usar una **variable** que cambia en cada vuelta.
-* A hacer un programa con **dos hilos** en paralelo: dos programas que funcionan a la vez.
+* A organizar el programa en **dos hilos** que funcionan a la vez: uno **calcula** (cambia la variable) y otro **muestra** (la pone en el LED RGB).
 
 ### 1.2 Qué vamos a usar
 
@@ -43,52 +43,49 @@ Los dos programas empiezan a la vez al pulsar la bandera verde y funcionan al mi
 
 ??? explicacion "Ver cómo funciona"
 
-    La variable `R` guarda cuánto rojo tiene el LED. El primer programa la cambia y el segundo la pone en el LED RGB.
+    Un programa **calcula**: cambia la variable `R`, que guarda cuánto rojo tiene el LED. El otro **muestra**: pone `R` en el rojo del LED RGB. En las mejoras solo cambiarás el que calcula.
 
     ```
-    Primer programa:
+    Programa que calcula:
         R vale 0.
-        REPITE por siempre:
-            REPITE 255 veces:
-                --> Suma 1 a R.
-            --> R vuelve a valer 0.
+        REPITE 255 veces:
+            --> Suma 1 a R.
+            --> Espera 0.05 segundos.
 
-    Segundo programa:
+    Programa que muestra:
         REPITE por siempre:
             --> Pon R en el rojo del LED RGB (verde y azul a 0).
     ```
 
-    En cada vuelta del `repetir`, `R` vale 1 más: el rojo se enciende poco a poco hasta 255, su máxima intensidad. Después `R` vuelve a 0: el LED se apaga y el rojo vuelve a subir.
+    En cada vuelta del `repetir`, el rojo sube un poco, hasta 255, su máxima intensidad. Después se queda encendido.
 
 ### 2.2 Mejóralo
 
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
-1. **La luz respira:** Haz que el rojo, después de subir, **baje** poco a poco hasta apagarse, en lugar de apagarse de golpe.
+1. **Desvanecimiento:** Haz que el rojo, después de subir, **baje** poco a poco hasta apagarse.
 
     ??? pista "Ver pista"
 
-        Para que el rojo baje, quita el bloque que pone `R` a 0 y pon en su lugar otro `repetir 255` con `sumar a R -1`: así resta 1 en cada vuelta.
+        Debajo del `repetir` que sube el rojo, añade otro `repetir 255` con `sumar a R -1`: así resta 1 en cada vuelta.
 
-2. **Del rojo al amarillo:** Cuando el rojo llegue a 255, haz que se quede así y que empiece a subir el **verde**. El LED pasará de rojo a naranja y de naranja a amarillo.
-
-    ??? pista "Ver pista"
-
-        Crea otra variable, `G`, que empiece en `0`, y ponla en el verde del bloque `LED R G B`. Después del `repetir` del rojo, añade otro `repetir 255` que sume 1 a `G`.
-
-3. **Lámpara arcoíris:** Sigue la rueda de colores cambiando **un solo color cada vez**: baja el rojo (del amarillo al verde), sube el azul (al cian), baja el verde (al azul), sube el rojo (al morado) y baja el azul (de vuelta al rojo).
+2. **La luz respira:** Haz que el rojo suba y baje **sin parar**.
 
     ??? pista "Ver pista"
 
-        Necesitas tres variables, `R`, `G` y `B`, en el bloque `LED R G B`, y un `repetir 255` para cada paso de la rueda. En cada paso cambia un solo color: sube (`sumar a … 1`) o baja (`sumar a … -1`). Desde el rojo, son seis pasos: sube el verde, baja el rojo, sube el azul, baja el verde, sube el rojo y baja el azul.
+        Pon un `por siempre` alrededor de los dos `repetir`.
 
-4. **Todos los colores:** El LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul. Recorrerlos todos tarda muchísimo: no esperes a verlos todos.
+3. **Tres colores:** Haz lo mismo con el **verde** y el **azul**, con un programa para cada color: tres programas que calculan a la vez (`R`, `G` y `B`).
 
-    ??? ayuda "Ver ayuda"
+    ??? pista "Ver pista"
 
-        En este ejemplo del manual, tres `repetir`, uno dentro de otro, van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB:
+        Duplica el programa del rojo y cambia la variable a `G` o `B`. En el programa que muestra, pon las tres variables en el bloque `LED R G B`.
 
-        ![Bloques programación recorrer todos los colores](../assets/images/programa-rgb-anidado.svg "Bloques programación recorrer todos los colores")
+4. **Cambia los tiempos:** Haz que cada color cambie a su ritmo. Con tiempos distintos en cada color, la mezcla cambia todo el rato: es la lámpara de ambiente.
+
+    ??? pista "Ver pista"
+
+        Para que un color vaya más despacio, aumenta su `esperar`. Para que vaya más deprisa, acórtalo o da pasos más grandes: por ejemplo, `sumar a R 5` y `repetir 51`, para llegar igual a 255.
 
 ### 2.3 Crea
 
@@ -96,16 +93,20 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 
 ??? ideas "Ver ideas"
 
+    * **Panel de control:** crea en la pantalla un panel con botones de colores, un objeto para cada botón. Al hacer clic en un botón, el LED RGB se enciende de ese color; añade otro botón para apagarlo. **Pista:** cada botón empieza con el bloque `al hacer clic en este objeto`.
     * **Lámpara de noche:** cuando se hace de noche, el LED RGB se enciende en un color suave. Con los pulsadores SR y SL puedes elegir otro color.
     * **Termómetro de colores:** el LED RGB se enciende en **azul** si hace frío, en **verde** si la temperatura es agradable y en **rojo** si hace calor.
     * **Mezclador de colores:** elige un sensor para cada color del LED RGB (rojo, verde y azul) y mira cómo cambia la mezcla. **Pista:** pasa el valor de cada sensor al rango 0–255; la luz, por ejemplo, va de 0 a 1023, así que divídela entre 4.
+    * **Todos los colores:** el LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul. Recorrerlos todos tarda muchísimo: no esperes a verlos todos. En este ejemplo del manual, tres `repetir`, uno dentro de otro, van cambiando las variables `R`, `G` y `B`, y un segundo programa las pone en el LED RGB:
+
+        ![Bloques programación recorrer todos los colores](../assets/images/programa-rgb-anidado.svg "Bloques programación recorrer todos los colores")
 
 ## 3. Reflexionamos
 
 ### 3.1 Comprueba lo que sabes
 
 1. ¿Cuántas vueltas da el `repetir`?
-2. ¿Qué valor tiene la variable `R` la primera vez que termina el `repetir`?
+2. ¿Qué valor tiene la variable `R` al terminar el `repetir`?
 3. ¿Qué pasaría si quitamos el segundo programa?
 4. ¿Cómo se forma el **amarillo** en un píxel de la pantalla?
 
@@ -120,10 +121,10 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 | He conseguido | Hecha | Con ayuda | Todavía no |
 |---|:-:|:-:|:-:|
 | Encender el LED RGB en rojo poco a poco. | | | |
-| Hacer que la luz respire (Mejóralo 1). | | | |
-| Pasar del rojo al amarillo subiendo el verde (Mejóralo 2). | | | |
-| Recorrer los colores del arcoíris (Mejóralo 3). | | | |
-| Recorrer todos los colores (Mejóralo 4). | | | |
+| Apagarlo poco a poco (Mejóralo 1). | | | |
+| Hacer que la luz respire sin parar (Mejóralo 2). | | | |
+| Mezclar los tres colores con un programa para cada uno (Mejóralo 3). | | | |
+| Cambiar el ritmo de cada color (Mejóralo 4). | | | |
 
 </div>
 
@@ -138,7 +139,7 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 | A poner los valores de `LED R G B` para conseguir un color y explicar cómo se forma en un píxel. | | | |
 | A decir cuántas vueltas da un `repetir`. | | | |
 | A decir qué valor tiene una variable que cambia en cada vuelta. | | | |
-| A explicar qué hace cada uno de los dos programas que funcionan a la vez. | | | |
+| A explicar qué hace el programa que calcula y qué hace el que muestra. | | | |
 
 </div>
 
