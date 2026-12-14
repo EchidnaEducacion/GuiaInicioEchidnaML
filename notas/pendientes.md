@@ -50,3 +50,11 @@ velocidad según la inclinación. **Aplicada** (14/12/2026): Mejóralo 4, «Más
 velocidad», en la guía y las diapositivas.
 
 Decisión: pendiente en lo demás.
+
+## `repetir` en el Semáforo (14/12/2026)
+
+El `repetir` llega en el ejemplo del 2.8 Lámpara de ambiente. La pista del Mejóralo 1 del
+Semáforo (2.2) ya sugiere un bloque que repite («Busca un bloque que repita algo un número de
+veces»). ¿Se presenta allí de forma explícita, antes del 2.8?
+
+Decisión: pendiente.
