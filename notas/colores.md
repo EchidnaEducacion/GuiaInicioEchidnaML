@@ -224,7 +224,92 @@ Es el patrón de las mejoras que adelantan lo que el ejemplo trae después.
 2. Probar en la placa cuánto tarda el recorrido sin `esperar`.
 3. Opcional: el ejemplo sin `por siempre`.
 
-Decisión del autor: lo piensa.
+Decisión del autor: ver la sección siguiente.
+
+## Decisión del autor: se mantienen los dos hilos (14/12/2026)
+
+El autor descarta quitar los hilos del ejemplo: con un solo hilo, las mejoras se complican
+mucho, porque hay que controlar a la vez las variables y el LED RGB, y mezclar las dos ideas
+perjudica más de lo que ayuda. Con dos hilos, **un programa calcula** (cambia las variables) y
+**otro muestra** (pone las variables en el LED). Las mejoras solo tocan el programa que calcula;
+el que muestra no cambia. Conviene que «Ver cómo funciona» lo diga con esas palabras.
+
+Nueva secuencia, una cosa nueva en cada paso:
+
+- **Ejemplo:** un solo `repetir`, sin `por siempre`: la lámpara se enciende poco a poco una
+  vez. Dos hilos: el que calcula `R` y el que la pone en el LED.
+- **Mejóralo 1:** desvanecimiento: otro `repetir` que resta 1 a `R`.
+- **Mejóralo 2:** un `por siempre`, para que la luz respire sin parar.
+- **Mejóralo 3:** lo mismo con `G` y `B`, **un hilo para cada color**: tres hilos que calculan
+  a la vez, más el que muestra (decisión del autor: más sencillo que ampliar un solo hilo).
+- **Mejóralo 4:** cambiar los tiempos. Más despacio, con un `esperar` dentro del `repetir`;
+  más deprisa, sumando más en cada vuelta (`sumar 5`), porque, si EchidnaBlocks funciona como
+  Scratch, cada vuelta espera al redibujado de la pantalla. Con tiempos distintos en cada
+  hilo, los colores se mezclan de forma cambiante: es la lámpara de ambiente.
+- «Todos los colores» (los `repetir` anidados) sale de las mejoras; puede pasar al Crea.
+
+Consecuencias:
+
+- **Guía:** en las diapositivas del 2.11, quitar «Es el primer proyecto con dos hilos de
+  ejecución». El paralelismo llega en el ejemplo del 2.8b y vuelve en el vúmetro y en Movemos
+  el echidna.
+- **Libro (5.2):** el párrafo del paralelismo («llega al final y también en las mejoras») y la
+  tabla de los proyectos.
+
+## Prompt para aplicar la decisión al 2.8b (14/12/2026)
+
+```text
+Vamos a rehacer el borrador del 2.8b Lámpara de ambiente según la decisión anotada en
+notas/colores.md, sección «Decisión del autor: se mantienen los dos hilos». Toca solo
+docs/02-echidnablocks/08b-lampara-de-ambiente.md. No toques el 08 actual, las diapositivas ni
+otros proyectos. En el 08b hay un cambio mío sin commit (la idea «Panel de control» del Crea):
+mantenlo. En notas/ hay archivos míos sin seguimiento (crea.md y 08-RGB_rojo-solo.svg): no los
+toques.
+
+QUÉ CAMBIA
+1. «1.1 Qué vamos a aprender»: la línea de los dos hilos pasa a decir que el programa se
+   organiza en dos hilos: uno calcula (cambia la variable) y otro muestra (la pone en el LED).
+
+2. «2.1 Replica el ejemplo»: dos programas que empiezan con la bandera verde.
+   - El que calcula: `R` vale 0 y, dentro de un `repetir 255`, suma 1 a `R`. Sin `por siempre`:
+     la lámpara se enciende poco a poco una sola vez.
+   - El que muestra: `por siempre`, `LED R G B` con `R` en el rojo y 0 en el verde y el azul.
+   - «Ver cómo funciona»: pseudocódigo nuevo y una frase que lo diga así: un programa calcula
+     y el otro muestra; las mejoras solo cambian el que calcula.
+   - La imagen del programa la rehago yo: deja la referencia a programa-lampara-ambiente.svg.
+
+3. «2.2 Mejóralo», cada mejora añade una sola cosa, con su pista:
+   1) **Desvanecimiento:** después de subir, el rojo baja poco a poco hasta apagarse (otro
+      `repetir 255` que suma -1 a `R`).
+   2) **La luz respira:** que suba y baje sin parar (un `por siempre` alrededor de los dos
+      `repetir`).
+   3) **Tres colores:** lo mismo con el verde y el azul, un programa para cada color: tres
+      programas que calculan a la vez (`R`, `G` y `B`) y el que muestra pone las tres variables
+      en el LED. Pista: duplica el programa del rojo y cambia la variable.
+   4) **Cambia los tiempos:** más despacio, con un `esperar` dentro del `repetir`; más deprisa,
+      sumando más en cada vuelta (por ejemplo, `sumar 5` y `repetir 51`, para llegar a 255).
+      Con tiempos distintos en cada color, la mezcla cambia todo el rato: la lámpara de
+      ambiente. Explica en la pista por qué para ir más deprisa hay que dar pasos más grandes
+      (cada vuelta del bucle tarda lo mismo).
+
+4. «2.3 Crea»: «Todos los colores» sale de las mejoras y pasa a ser una idea del Crea, con la
+   imagen programa-rgb-anidado.svg. Serían cinco ideas: dime si quitarías alguna.
+
+5. «3. Reflexionamos»: revisa que las preguntas y respuestas sigan valiendo con el ejemplo
+   nuevo. «He conseguido»: una fila para el ejemplo y una para cada Mejóralo (1 a 4), con la
+   tabla graduada. «Qué he aprendido»: la fila de los dos programas pasa a ser «A explicar qué
+   hace el programa que calcula y qué hace el que muestra».
+
+CUANDO SE APRUEBE EL 2.8b (no ahora)
+- En las diapositivas del 2.11 Movemos el echidna, «Es el primer proyecto con dos hilos de
+  ejecución» deja de ser cierto: los hilos llegan en el 2.8b.
+- Las diapositivas del 2.8b, el índice y el cambio de nombre del archivo.
+
+FORMA DE TRABAJAR
+- Antes de cambiar nada, dime cómo quedará cada apartado y espera mi visto bueno.
+- Comprueba los Mejóralo en EchidnaML si puedes; si no, dímelo.
+- Un commit para el 08b. No subas nada a GitHub hasta que te lo pida.
+```
 
 ## Dudas abiertas
 
