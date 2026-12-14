@@ -24,7 +24,7 @@ alumnado que empiezan con la placa.
   `#### Programación`) y `## 2. Programamos`, que sigue el ciclo
   Use-Modify-Create: `### 2.1 Replica el ejemplo` (con **Cómo funciona**
   cuando aplica), `### 2.2 Mejóralo` (tres propuestas numeradas, de menos
-  a más difícil; el 2.3, el 2.10 y el 2.11 tienen cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
+  a más difícil; el 2.3, el 2.8, el 2.10 y el 2.11 tienen cuatro, como excepción) y `### 2.3 Crea` (ver «Mejóralo y Crea»), y
   `## 3. Reflexionamos` (ver «Reflexionamos»). Mantén este patrón al añadir un
   proyecto.
 - **Progresión entre proyectos**: cada proyecto se apoya en los anteriores
@@ -40,11 +40,12 @@ alumnado que empiezan con la placa.
       temporizada (2.2), condicional `si` con una entrada (2.3), `si ... si
       no` (2.4), valor de un sensor analógico, evento de tecla y `unir`
       textos (2.5), operador de comparación y umbral (2.6), modo MkMk y
-      sonido desde el ordenador (2.7), `si ... si no` dentro de otro (2.8 y
-      2.9), varios
-      `si` con umbrales y coordenadas (2.10), y dos hilos (2.11, Mejóralo 3).
-      Las variables aparecen en los Mejóralo (2.3, 2.9, 2.11). En IA: clasificar
-      textos, imágenes y números (3.1 a 3.3).
+      sonido desde el ordenador (2.7), `repetir`, una variable y dos hilos,
+      uno que calcula y otro que muestra (2.8), `si ... si no` dentro de
+      otro (2.9), varios `si` con umbrales y coordenadas (2.10). Los dos
+      hilos vuelven en el Mejóralo 3 del 2.11. Las variables aparecen antes
+      en el Mejóralo 4 del 2.3 y vuelven en los Mejóralo del 2.9 y el 2.11.
+      En IA: clasificar textos, imágenes y números (3.1 a 3.3).
     - **Lo que se adelanta, en un Mejóralo avanzado.** El ejemplo del 2.3
       usa dos `si` independientes; al pulsar SR y SL a la vez, el LED se
       enciende y se apaga en cada vuelta. Ese error se usa en la
