@@ -29,7 +29,7 @@ Los programas de todos los proyectos los puedes encontrar en EchidnaBlocks, en e
 5. [El echidna dice la temperatura](05-echidna-dice-temperatura.md)
 6. [Interruptor crepuscular](06-interruptor-crepuscular.md)
 7. [Piano de frutas](07-piano-de-frutas.md)
-8. [Termómetro de colores](08-termometro-de-colores.md)
+8. [Lámpara de ambiente](08-lampara-de-ambiente.md)
 9. [Vúmetro](09-vumetro.md)
 10. [Telesketch](10-telesketch.md)
 11. [Movemos el echidna](11-movemos-el-echidna.md)

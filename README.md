@@ -23,7 +23,7 @@ Se publican como sitio web estático con
 5. [El echidna dice la temperatura](docs/02-echidnablocks/05-echidna-dice-temperatura.md)
 6. [Interruptor crepuscular](docs/02-echidnablocks/06-interruptor-crepuscular.md)
 7. [Piano de frutas](docs/02-echidnablocks/07-piano-de-frutas.md)
-8. [Termómetro de colores](docs/02-echidnablocks/08-termometro-de-colores.md)
+8. [Lámpara de ambiente](docs/02-echidnablocks/08-lampara-de-ambiente.md)
 9. [Vúmetro](docs/02-echidnablocks/09-vumetro.md)
 10. [Telesketch](docs/02-echidnablocks/10-telesketch.md)
 11. [Movemos el echidna](docs/02-echidnablocks/11-movemos-el-echidna.md)

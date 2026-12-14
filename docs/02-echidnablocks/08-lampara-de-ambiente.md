@@ -1,4 +1,4 @@
-# 2.8b Lámpara de ambiente
+# 2.8 Lámpara de ambiente
 
 ![Imagen cabecera Lámpara de ambiente](../assets/images/Mezclamos_colores.png "Imagen cabecera Lámpara de ambiente"){ .img-cabecera }
 
