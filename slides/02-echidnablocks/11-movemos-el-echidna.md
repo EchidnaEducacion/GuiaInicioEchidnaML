@@ -396,8 +396,8 @@ Respuestas:
 Rúbrica orientativa:
 - En proceso: necesita ayuda para construir los condicionales.
 - Conseguido: el juego funciona y resuelve los retos 1 y 2.
-- Avanzado: además, resuelve el reto 3 con los dos hilos y crea un
-  proyecto propio.
+- Avanzado: además, resuelve el reto 3 con los dos hilos y el reto 4
+  con la velocidad proporcional, y crea un proyecto propio.
 -->
 
 ---
