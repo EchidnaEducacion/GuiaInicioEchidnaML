@@ -172,7 +172,7 @@ Errores típicos:
 
 ## **2.2** Mejóralo
 
-Tres retos, de menos a más difícil
+Cuatro retos, de menos a más difícil
 
 ---
 
@@ -247,6 +247,30 @@ hacia los lados.
 
 Aviso: al levantar la placa de golpe, sujetarla bien y con cuidado del
 cable USB.
+-->
+
+---
+
+## Mejóralo 4: Más inclinación, más velocidad
+
+Haz que el echidna camine **más deprisa** cuanto más inclines la placa, y **más despacio** si la inclinas poco.
+
+---
+
+## Mejóralo 4: Pista
+
+<div class="pista">
+
+**Pista:** crea una variable `velocidad` y, dentro del `por siempre`, guarda en ella `leer acelerómetro x` multiplicado por `20`. Después usa `sumar a x` con la variable `velocidad`. ¿Siguen haciendo falta los dos `si`? ¿Qué pasa con la placa plana?
+
+</div>
+
+<!--
+Con la velocidad proporcional, los dos `si` con umbral ya no hacen
+falta. Pero con la placa casi plana el eje x no da exactamente 0 y el
+echidna puede desplazarse despacio él solo. Es un buen momento para
+depurar: que el equipo decida si mantiene un umbral para que se quede
+quieto.
 -->
 
 ---
@@ -363,6 +387,7 @@ Respuestas:
 - Moverlo también arriba y abajo con el eje Y (Mejóralo 1).
 - Que no se salga de la pantalla (Mejóralo 2).
 - Hacerlo saltar con un segundo hilo (Mejóralo 3).
+- Que camine más deprisa cuanto más inclino la placa (Mejóralo 4).
 - Crear un proyecto propio que se controla con el movimiento de la placa (Crea).
 
 </div>
