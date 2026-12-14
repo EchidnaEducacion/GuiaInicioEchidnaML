@@ -10,7 +10,8 @@ Y vamos a entender cómo se forman los colores en una pantalla: cada **píxel** 
 
 ### 1.1 Qué vamos a aprender
 
-* A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul) con valores de 0 a 255.
+* A utilizar el **LED RGB** y a **mezclar** sus tres colores (rojo, verde y azul).
+* A controlar la **intensidad** de un LED mediante un valor entre **0** y **255**.
 * A usar el bloque **`repetir`** para hacer algo un número de veces.
 * A usar una **variable** que cambia en cada vuelta.
 * A organizar el programa en **dos hilos** que funcionan a la vez: uno **calcula** (cambia la variable) y otro **muestra** (la pone en el LED RGB).
@@ -71,10 +72,6 @@ Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
 2. **La luz respira:** Haz que el rojo suba y baje **sin parar**.
 
-    ??? pista "Ver pista"
-
-        Pon un `por siempre` alrededor de los dos `repetir`.
-
 3. **Tres colores:** Haz lo mismo con el **verde** y el **azul**, con un programa para cada color: tres programas que calculan a la vez (`R`, `G` y `B`).
 
     ??? pista "Ver pista"
@@ -105,14 +102,14 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 
 ### 3.1 Comprueba lo que sabes
 
-1. ¿Cuántas vueltas da el `repetir`?
-2. ¿Qué valor tiene la variable `R` al terminar el `repetir`?
+1. ¿Cuántas vueltas da el `repetir`? ¿Qué valor tiene la variable `R` al terminar?
+2. ¿Cuánto tiempo tarda en ejecutarse el programa que calcula?
 3. ¿Qué pasaría si quitamos el segundo programa?
 4. ¿Cómo se forma el **amarillo** en un píxel de la pantalla?
 
 !!! comprueba "Compruébalo"
 
-    Marca la casilla de la variable `R` para ver su valor en el escenario y mira el LED. Quita el segundo programa y pon `255` en el rojo y en el verde del bloque `LED R G B`.
+    Marca la casilla de la variable `R` para ver su valor en el escenario y mira el LED. Para la 2, cronometra cuánto tarda el rojo en llegar a 255. Quita el segundo programa y pon `255` en el rojo y en el verde del bloque `LED R G B`.
 
 ### 3.2 He conseguido
 
@@ -137,6 +134,7 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 | Qué he aprendido | Sé explicarlo / hacerlo | Con ayuda | Todavía no |
 |---|:-:|:-:|:-:|
 | A poner los valores de `LED R G B` para conseguir un color y explicar cómo se forma en un píxel. | | | |
+| A decir qué valor hay que dar a un color para apagarlo o para encenderlo con su máxima intensidad. | | | |
 | A decir cuántas vueltas da un `repetir`. | | | |
 | A decir qué valor tiene una variable que cambia en cada vuelta. | | | |
 | A explicar qué hace el programa que calcula y qué hace el que muestra. | | | |
@@ -145,7 +143,7 @@ Ahora te toca a ti: crea un proyecto propio con el **LED RGB**.
 
 ??? respuestas "Ver respuestas de 3.1"
 
-    1. 255 vueltas.
-    2. 255: empieza en 0 y suma 1 en cada vuelta.
+    1. 255 vueltas. `R` vale 255: empieza en 0 y suma 1 en cada vuelta.
+    2. Unos 13 segundos: 255 vueltas × 0,05 segundos = 12,75 segundos.
     3. `R` sigue cambiando, pero el LED no se enciende: ningún programa pone `R` en el LED RGB.
     4. Mezclando luz roja y verde, sin azul: R = 255, G = 255, B = 0.
