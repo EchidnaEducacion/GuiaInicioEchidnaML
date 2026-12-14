@@ -65,8 +65,23 @@ Los dos programas empiezan a la vez al pulsar la bandera verde y funcionan al mi
 Prueba a realizar algunas de estas mejoras en tu proyecto de forma autónoma:
 
 1. **La luz respira:** Haz que el rojo, después de subir, **baje** poco a poco hasta apagarse, en lugar de apagarse de golpe.
+
+    ??? pista "Ver pista"
+
+        Para que el rojo baje, quita el bloque que pone `R` a 0 y pon en su lugar otro `repetir 255` con `sumar a R -1`: así resta 1 en cada vuelta.
+
 2. **Del rojo al amarillo:** Cuando el rojo llegue a 255, haz que se quede así y que empiece a subir el **verde**. El LED pasará de rojo a naranja y de naranja a amarillo.
+
+    ??? pista "Ver pista"
+
+        Crea otra variable, `G`, que empiece en `0`, y ponla en el verde del bloque `LED R G B`. Después del `repetir` del rojo, añade otro `repetir 255` que sume 1 a `G`.
+
 3. **Lámpara arcoíris:** Sigue la rueda de colores cambiando **un solo color cada vez**: baja el rojo (del amarillo al verde), sube el azul (al cian), baja el verde (al azul), sube el rojo (al morado) y baja el azul (de vuelta al rojo).
+
+    ??? pista "Ver pista"
+
+        Necesitas tres variables, `R`, `G` y `B`, en el bloque `LED R G B`, y un `repetir 255` para cada paso de la rueda. En cada paso cambia un solo color: sube (`sumar a … 1`) o baja (`sumar a … -1`). Desde el rojo, son seis pasos: sube el verde, baja el rojo, sube el azul, baja el verde, sube el rojo y baja el azul.
+
 4. **Todos los colores:** El LED RGB puede mostrar más de 16 millones de colores (256 × 256 × 256). Haz un programa que los recorra todos, cambiando poco a poco el rojo, el verde y el azul. Recorrerlos todos tarda muchísimo: no esperes a verlos todos.
 
     ??? ayuda "Ver ayuda"
